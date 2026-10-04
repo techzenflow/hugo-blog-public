@@ -257,7 +257,13 @@
   <ol>
     <li><a href="#使用-winr-快速启动程序与命令">使用 Win+R 快速启动程序与命令</a></li>
     <li><a href="#命令提示符基础终端操作指南">命令提示符：基础终端操作指南</a></li>
-    <li><a href="#环境变量与脚本变量管理">环境变量与脚本变量管理</a></li>
+    <li><a href="#环境变量与脚本变量管理">环境变量与脚本变量管理</a>
+      <ol>
+        <li><a href="#界面编辑">界面编辑</a></li>
+        <li><a href="#cmd">CMD</a></li>
+        <li><a href="#powershell">PowerShell</a></li>
+      </ol>
+    </li>
     <li><a href="#批处理脚本开发基础">批处理脚本开发基础</a>
       <ol>
         <li><a href="#基础命令">基础命令</a></li>
@@ -351,7 +357,13 @@
   <ol>
     <li><a href="#使用-winr-快速启动程序与命令">使用 Win+R 快速启动程序与命令</a></li>
     <li><a href="#命令提示符基础终端操作指南">命令提示符：基础终端操作指南</a></li>
-    <li><a href="#环境变量与脚本变量管理">环境变量与脚本变量管理</a></li>
+    <li><a href="#环境变量与脚本变量管理">环境变量与脚本变量管理</a>
+      <ol>
+        <li><a href="#界面编辑">界面编辑</a></li>
+        <li><a href="#cmd">CMD</a></li>
+        <li><a href="#powershell">PowerShell</a></li>
+      </ol>
+    </li>
     <li><a href="#批处理脚本开发基础">批处理脚本开发基础</a>
       <ol>
         <li><a href="#基础命令">基础命令</a></li>
@@ -415,6 +427,10 @@
       <tr>
           <td>lusrmgr.msc</td>
           <td>查看本地用户和组信息</td>
+      </tr>
+      <tr>
+          <td>shell:startup</td>
+          <td>将程序放在这里可以实现开机自启动</td>
       </tr>
   </tbody>
 </table></div>
@@ -487,7 +503,201 @@
 </span></span></code></pre></td></tr></table>
 </div>
 </div><h2 id="环境变量与脚本变量管理">环境变量与脚本变量管理
-</h2><p>Windows 支持的变量名，更好的方式表示家目录，程序路径</p>
+</h2><h3 id="界面编辑">界面编辑
+</h3><p>打开<code>环境变量</code>设置界面的几种方式</p>
+<ul>
+<li><code>win+s</code> 搜索 <code>环境变量</code>，点击 <code>编辑系统环境变量</code>，<code>高级</code> -&gt; <code>环境变量</code></li>
+<li>如果桌面有 <code>此电脑</code>，右键 <code>此电脑</code>，点击<code>属性</code>，打开<code>关于</code>，右侧找到并点击 <code>高级系统设置</code> ，点击<code>环境变量</code></li>
+<li><code>win+i</code>打开设置，点击 <code>系统</code>，左侧下滑点击 <code>关于</code> ，右侧找到并点击 <code>高级系统设置</code> ，点击<code>环境变量</code></li>
+<li>&hellip;</li>
+</ul>
+<p>方式很多，还有控制面板也可以打开</p>
+<p>打开<code>环境变量</code>设置界面之后，就可以新建了。</p>
+<p>如果要让 <code>cmd</code>或者<code>powershell</code> 中任何位置可以执行程序，需要在 <code>Path</code> 增加指定的程序所在路径</p>
+<h3 id="cmd">CMD
+</h3><p><strong>查看所有的环境变量</strong></p>
+<p>它会混合显示用户环境变量、系统环境变量和当前会话中临时设置的变量</p>
+<div class="highlight"><div class="chroma">
+<table class="lntable"><tr><td class="lntd">
+<pre tabindex="0" class="chroma"><code><span class="lnt">1
+</span></code></pre></td>
+<td class="lntd">
+<pre tabindex="0" class="chroma"><code class="language-cmd" data-lang="cmd"><span class="line"><span class="cl"><span class="k">set</span>
+</span></span></code></pre></td></tr></table>
+</div>
+</div><p><strong>查看指定的环境变量</strong></p>
+<p>例如：查看 path 环境变量值</p>
+<div class="highlight"><div class="chroma">
+<table class="lntable"><tr><td class="lntd">
+<pre tabindex="0" class="chroma"><code><span class="lnt">1
+</span></code></pre></td>
+<td class="lntd">
+<pre tabindex="0" class="chroma"><code class="language-cmd" data-lang="cmd"><span class="line"><span class="cl"><span class="k">set</span> <span class="nv">path</span>
+</span></span></code></pre></td></tr></table>
+</div>
+</div><p><strong>设置当前会话环境变量</strong></p>
+<div class="highlight"><div class="chroma">
+<table class="lntable"><tr><td class="lntd">
+<pre tabindex="0" class="chroma"><code><span class="lnt">1
+</span></code></pre></td>
+<td class="lntd">
+<pre tabindex="0" class="chroma"><code class="language-cmd" data-lang="cmd"><span class="line"><span class="cl"><span class="k">set</span> <span class="nv">MYENV</span><span class="p">=</span>myenv
+</span></span></code></pre></td></tr></table>
+</div>
+</div><p><strong>取消当前会话环境变量</strong></p>
+<div class="highlight"><div class="chroma">
+<table class="lntable"><tr><td class="lntd">
+<pre tabindex="0" class="chroma"><code><span class="lnt">1
+</span></code></pre></td>
+<td class="lntd">
+<pre tabindex="0" class="chroma"><code class="language-cmd" data-lang="cmd"><span class="line"><span class="cl"><span class="k">set</span> <span class="nv">MYENV</span><span class="p">=</span>
+</span></span></code></pre></td></tr></table>
+</div>
+</div><p><strong>设置永久用户环境变量</strong></p>
+<p>例如：设置一个名为 <code>MY_USER_ENV</code>，变量值为 <code>my_user_env</code>的系统环境变量</p>
+<div class="highlight"><div class="chroma">
+<table class="lntable"><tr><td class="lntd">
+<pre tabindex="0" class="chroma"><code><span class="lnt">1
+</span></code></pre></td>
+<td class="lntd">
+<pre tabindex="0" class="chroma"><code class="language-cmd" data-lang="cmd"><span class="line"><span class="cl">setx MY_USER_ENV <span class="s2">&#34;my_user_env&#34;</span>
+</span></span></code></pre></td></tr></table>
+</div>
+</div>
+    <blockquote>
+        <p>查看刚才设置的环境变量，需要新开会话才会生效。
+set MY_USER_ENV</p>
+
+    </blockquote>
+<p><strong>取消永久用户环境变量</strong></p>
+
+    <blockquote>
+        <p>这样做只是修改变量为空值，没有真正删除变量</p>
+
+    </blockquote>
+<div class="highlight"><div class="chroma">
+<table class="lntable"><tr><td class="lntd">
+<pre tabindex="0" class="chroma"><code><span class="lnt">1
+</span></code></pre></td>
+<td class="lntd">
+<pre tabindex="0" class="chroma"><code class="language-cmd" data-lang="cmd"><span class="line"><span class="cl">setx MY_USER_ENV <span class="s2">&#34;&#34;</span>
+</span></span></code></pre></td></tr></table>
+</div>
+</div><p><strong>设置永久系统环境变量（管理员权限）</strong></p>
+<ul>
+<li>需要加一个参数 <code>/m</code>，</li>
+<li>需要用管理员权限打开 CMD</li>
+</ul>
+<p>例如：设置一个名为 <code>SYSMYENV</code>，变量值为 <code>sysmyenv</code>的系统环境变量</p>
+<div class="highlight"><div class="chroma">
+<table class="lntable"><tr><td class="lntd">
+<pre tabindex="0" class="chroma"><code><span class="lnt">1
+</span></code></pre></td>
+<td class="lntd">
+<pre tabindex="0" class="chroma"><code class="language-cmd" data-lang="cmd"><span class="line"><span class="cl">setx /m MY_SYS_ENV <span class="s2">&#34;my_sys_env&#34;</span>
+</span></span></code></pre></td></tr></table>
+</div>
+</div><p><strong>取消永久系统环境变量（管理员权限）</strong></p>
+
+    <blockquote>
+        <p>这样做只是修改变量为空值，没有真正删除变量</p>
+
+    </blockquote>
+<div class="highlight"><div class="chroma">
+<table class="lntable"><tr><td class="lntd">
+<pre tabindex="0" class="chroma"><code><span class="lnt">1
+</span></code></pre></td>
+<td class="lntd">
+<pre tabindex="0" class="chroma"><code class="language-cmd" data-lang="cmd"><span class="line"><span class="cl">setx /m MY_SYS_ENV <span class="s2">&#34;&#34;</span>
+</span></span></code></pre></td></tr></table>
+</div>
+</div><h3 id="powershell">PowerShell
+</h3><p><strong>查看所有的环境变量</strong></p>
+<p>它会混合显示用户环境变量、系统环境变量和当前会话中临时设置的变量</p>
+<div class="highlight"><div class="chroma">
+<table class="lntable"><tr><td class="lntd">
+<pre tabindex="0" class="chroma"><code><span class="lnt">1
+</span></code></pre></td>
+<td class="lntd">
+<pre tabindex="0" class="chroma"><code class="language-powershell" data-lang="powershell"><span class="line"><span class="cl"><span class="nb">Get-ChildItem</span> <span class="n">Env</span><span class="err">:</span>
+</span></span></code></pre></td></tr></table>
+</div>
+</div><p><strong>查看指定的环境变量</strong></p>
+<p>例如：查看 path 环境变量值</p>
+<div class="highlight"><div class="chroma">
+<table class="lntable"><tr><td class="lntd">
+<pre tabindex="0" class="chroma"><code><span class="lnt">1
+</span></code></pre></td>
+<td class="lntd">
+<pre tabindex="0" class="chroma"><code class="language-powershell" data-lang="powershell"><span class="line"><span class="cl"><span class="nv">$env:Path</span>
+</span></span></code></pre></td></tr></table>
+</div>
+</div><p><strong>设置当前会话环境变量</strong></p>
+<div class="highlight"><div class="chroma">
+<table class="lntable"><tr><td class="lntd">
+<pre tabindex="0" class="chroma"><code><span class="lnt">1
+</span></code></pre></td>
+<td class="lntd">
+<pre tabindex="0" class="chroma"><code class="language-powershell" data-lang="powershell"><span class="line"><span class="cl"><span class="nv">$env:MYENV</span> <span class="p">=</span> <span class="s2">&#34;myenv&#34;</span>
+</span></span></code></pre></td></tr></table>
+</div>
+</div><p><strong>取消当前会话环境变量</strong></p>
+<div class="highlight"><div class="chroma">
+<table class="lntable"><tr><td class="lntd">
+<pre tabindex="0" class="chroma"><code><span class="lnt">1
+</span></code></pre></td>
+<td class="lntd">
+<pre tabindex="0" class="chroma"><code class="language-powershell" data-lang="powershell"><span class="line"><span class="cl"><span class="nb">Remove-Item</span> <span class="n">Env</span><span class="err">:</span><span class="n">MYENV</span>
+</span></span></code></pre></td></tr></table>
+</div>
+</div><p><strong>设置永久用户环境变量</strong></p>
+<p>例如：设置一个名为 <code>MY_USER_ENV</code>，变量值为 <code>my_user_env</code>的系统环境变量</p>
+<div class="highlight"><div class="chroma">
+<table class="lntable"><tr><td class="lntd">
+<pre tabindex="0" class="chroma"><code><span class="lnt">1
+</span></code></pre></td>
+<td class="lntd">
+<pre tabindex="0" class="chroma"><code class="language-powershell" data-lang="powershell"><span class="line"><span class="cl"><span class="p">[</span><span class="no">Environment</span><span class="p">]::</span><span class="n">SetEnvironmentVariable</span><span class="p">(</span><span class="s2">&#34;MY_USER_ENV&#34;</span><span class="p">,</span> <span class="s2">&#34;my_user_env&#34;</span><span class="p">,</span> <span class="s2">&#34;User&#34;</span><span class="p">)</span>
+</span></span></code></pre></td></tr></table>
+</div>
+</div>
+    <blockquote>
+        <p>查看刚才设置的环境变量，需要新开会话才会生效。
+$env:MY_USER_ENV</p>
+
+    </blockquote>
+<p><strong>取消永久用户环境变量</strong></p>
+<div class="highlight"><div class="chroma">
+<table class="lntable"><tr><td class="lntd">
+<pre tabindex="0" class="chroma"><code><span class="lnt">1
+</span></code></pre></td>
+<td class="lntd">
+<pre tabindex="0" class="chroma"><code class="language-powershell" data-lang="powershell"><span class="line"><span class="cl"><span class="p">[</span><span class="no">Environment</span><span class="p">]::</span><span class="n">SetEnvironmentVariable</span><span class="p">(</span><span class="s2">&#34;MY_USER_ENV&#34;</span><span class="p">,</span> <span class="vm">$null</span><span class="p">,</span> <span class="s2">&#34;User&#34;</span><span class="p">)</span>
+</span></span></code></pre></td></tr></table>
+</div>
+</div><p><strong>设置永久系统环境变量（管理员权限）</strong></p>
+<ul>
+<li>需要用管理员权限打开 PowerShell</li>
+</ul>
+<p>例如：设置一个名为 <code>MY_SYS_ENV</code>，变量值为 <code>my_sys_env</code>的系统环境变量</p>
+<div class="highlight"><div class="chroma">
+<table class="lntable"><tr><td class="lntd">
+<pre tabindex="0" class="chroma"><code><span class="lnt">1
+</span></code></pre></td>
+<td class="lntd">
+<pre tabindex="0" class="chroma"><code class="language-powershell" data-lang="powershell"><span class="line"><span class="cl"><span class="p">[</span><span class="no">Environment</span><span class="p">]::</span><span class="n">SetEnvironmentVariable</span><span class="p">(</span><span class="s2">&#34;MY_SYS_ENV&#34;</span><span class="p">,</span> <span class="s2">&#34;my_sys_env&#34;</span><span class="p">,</span> <span class="s2">&#34;Machine&#34;</span><span class="p">)</span>
+</span></span></code></pre></td></tr></table>
+</div>
+</div><p><strong>取消永久系统环境变量（管理员权限）</strong></p>
+<div class="highlight"><div class="chroma">
+<table class="lntable"><tr><td class="lntd">
+<pre tabindex="0" class="chroma"><code><span class="lnt">1
+</span></code></pre></td>
+<td class="lntd">
+<pre tabindex="0" class="chroma"><code class="language-powershell" data-lang="powershell"><span class="line"><span class="cl"><span class="p">[</span><span class="no">Environment</span><span class="p">]::</span><span class="n">SetEnvironmentVariable</span><span class="p">(</span><span class="s2">&#34;MY_SYS_ENV&#34;</span><span class="p">,</span> <span class="vm">$null</span><span class="p">,</span> <span class="s2">&#34;Machine&#34;</span><span class="p">)</span>
+</span></span></code></pre></td></tr></table>
+</div>
+</div><p>Windows 支持的变量名，更好的方式表示家目录，程序路径</p>
 <p>在 Windows 中，大部分用户对<code>家目录</code>的概念比较模糊，接触更多是<code>桌面</code>，但是对于更高需求的用户，必须要修改程序配置文件，或者你是否在一些教程中看过这样的路径</p>
 <div class="highlight"><div class="chroma">
 <table class="lntable"><tr><td class="lntd">

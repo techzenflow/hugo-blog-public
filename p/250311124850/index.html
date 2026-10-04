@@ -1,8 +1,8 @@
 <!DOCTYPE html>
 <html lang="zh-ch" dir="ltr">
     <head><meta charset='utf-8'>
-<meta name='viewport' content='width=device-width, initial-scale=1'><meta name='description' content="简介 本文将介绍常见系统的环境变量设置\nLinux Bash 配置环境变量的文件\n.bashrc .bash_profile .profile /etc/profile /etc/profile.d/* Zsh 配置环境变量的文件\n.zshrc .zsh_profile /etc/profile /etc/profile.d/* Windows 界面编辑 打开环境变量设置界面的几种方式\nwin+s 搜索 环境变量，点击 编辑系统环境变量，高级 -&gt; 环境变量 如果桌面有 此电脑，右键 此电脑，点击属性，打开关于，右侧找到并点击 高级系统设置 ，点击环境变量 win+i打开设置，点击 系统，左侧下滑点击 关于 ，右侧找到并点击 高级系统设置 ，点击环境变量 &hellip; 方式很多，还有控制面板也可以打开\n">
-<title>Linux，Windows系统环境变量设置</title>
+<meta name='viewport' content='width=device-width, initial-scale=1'><meta name='description' content="简介 本文将介绍系统的环境变量设置\nLinux Bash 配置环境变量的文件\n.bashrc .bash_profile .profile /etc/profile /etc/profile.d/* Zsh 配置环境变量的文件\n.zshrc .zsh_profile /etc/profile /etc/profile.d/* ">
+<title>Linux系统环境变量设置</title>
 
 
 <link rel="canonical" href="https://blog.seektao.cc/p/250311124850/">
@@ -12,13 +12,13 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&display=swap">
 
 
-<link rel="stylesheet" href="/scss/style.min.389e156f5e9bb13df5a924cfa99dfb9c39f3e01e68d9e146cd65bdae963be145.css"><meta property='og:title' content="Linux，Windows系统环境变量设置">
-<meta property='og:description' content="简介 本文将介绍常见系统的环境变量设置\nLinux Bash 配置环境变量的文件\n.bashrc .bash_profile .profile /etc/profile /etc/profile.d/* Zsh 配置环境变量的文件\n.zshrc .zsh_profile /etc/profile /etc/profile.d/* Windows 界面编辑 打开环境变量设置界面的几种方式\nwin+s 搜索 环境变量，点击 编辑系统环境变量，高级 -&gt; 环境变量 如果桌面有 此电脑，右键 此电脑，点击属性，打开关于，右侧找到并点击 高级系统设置 ，点击环境变量 win+i打开设置，点击 系统，左侧下滑点击 关于 ，右侧找到并点击 高级系统设置 ，点击环境变量 &hellip; 方式很多，还有控制面板也可以打开\n">
+<link rel="stylesheet" href="/scss/style.min.389e156f5e9bb13df5a924cfa99dfb9c39f3e01e68d9e146cd65bdae963be145.css"><meta property='og:title' content="Linux系统环境变量设置">
+<meta property='og:description' content="简介 本文将介绍系统的环境变量设置\nLinux Bash 配置环境变量的文件\n.bashrc .bash_profile .profile /etc/profile /etc/profile.d/* Zsh 配置环境变量的文件\n.zshrc .zsh_profile /etc/profile /etc/profile.d/* ">
 <meta property='og:url' content='https://blog.seektao.cc/p/250311124850/'>
 <meta property='og:site_name' content='寻道之旅博客'>
-<meta property='og:type' content='article'><meta property='article:section' content='Post' /><meta property='article:tag' content='windows' /><meta property='article:tag' content='linux' /><meta property='article:published_time' content='2025-03-11T12:48:50&#43;08:00'/><meta property='article:modified_time' content='2025-03-11T12:48:50&#43;08:00'/>
-<meta name="twitter:title" content="Linux，Windows系统环境变量设置">
-<meta name="twitter:description" content="简介 本文将介绍常见系统的环境变量设置\nLinux Bash 配置环境变量的文件\n.bashrc .bash_profile .profile /etc/profile /etc/profile.d/* Zsh 配置环境变量的文件\n.zshrc .zsh_profile /etc/profile /etc/profile.d/* Windows 界面编辑 打开环境变量设置界面的几种方式\nwin+s 搜索 环境变量，点击 编辑系统环境变量，高级 -&gt; 环境变量 如果桌面有 此电脑，右键 此电脑，点击属性，打开关于，右侧找到并点击 高级系统设置 ，点击环境变量 win+i打开设置，点击 系统，左侧下滑点击 关于 ，右侧找到并点击 高级系统设置 ，点击环境变量 &hellip; 方式很多，还有控制面板也可以打开\n">
+<meta property='og:type' content='article'><meta property='article:section' content='Post' /><meta property='article:tag' content='windows' /><meta property='article:tag' content='linux' /><meta property='article:published_time' content='2025-03-11T12:48:50&#43;08:00'/><meta property='article:modified_time' content='2026-04-28T13:54:44&#43;08:00'/>
+<meta name="twitter:title" content="Linux系统环境变量设置">
+<meta name="twitter:description" content="简介 本文将介绍系统的环境变量设置\nLinux Bash 配置环境变量的文件\n.bashrc .bash_profile .profile /etc/profile /etc/profile.d/* Zsh 配置环境变量的文件\n.zshrc .zsh_profile /etc/profile /etc/profile.d/* ">
     </head>
     <body class="
     article-page
@@ -262,13 +262,6 @@
         <li><a href="#zsh">Zsh</a></li>
       </ol>
     </li>
-    <li><a href="#windows">Windows</a>
-      <ol>
-        <li><a href="#界面编辑">界面编辑</a></li>
-        <li><a href="#cmd">CMD</a></li>
-        <li><a href="#powershell">PowerShell</a></li>
-      </ol>
-    </li>
   </ol>
 
             </nav>
@@ -300,7 +293,7 @@
 
     <div class="article-title-wrapper">
         <h2 class="article-title">
-            <a href="/p/250311124850/">Linux，Windows系统环境变量设置</a>
+            <a href="/p/250311124850/">Linux系统环境变量设置</a>
         </h2>
     
         
@@ -361,13 +354,6 @@
         <li><a href="#zsh">Zsh</a></li>
       </ol>
     </li>
-    <li><a href="#windows">Windows</a>
-      <ol>
-        <li><a href="#界面编辑">界面编辑</a></li>
-        <li><a href="#cmd">CMD</a></li>
-        <li><a href="#powershell">PowerShell</a></li>
-      </ol>
-    </li>
   </ol>
 
             </nav>
@@ -379,7 +365,7 @@
     
     
     <h2 id="简介">简介
-</h2><p>本文将介绍常见系统的环境变量设置</p>
+</h2><p>本文将介绍系统的环境变量设置</p>
 <h2 id="linux">Linux
 </h2><h3 id="bash">Bash
 </h3><p>配置环境变量的文件</p>
@@ -398,202 +384,7 @@
 <li><code>/etc/profile</code></li>
 <li><code>/etc/profile.d/*</code></li>
 </ul>
-<h2 id="windows">Windows
-</h2><h3 id="界面编辑">界面编辑
-</h3><p>打开<code>环境变量</code>设置界面的几种方式</p>
-<ul>
-<li><code>win+s</code> 搜索 <code>环境变量</code>，点击 <code>编辑系统环境变量</code>，<code>高级</code> -&gt; <code>环境变量</code></li>
-<li>如果桌面有 <code>此电脑</code>，右键 <code>此电脑</code>，点击<code>属性</code>，打开<code>关于</code>，右侧找到并点击 <code>高级系统设置</code> ，点击<code>环境变量</code></li>
-<li><code>win+i</code>打开设置，点击 <code>系统</code>，左侧下滑点击 <code>关于</code> ，右侧找到并点击 <code>高级系统设置</code> ，点击<code>环境变量</code></li>
-<li>&hellip;</li>
-</ul>
-<p>方式很多，还有控制面板也可以打开</p>
-<p>打开<code>环境变量</code>设置界面之后，就可以新建了。</p>
-<p>如果要让 <code>cmd</code>或者<code>powershell</code> 中任何位置可以执行程序，需要在 <code>Path</code> 增加指定的程序所在路径</p>
-<h3 id="cmd">CMD
-</h3><p><strong>查看所有的环境变量</strong></p>
-<p>它会混合显示用户环境变量、系统环境变量和当前会话中临时设置的变量</p>
-<div class="highlight"><div class="chroma">
-<table class="lntable"><tr><td class="lntd">
-<pre tabindex="0" class="chroma"><code><span class="lnt">1
-</span></code></pre></td>
-<td class="lntd">
-<pre tabindex="0" class="chroma"><code class="language-cmd" data-lang="cmd"><span class="line"><span class="cl"><span class="k">set</span>
-</span></span></code></pre></td></tr></table>
-</div>
-</div><p><strong>查看指定的环境变量</strong></p>
-<p>例如：查看 path 环境变量值</p>
-<div class="highlight"><div class="chroma">
-<table class="lntable"><tr><td class="lntd">
-<pre tabindex="0" class="chroma"><code><span class="lnt">1
-</span></code></pre></td>
-<td class="lntd">
-<pre tabindex="0" class="chroma"><code class="language-cmd" data-lang="cmd"><span class="line"><span class="cl"><span class="k">set</span> <span class="nv">path</span>
-</span></span></code></pre></td></tr></table>
-</div>
-</div><p><strong>设置当前会话环境变量</strong></p>
-<div class="highlight"><div class="chroma">
-<table class="lntable"><tr><td class="lntd">
-<pre tabindex="0" class="chroma"><code><span class="lnt">1
-</span></code></pre></td>
-<td class="lntd">
-<pre tabindex="0" class="chroma"><code class="language-cmd" data-lang="cmd"><span class="line"><span class="cl"><span class="k">set</span> <span class="nv">MYENV</span><span class="p">=</span>myenv
-</span></span></code></pre></td></tr></table>
-</div>
-</div><p><strong>取消当前会话环境变量</strong></p>
-<div class="highlight"><div class="chroma">
-<table class="lntable"><tr><td class="lntd">
-<pre tabindex="0" class="chroma"><code><span class="lnt">1
-</span></code></pre></td>
-<td class="lntd">
-<pre tabindex="0" class="chroma"><code class="language-cmd" data-lang="cmd"><span class="line"><span class="cl"><span class="k">set</span> <span class="nv">MYENV</span><span class="p">=</span>
-</span></span></code></pre></td></tr></table>
-</div>
-</div><p><strong>设置永久用户环境变量</strong></p>
-<p>例如：设置一个名为 <code>MY_USER_ENV</code>，变量值为 <code>my_user_env</code>的系统环境变量</p>
-<div class="highlight"><div class="chroma">
-<table class="lntable"><tr><td class="lntd">
-<pre tabindex="0" class="chroma"><code><span class="lnt">1
-</span></code></pre></td>
-<td class="lntd">
-<pre tabindex="0" class="chroma"><code class="language-cmd" data-lang="cmd"><span class="line"><span class="cl">setx MY_USER_ENV <span class="s2">&#34;my_user_env&#34;</span>
-</span></span></code></pre></td></tr></table>
-</div>
-</div>
-    <blockquote>
-        <p>查看刚才设置的环境变量，需要新开会话才会生效。
-set MY_USER_ENV</p>
 
-    </blockquote>
-<p><strong>取消永久用户环境变量</strong></p>
-
-    <blockquote>
-        <p>这样做只是修改变量为空值，没有真正删除变量</p>
-
-    </blockquote>
-<div class="highlight"><div class="chroma">
-<table class="lntable"><tr><td class="lntd">
-<pre tabindex="0" class="chroma"><code><span class="lnt">1
-</span></code></pre></td>
-<td class="lntd">
-<pre tabindex="0" class="chroma"><code class="language-cmd" data-lang="cmd"><span class="line"><span class="cl">setx MY_USER_ENV <span class="s2">&#34;&#34;</span>
-</span></span></code></pre></td></tr></table>
-</div>
-</div><p><strong>设置永久系统环境变量（管理员权限）</strong></p>
-<ul>
-<li>需要加一个参数 <code>/m</code>，</li>
-<li>需要用管理员权限打开 CMD</li>
-</ul>
-<p>例如：设置一个名为 <code>SYSMYENV</code>，变量值为 <code>sysmyenv</code>的系统环境变量</p>
-<div class="highlight"><div class="chroma">
-<table class="lntable"><tr><td class="lntd">
-<pre tabindex="0" class="chroma"><code><span class="lnt">1
-</span></code></pre></td>
-<td class="lntd">
-<pre tabindex="0" class="chroma"><code class="language-cmd" data-lang="cmd"><span class="line"><span class="cl">setx /m MY_SYS_ENV <span class="s2">&#34;my_sys_env&#34;</span>
-</span></span></code></pre></td></tr></table>
-</div>
-</div><p><strong>取消永久系统环境变量（管理员权限）</strong></p>
-
-    <blockquote>
-        <p>这样做只是修改变量为空值，没有真正删除变量</p>
-
-    </blockquote>
-<div class="highlight"><div class="chroma">
-<table class="lntable"><tr><td class="lntd">
-<pre tabindex="0" class="chroma"><code><span class="lnt">1
-</span></code></pre></td>
-<td class="lntd">
-<pre tabindex="0" class="chroma"><code class="language-cmd" data-lang="cmd"><span class="line"><span class="cl">setx /m MY_SYS_ENV <span class="s2">&#34;&#34;</span>
-</span></span></code></pre></td></tr></table>
-</div>
-</div><h3 id="powershell">PowerShell
-</h3><p><strong>查看所有的环境变量</strong></p>
-<p>它会混合显示用户环境变量、系统环境变量和当前会话中临时设置的变量</p>
-<div class="highlight"><div class="chroma">
-<table class="lntable"><tr><td class="lntd">
-<pre tabindex="0" class="chroma"><code><span class="lnt">1
-</span></code></pre></td>
-<td class="lntd">
-<pre tabindex="0" class="chroma"><code class="language-powershell" data-lang="powershell"><span class="line"><span class="cl"><span class="nb">Get-ChildItem</span> <span class="n">Env</span><span class="err">:</span>
-</span></span></code></pre></td></tr></table>
-</div>
-</div><p><strong>查看指定的环境变量</strong></p>
-<p>例如：查看 path 环境变量值</p>
-<div class="highlight"><div class="chroma">
-<table class="lntable"><tr><td class="lntd">
-<pre tabindex="0" class="chroma"><code><span class="lnt">1
-</span></code></pre></td>
-<td class="lntd">
-<pre tabindex="0" class="chroma"><code class="language-powershell" data-lang="powershell"><span class="line"><span class="cl"><span class="nv">$env:Path</span>
-</span></span></code></pre></td></tr></table>
-</div>
-</div><p><strong>设置当前会话环境变量</strong></p>
-<div class="highlight"><div class="chroma">
-<table class="lntable"><tr><td class="lntd">
-<pre tabindex="0" class="chroma"><code><span class="lnt">1
-</span></code></pre></td>
-<td class="lntd">
-<pre tabindex="0" class="chroma"><code class="language-powershell" data-lang="powershell"><span class="line"><span class="cl"><span class="nv">$env:MYENV</span> <span class="p">=</span> <span class="s2">&#34;myenv&#34;</span>
-</span></span></code></pre></td></tr></table>
-</div>
-</div><p><strong>取消当前会话环境变量</strong></p>
-<div class="highlight"><div class="chroma">
-<table class="lntable"><tr><td class="lntd">
-<pre tabindex="0" class="chroma"><code><span class="lnt">1
-</span></code></pre></td>
-<td class="lntd">
-<pre tabindex="0" class="chroma"><code class="language-powershell" data-lang="powershell"><span class="line"><span class="cl"><span class="nb">Remove-Item</span> <span class="n">Env</span><span class="err">:</span><span class="n">MYENV</span>
-</span></span></code></pre></td></tr></table>
-</div>
-</div><p><strong>设置永久用户环境变量</strong></p>
-<p>例如：设置一个名为 <code>MY_USER_ENV</code>，变量值为 <code>my_user_env</code>的系统环境变量</p>
-<div class="highlight"><div class="chroma">
-<table class="lntable"><tr><td class="lntd">
-<pre tabindex="0" class="chroma"><code><span class="lnt">1
-</span></code></pre></td>
-<td class="lntd">
-<pre tabindex="0" class="chroma"><code class="language-powershell" data-lang="powershell"><span class="line"><span class="cl"><span class="p">[</span><span class="no">Environment</span><span class="p">]::</span><span class="n">SetEnvironmentVariable</span><span class="p">(</span><span class="s2">&#34;MY_USER_ENV&#34;</span><span class="p">,</span> <span class="s2">&#34;my_user_env&#34;</span><span class="p">,</span> <span class="s2">&#34;User&#34;</span><span class="p">)</span>
-</span></span></code></pre></td></tr></table>
-</div>
-</div>
-    <blockquote>
-        <p>查看刚才设置的环境变量，需要新开会话才会生效。
-$env:MY_USER_ENV</p>
-
-    </blockquote>
-<p><strong>取消永久用户环境变量</strong></p>
-<div class="highlight"><div class="chroma">
-<table class="lntable"><tr><td class="lntd">
-<pre tabindex="0" class="chroma"><code><span class="lnt">1
-</span></code></pre></td>
-<td class="lntd">
-<pre tabindex="0" class="chroma"><code class="language-powershell" data-lang="powershell"><span class="line"><span class="cl"><span class="p">[</span><span class="no">Environment</span><span class="p">]::</span><span class="n">SetEnvironmentVariable</span><span class="p">(</span><span class="s2">&#34;MY_USER_ENV&#34;</span><span class="p">,</span> <span class="vm">$null</span><span class="p">,</span> <span class="s2">&#34;User&#34;</span><span class="p">)</span>
-</span></span></code></pre></td></tr></table>
-</div>
-</div><p><strong>设置永久系统环境变量（管理员权限）</strong></p>
-<ul>
-<li>需要用管理员权限打开 PowerShell</li>
-</ul>
-<p>例如：设置一个名为 <code>MY_SYS_ENV</code>，变量值为 <code>my_sys_env</code>的系统环境变量</p>
-<div class="highlight"><div class="chroma">
-<table class="lntable"><tr><td class="lntd">
-<pre tabindex="0" class="chroma"><code><span class="lnt">1
-</span></code></pre></td>
-<td class="lntd">
-<pre tabindex="0" class="chroma"><code class="language-powershell" data-lang="powershell"><span class="line"><span class="cl"><span class="p">[</span><span class="no">Environment</span><span class="p">]::</span><span class="n">SetEnvironmentVariable</span><span class="p">(</span><span class="s2">&#34;MY_SYS_ENV&#34;</span><span class="p">,</span> <span class="s2">&#34;my_sys_env&#34;</span><span class="p">,</span> <span class="s2">&#34;Machine&#34;</span><span class="p">)</span>
-</span></span></code></pre></td></tr></table>
-</div>
-</div><p><strong>取消永久系统环境变量（管理员权限）</strong></p>
-<div class="highlight"><div class="chroma">
-<table class="lntable"><tr><td class="lntd">
-<pre tabindex="0" class="chroma"><code><span class="lnt">1
-</span></code></pre></td>
-<td class="lntd">
-<pre tabindex="0" class="chroma"><code class="language-powershell" data-lang="powershell"><span class="line"><span class="cl"><span class="p">[</span><span class="no">Environment</span><span class="p">]::</span><span class="n">SetEnvironmentVariable</span><span class="p">(</span><span class="s2">&#34;MY_SYS_ENV&#34;</span><span class="p">,</span> <span class="vm">$null</span><span class="p">,</span> <span class="s2">&#34;Machine&#34;</span><span class="p">)</span>
-</span></span></code></pre></td></tr></table>
-</div>
-</div>
 </section>
 
 
@@ -608,7 +399,19 @@ $env:MY_USER_ENV</p>
     </section>
 
 
-    <section>
+    <section class="article-lastmod">
+        <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-clock" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path stroke="none" d="M0 0h24v24H0z"/>
+  <circle cx="12" cy="12" r="9" />
+  <polyline points="12 7 12 12 15 15" />
+</svg>
+
+
+
+        <span>
+             Apr 28, 2026 13:54 &#43;0800
+        </span>
+    </section><section>
         页面浏览量<span id="vercount_value_page_pv">Loading</span>
     </section>
 </footer>
@@ -638,44 +441,44 @@ $env:MY_USER_ENV</p>
             
                 
 <article class="">
+    <a href="/p/261002224328/">
+        
+
+        <div class="article-details">
+            <h2 class="article-title">PVE安装alpine-linux，alpine-linux常用配置</h2>
+        </div>
+    </a>
+</article>
+            
+                
+<article class="">
+    <a href="/p/260522092650/">
+        
+
+        <div class="article-details">
+            <h2 class="article-title">夜族崛起服务器端搭建</h2>
+        </div>
+    </a>
+</article>
+            
+                
+<article class="">
+    <a href="/p/260520083217/">
+        
+
+        <div class="article-details">
+            <h2 class="article-title">桌面便签：记录备忘录，随时提醒</h2>
+        </div>
+    </a>
+</article>
+            
+                
+<article class="">
     <a href="/p/260412103609/">
         
 
         <div class="article-details">
             <h2 class="article-title">PVE安装ikuai</h2>
-        </div>
-    </a>
-</article>
-            
-                
-<article class="">
-    <a href="/p/260410085829/">
-        
-
-        <div class="article-details">
-            <h2 class="article-title">PVE环境安装immortalwrt</h2>
-        </div>
-    </a>
-</article>
-            
-                
-<article class="">
-    <a href="/p/260408204829/">
-        
-
-        <div class="article-details">
-            <h2 class="article-title">交换机配置DHCP</h2>
-        </div>
-    </a>
-</article>
-            
-                
-<article class="">
-    <a href="/p/260405100522/">
-        
-
-        <div class="article-details">
-            <h2 class="article-title">eve-ng-ce使用手册</h2>
         </div>
     </a>
 </article>

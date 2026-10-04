@@ -260,7 +260,8 @@
         <li><a href="#特性">特性</a></li>
       </ol>
     </li>
-    <li><a href="#安装">安装</a></li>
+    <li><a href="#安装-tssh">安装 tssh</a></li>
+    <li><a href="#安装-trzsz">安装 trzsz</a></li>
   </ol>
 
             </nav>
@@ -351,7 +352,8 @@
         <li><a href="#特性">特性</a></li>
       </ol>
     </li>
-    <li><a href="#安装">安装</a></li>
+    <li><a href="#安装-tssh">安装 tssh</a></li>
+    <li><a href="#安装-trzsz">安装 trzsz</a></li>
   </ol>
 
             </nav>
@@ -379,7 +381,7 @@
 <li><code>tssh</code> 与 <a class="link" href="https://github.com/trzsz/tsshd"  target="_blank" rel="noopener"
     >tsshd</a> 类似于 mosh，解决了部分 mosh 的问题，例如 SSH 转发和 ProxyJump 等。</li>
 </ul>
-<h2 id="安装">安装
+<h2 id="安装-tssh">安装 tssh
 </h2><ul>
 <li>Windows 可用 scoop / winget / choco 安装</li>
 </ul>
@@ -460,6 +462,32 @@
 </span></span><span class="line"><span class="cl">sudo apt update
 </span></span><span class="line"><span class="cl">
 </span></span><span class="line"><span class="cl">sudo apt install tssh
+</span></span></code></pre></td></tr></table>
+</div>
+</div><h2 id="安装-trzsz">安装 trzsz
+</h2><ul>
+<li>Debian 可用 apt 安装</li>
+</ul>
+<div class="highlight"><div class="chroma">
+<table class="lntable"><tr><td class="lntd">
+<pre tabindex="0" class="chroma"><code><span class="lnt">1
+</span><span class="lnt">2
+</span><span class="lnt">3
+</span><span class="lnt">4
+</span><span class="lnt">5
+</span><span class="lnt">6
+</span><span class="lnt">7
+</span><span class="lnt">8
+</span></code></pre></td>
+<td class="lntd">
+<pre tabindex="0" class="chroma"><code class="language-sh" data-lang="sh"><span class="line"><span class="cl">sudo apt install curl gpg
+</span></span><span class="line"><span class="cl">curl -s <span class="s1">&#39;https://keyserver.ubuntu.com/pks/lookup?op=get&amp;search=0x7074ce75da7cc691c1ae1a7c7e51d1ad956055ca&#39;</span> <span class="se">\
+</span></span></span><span class="line"><span class="cl">    <span class="p">|</span> gpg --dearmor -o /usr/share/keyrings/trzsz.gpg
+</span></span><span class="line"><span class="cl"><span class="nb">echo</span> <span class="s1">&#39;deb [signed-by=/usr/share/keyrings/trzsz.gpg] https://ppa.launchpadcontent.net/trzsz/ppa/ubuntu jammy main&#39;</span> <span class="se">\
+</span></span></span><span class="line"><span class="cl">    <span class="p">|</span> sudo tee /etc/apt/sources.list.d/trzsz.list
+</span></span><span class="line"><span class="cl">sudo apt update
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl">sudo apt install trzsz
 </span></span></code></pre></td></tr></table>
 </div>
 </div>

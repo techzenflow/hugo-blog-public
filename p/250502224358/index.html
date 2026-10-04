@@ -263,6 +263,12 @@
         <li><a href="#多个容器不同配置文件在同一个网络">多个容器，不同配置文件在同一个网络</a></li>
       </ol>
     </li>
+    <li><a href="#部署自己的-docker-hub-镜像站">部署自己的 Docker Hub 镜像站</a>
+      <ol>
+        <li><a href="#部署">部署</a></li>
+        <li><a href="#公益镜像列表">公益镜像列表</a></li>
+      </ol>
+    </li>
   </ol>
 
             </nav>
@@ -354,6 +360,12 @@
         <li><a href="#参数顺序">参数顺序</a></li>
         <li><a href="#控制容器日志大小">控制容器日志大小</a></li>
         <li><a href="#多个容器不同配置文件在同一个网络">多个容器，不同配置文件在同一个网络</a></li>
+      </ol>
+    </li>
+    <li><a href="#部署自己的-docker-hub-镜像站">部署自己的 Docker Hub 镜像站</a>
+      <ol>
+        <li><a href="#部署">部署</a></li>
+        <li><a href="#公益镜像列表">公益镜像列表</a></li>
       </ol>
     </li>
   </ol>
@@ -642,6 +654,91 @@
 </span></span></span><span class="line"><span class="cl"><span class="w">  </span><span class="nt">openlist_network</span><span class="p">:</span><span class="w">
 </span></span></span><span class="line"><span class="cl"><span class="w">    </span><span class="nt">external</span><span class="p">:</span><span class="w"> </span><span class="kc">true</span><span class="w">
 </span></span></span></code></pre></td></tr></table>
+</div>
+</div><h2 id="部署自己的-docker-hub-镜像站">部署自己的 Docker Hub 镜像站
+</h2><p>2024-06-06，未知原因 docker.com 国内镜像全都被要求下架服务。</p>
+<p>为了另求出路，采用 cloudflare wokers pages 搭建镜像服务。</p>
+<p>特点：免费、简单</p>
+<p>本次使用 cmliu 提供的代码。</p>
+
+    <blockquote>
+        <p>地址：https://github.com/muyiacc/CF-Workers-docker.io</p>
+
+    </blockquote>
+<ol>
+<li>克隆仓库，登陆 cloudflare，选择 Wokers &amp; Pages</li>
+<li>create an application</li>
+<li>选择 pages - connect to git - github - github account - select a repository</li>
+<li>begin setup</li>
+<li>custom domains</li>
+</ol>
+<p>第 5 步自定义的域名即是 docker 镜像地址，如本人搭建的服务：</p>
+<p><a class="link" href="https://docker.ksg.us.kg"  target="_blank" rel="noopener"
+    >https://docker.ksg.us.kg</a> 访问这个网址可查找镜像</p>
+<h3 id="部署">部署
+</h3><p>官方镜像路径前面加域名</p>
+<div class="highlight"><div class="chroma">
+<table class="lntable"><tr><td class="lntd">
+<pre tabindex="0" class="chroma"><code><span class="lnt">1
+</span></code></pre></td>
+<td class="lntd">
+<pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl">docker pull docker.fxxk.dedyn.io/stilleshan/frpc:latest
+</span></span></code></pre></td></tr></table>
+</div>
+</div><div class="highlight"><div class="chroma">
+<table class="lntable"><tr><td class="lntd">
+<pre tabindex="0" class="chroma"><code><span class="lnt">1
+</span></code></pre></td>
+<td class="lntd">
+<pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl">docker pull docker.fxxk.dedyn.io/library/nginx:stable-alpine3.19-perl
+</span></span></code></pre></td></tr></table>
+</div>
+</div><p>一键设置镜像加速</p>
+<p>修改文件 <code>/etc/docker/daemon.json</code>，如果不存在则需要手动创建</p>
+<div class="highlight"><div class="chroma">
+<table class="lntable"><tr><td class="lntd">
+<pre tabindex="0" class="chroma"><code><span class="lnt">1
+</span><span class="lnt">2
+</span><span class="lnt">3
+</span><span class="lnt">4
+</span><span class="lnt">5
+</span><span class="lnt">6
+</span><span class="lnt">7
+</span><span class="lnt">8
+</span><span class="lnt">9
+</span></code></pre></td>
+<td class="lntd">
+<pre tabindex="0" class="chroma"><code class="language-shell" data-lang="shell"><span class="line"><span class="cl">sudo mkdir -p /etc/docker
+</span></span><span class="line"><span class="cl">sudo tee /etc/docker/daemon.json <span class="s">&lt;&lt;-&#39;EOF&#39;
+</span></span></span><span class="line"><span class="cl"><span class="s">{
+</span></span></span><span class="line"><span class="cl"><span class="s">	&#34;registry-mirrors&#34;: [
+</span></span></span><span class="line"><span class="cl"><span class="s">		&#34;https://docker.ksg.us.kg&#34;,
+</span></span></span><span class="line"><span class="cl"><span class="s">		&#34;https://docker.1panelproxy.com&#34;
+</span></span></span><span class="line"><span class="cl"><span class="s">	]
+</span></span></span><span class="line"><span class="cl"><span class="s">}
+</span></span></span><span class="line"><span class="cl"><span class="s">EOF</span>
+</span></span></code></pre></td></tr></table>
+</div>
+</div><div class="highlight"><div class="chroma">
+<table class="lntable"><tr><td class="lntd">
+<pre tabindex="0" class="chroma"><code><span class="lnt">1
+</span><span class="lnt">2
+</span></code></pre></td>
+<td class="lntd">
+<pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl">sudo systemctl daemon-reload
+</span></span><span class="line"><span class="cl">sudo systemctl restart docker
+</span></span></code></pre></td></tr></table>
+</div>
+</div><h3 id="公益镜像列表">公益镜像列表
+</h3><div class="highlight"><div class="chroma">
+<table class="lntable"><tr><td class="lntd">
+<pre tabindex="0" class="chroma"><code><span class="lnt">1
+</span><span class="lnt">2
+</span></code></pre></td>
+<td class="lntd">
+<pre tabindex="0" class="chroma"><code class="language-sh" data-lang="sh"><span class="line"><span class="cl">    <span class="s2">&#34;https://docker.1ms.run&#34;</span>,
+</span></span><span class="line"><span class="cl">    <span class="s2">&#34;https://docker.m.daocloud.io&#34;</span>
+</span></span></code></pre></td></tr></table>
 </div>
 </div>
 </section>

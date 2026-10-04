@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="zh-ch" dir="ltr">
     <head><meta charset='utf-8'>
-<meta name='viewport' content='width=device-width, initial-scale=1'><meta name='description' content="卸载旧的安装包\n1 dpkg -l | grep -E &#39;(mysql|maria)&#39; 根据上述命令的输出情况卸载\n1 sudo apt purge 软件包 删除配置文件\n1 sudo rm -rf /etc/mysql /var/lib/mysql 下载 压缩包\n1 wget https://cdn.mysql.com//Downloads/MySQL-8.4/mysql-server_8.4.3-1debian12_amd64.deb-bundle.tar 解压\n1 2 3 mkdir mysql-server-8.4.x tar -xf mysql-server_8.4.3-1debian12_amd64.deb-bundle.tar -C mysql-server-8.4.x/ cd mysql-server-8.4.x 安装\n1 2 3 4 5 6 7 sudo apt install ./mysql-community-client-plugins_8.4.3-1debian12_amd64.deb sudo apt install ./mysql-community-client-core_8.4.3-1debian12_amd64.deb sudo apt install ./mysql-common_8.4.3-1debian12_amd64.deb sudo apt install ./mysql-community-client_8.4.3-1debian12_amd64.deb sudo apt install ./mysql-client_8.4.3-1debian12_amd64.deb sudo apt install ./mysql-community-server-core_8.4.3-1debian12_amd64.deb sudo apt install ./mysql-community-server_8.4.3-1debian12_amd64.deb 最后这一步会提示输入密码。\n">
+<meta name='viewport' content='width=device-width, initial-scale=1'><meta name='description' content="** 卸载旧的安装包\n1 dpkg -l | grep -E &#39;(mysql|maria)&#39; 根据上述命令的输出情况卸载\n1 sudo apt purge 软件包 删除配置文件\n1 sudo rm -rf /etc/mysql /var/lib/mysql 下载 压缩包\n1 wget https://cdn.mysql.com//Downloads/MySQL-8.4/mysql-server_8.4.3-1debian12_amd64.deb-bundle.tar 解压\n1 2 3 mkdir mysql-server-8.4.x tar -xf mysql-server_8.4.3-1debian12_amd64.deb-bundle.tar -C mysql-server-8.4.x/ cd mysql-server-8.4.x 安装\n1 2 3 4 5 6 7 sudo apt install ./mysql-community-client-plugins_8.4.3-1debian12_amd64.deb sudo apt install ./mysql-community-client-core_8.4.3-1debian12_amd64.deb sudo apt install ./mysql-common_8.4.3-1debian12_amd64.deb sudo apt install ./mysql-community-client_8.4.3-1debian12_amd64.deb sudo apt install ./mysql-client_8.4.3-1debian12_amd64.deb sudo apt install ./mysql-community-server-core_8.4.3-1debian12_amd64.deb sudo apt install ./mysql-community-server_8.4.3-1debian12_amd64.deb 最后这一步会提示输入密码。\n">
 <title>Debian安装，卸载MySQL8.4.x</title>
 
 
@@ -13,12 +13,12 @@
 
 
 <link rel="stylesheet" href="/scss/style.min.389e156f5e9bb13df5a924cfa99dfb9c39f3e01e68d9e146cd65bdae963be145.css"><meta property='og:title' content="Debian安装，卸载MySQL8.4.x">
-<meta property='og:description' content="卸载旧的安装包\n1 dpkg -l | grep -E &#39;(mysql|maria)&#39; 根据上述命令的输出情况卸载\n1 sudo apt purge 软件包 删除配置文件\n1 sudo rm -rf /etc/mysql /var/lib/mysql 下载 压缩包\n1 wget https://cdn.mysql.com//Downloads/MySQL-8.4/mysql-server_8.4.3-1debian12_amd64.deb-bundle.tar 解压\n1 2 3 mkdir mysql-server-8.4.x tar -xf mysql-server_8.4.3-1debian12_amd64.deb-bundle.tar -C mysql-server-8.4.x/ cd mysql-server-8.4.x 安装\n1 2 3 4 5 6 7 sudo apt install ./mysql-community-client-plugins_8.4.3-1debian12_amd64.deb sudo apt install ./mysql-community-client-core_8.4.3-1debian12_amd64.deb sudo apt install ./mysql-common_8.4.3-1debian12_amd64.deb sudo apt install ./mysql-community-client_8.4.3-1debian12_amd64.deb sudo apt install ./mysql-client_8.4.3-1debian12_amd64.deb sudo apt install ./mysql-community-server-core_8.4.3-1debian12_amd64.deb sudo apt install ./mysql-community-server_8.4.3-1debian12_amd64.deb 最后这一步会提示输入密码。\n">
+<meta property='og:description' content="** 卸载旧的安装包\n1 dpkg -l | grep -E &#39;(mysql|maria)&#39; 根据上述命令的输出情况卸载\n1 sudo apt purge 软件包 删除配置文件\n1 sudo rm -rf /etc/mysql /var/lib/mysql 下载 压缩包\n1 wget https://cdn.mysql.com//Downloads/MySQL-8.4/mysql-server_8.4.3-1debian12_amd64.deb-bundle.tar 解压\n1 2 3 mkdir mysql-server-8.4.x tar -xf mysql-server_8.4.3-1debian12_amd64.deb-bundle.tar -C mysql-server-8.4.x/ cd mysql-server-8.4.x 安装\n1 2 3 4 5 6 7 sudo apt install ./mysql-community-client-plugins_8.4.3-1debian12_amd64.deb sudo apt install ./mysql-community-client-core_8.4.3-1debian12_amd64.deb sudo apt install ./mysql-common_8.4.3-1debian12_amd64.deb sudo apt install ./mysql-community-client_8.4.3-1debian12_amd64.deb sudo apt install ./mysql-client_8.4.3-1debian12_amd64.deb sudo apt install ./mysql-community-server-core_8.4.3-1debian12_amd64.deb sudo apt install ./mysql-community-server_8.4.3-1debian12_amd64.deb 最后这一步会提示输入密码。\n">
 <meta property='og:url' content='https://blog.seektao.cc/p/241107125040/'>
 <meta property='og:site_name' content='寻道之旅博客'>
 <meta property='og:type' content='article'><meta property='article:section' content='Post' /><meta property='article:tag' content='mysql' /><meta property='article:published_time' content='2024-11-07T12:50:40&#43;08:00'/><meta property='article:modified_time' content='2024-11-07T12:50:40&#43;08:00'/>
 <meta name="twitter:title" content="Debian安装，卸载MySQL8.4.x">
-<meta name="twitter:description" content="卸载旧的安装包\n1 dpkg -l | grep -E &#39;(mysql|maria)&#39; 根据上述命令的输出情况卸载\n1 sudo apt purge 软件包 删除配置文件\n1 sudo rm -rf /etc/mysql /var/lib/mysql 下载 压缩包\n1 wget https://cdn.mysql.com//Downloads/MySQL-8.4/mysql-server_8.4.3-1debian12_amd64.deb-bundle.tar 解压\n1 2 3 mkdir mysql-server-8.4.x tar -xf mysql-server_8.4.3-1debian12_amd64.deb-bundle.tar -C mysql-server-8.4.x/ cd mysql-server-8.4.x 安装\n1 2 3 4 5 6 7 sudo apt install ./mysql-community-client-plugins_8.4.3-1debian12_amd64.deb sudo apt install ./mysql-community-client-core_8.4.3-1debian12_amd64.deb sudo apt install ./mysql-common_8.4.3-1debian12_amd64.deb sudo apt install ./mysql-community-client_8.4.3-1debian12_amd64.deb sudo apt install ./mysql-client_8.4.3-1debian12_amd64.deb sudo apt install ./mysql-community-server-core_8.4.3-1debian12_amd64.deb sudo apt install ./mysql-community-server_8.4.3-1debian12_amd64.deb 最后这一步会提示输入密码。\n">
+<meta name="twitter:description" content="** 卸载旧的安装包\n1 dpkg -l | grep -E &#39;(mysql|maria)&#39; 根据上述命令的输出情况卸载\n1 sudo apt purge 软件包 删除配置文件\n1 sudo rm -rf /etc/mysql /var/lib/mysql 下载 压缩包\n1 wget https://cdn.mysql.com//Downloads/MySQL-8.4/mysql-server_8.4.3-1debian12_amd64.deb-bundle.tar 解压\n1 2 3 mkdir mysql-server-8.4.x tar -xf mysql-server_8.4.3-1debian12_amd64.deb-bundle.tar -C mysql-server-8.4.x/ cd mysql-server-8.4.x 安装\n1 2 3 4 5 6 7 sudo apt install ./mysql-community-client-plugins_8.4.3-1debian12_amd64.deb sudo apt install ./mysql-community-client-core_8.4.3-1debian12_amd64.deb sudo apt install ./mysql-common_8.4.3-1debian12_amd64.deb sudo apt install ./mysql-community-client_8.4.3-1debian12_amd64.deb sudo apt install ./mysql-client_8.4.3-1debian12_amd64.deb sudo apt install ./mysql-community-server-core_8.4.3-1debian12_amd64.deb sudo apt install ./mysql-community-server_8.4.3-1debian12_amd64.deb 最后这一步会提示输入密码。\n">
     </head>
     <body class="
     article-page
@@ -301,7 +301,8 @@
     <section class="article-content">
     
     
-    <p>卸载旧的安装包</p>
+    <p>**
+卸载旧的安装包</p>
 <div class="highlight"><div class="chroma">
 <table class="lntable"><tr><td class="lntd">
 <pre tabindex="0" class="chroma"><code><span class="lnt">1
@@ -474,17 +475,6 @@
             
                 
 <article class="">
-    <a href="/p/250806141948/">
-        
-
-        <div class="article-details">
-            <h2 class="article-title">MySQL安装</h2>
-        </div>
-    </a>
-</article>
-            
-                
-<article class="">
     <a href="/p/250401120932/">
         
 
@@ -512,6 +502,17 @@
 
         <div class="article-details">
             <h2 class="article-title">Debian安装，卸载MySQL8.0.x</h2>
+        </div>
+    </a>
+</article>
+            
+                
+<article class="">
+    <a href="/p/2309010/">
+        
+
+        <div class="article-details">
+            <h2 class="article-title">Windows10安装多版本MySQL</h2>
         </div>
     </a>
 </article>

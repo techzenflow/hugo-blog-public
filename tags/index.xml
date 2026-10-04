@@ -6,7 +6,13 @@
         <generator>Hugo -- gohugo.io</generator>
         <language>zh-ch</language>
         <copyright>寻道之旅博客</copyright>
-        <lastBuildDate>Thu, 25 Dec 2025 22:25:57 +0800</lastBuildDate><atom:link href="https://blog.seektao.cc/tags/index.xml" rel="self" type="application/rss+xml" /><item>
+        <lastBuildDate>Sun, 20 Sep 2026 20:10:12 +0800</lastBuildDate><atom:link href="https://blog.seektao.cc/tags/index.xml" rel="self" type="application/rss+xml" /><item>
+            <title>Comfyui</title>
+            <link>https://blog.seektao.cc/tags/comfyui/</link>
+            <pubDate>Sun, 20 Sep 2026 20:10:12 +0800</pubDate>
+            <guid>https://blog.seektao.cc/tags/comfyui/</guid>
+            <description></description>
+        </item><item>
             <title>Bi</title>
             <link>https://blog.seektao.cc/tags/bi/</link>
             <pubDate>Thu, 25 Dec 2025 22:25:57 +0800</pubDate>
@@ -53,12 +59,6 @@
             <link>https://blog.seektao.cc/tags/s-ui/</link>
             <pubDate>Sun, 30 Nov 2025 12:44:44 +0800</pubDate>
             <guid>https://blog.seektao.cc/tags/s-ui/</guid>
-            <description></description>
-        </item><item>
-            <title>Comfyui</title>
-            <link>https://blog.seektao.cc/tags/comfyui/</link>
-            <pubDate>Sat, 29 Nov 2025 00:50:29 +0800</pubDate>
-            <guid>https://blog.seektao.cc/tags/comfyui/</guid>
             <description></description>
         </item><item>
             <title>Text-to-Image</title>
@@ -973,12 +973,6 @@
             <guid>https://blog.seektao.cc/tags/lab/</guid>
             <description></description>
         </item><item>
-            <title>Dujiaoka</title>
-            <link>https://blog.seektao.cc/tags/dujiaoka/</link>
-            <pubDate>Sun, 05 May 2024 16:05:43 +0800</pubDate>
-            <guid>https://blog.seektao.cc/tags/dujiaoka/</guid>
-            <description></description>
-        </item><item>
             <title>Ddns</title>
             <link>https://blog.seektao.cc/tags/ddns/</link>
             <pubDate>Fri, 03 May 2024 16:05:43 +0800</pubDate>
@@ -1319,12 +1313,6 @@
             <link>https://blog.seektao.cc/tags/%E5%A4%96%E9%93%BE%E5%9B%BE%E7%89%87/</link>
             <pubDate>Wed, 06 Sep 2023 14:07:10 +0800</pubDate>
             <guid>https://blog.seektao.cc/tags/%E5%A4%96%E9%93%BE%E5%9B%BE%E7%89%87/</guid>
-            <description></description>
-        </item><item>
-            <title>系统变量</title>
-            <link>https://blog.seektao.cc/tags/%E7%B3%BB%E7%BB%9F%E5%8F%98%E9%87%8F/</link>
-            <pubDate>Tue, 05 Sep 2023 14:07:10 +0800</pubDate>
-            <guid>https://blog.seektao.cc/tags/%E7%B3%BB%E7%BB%9F%E5%8F%98%E9%87%8F/</guid>
             <description></description>
         </item><item>
             <title>Unzip</title>

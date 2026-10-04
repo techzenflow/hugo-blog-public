@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="zh-ch" dir="ltr">
     <head><meta charset='utf-8'>
-<meta name='viewport' content='width=device-width, initial-scale=1'><meta name='description' content="PVE环境下OpenWrt扩容 按照官方指南在 PVE 下安装 OpenWrt，磁盘容量为镜像的容量，也就 100+M，实际可用几十 M，为了安装更多软件，需要对此进行扩容\n安装 OpenWrt 步骤参考：略\n">
+<meta name='viewport' content='width=device-width, initial-scale=1'><meta name='description' content="PVE 环境下 OpenWrt 扩容 按照官方指南在 PVE 下安装 OpenWrt，磁盘容量为镜像的容量，也就 100+M，实际可用几十 M，为了安装更多软件，需要对此进行扩容\n安装 OpenWrt 步骤参考：略\n">
 <title>OpenWrt指南</title>
 
 
@@ -13,12 +13,12 @@
 
 
 <link rel="stylesheet" href="/scss/style.min.389e156f5e9bb13df5a924cfa99dfb9c39f3e01e68d9e146cd65bdae963be145.css"><meta property='og:title' content="OpenWrt指南">
-<meta property='og:description' content="PVE环境下OpenWrt扩容 按照官方指南在 PVE 下安装 OpenWrt，磁盘容量为镜像的容量，也就 100+M，实际可用几十 M，为了安装更多软件，需要对此进行扩容\n安装 OpenWrt 步骤参考：略\n">
+<meta property='og:description' content="PVE 环境下 OpenWrt 扩容 按照官方指南在 PVE 下安装 OpenWrt，磁盘容量为镜像的容量，也就 100+M，实际可用几十 M，为了安装更多软件，需要对此进行扩容\n安装 OpenWrt 步骤参考：略\n">
 <meta property='og:url' content='https://blog.seektao.cc/p/240826140866/'>
 <meta property='og:site_name' content='寻道之旅博客'>
 <meta property='og:type' content='article'><meta property='article:section' content='Post' /><meta property='article:tag' content='openwrt' /><meta property='article:published_time' content='2024-08-26T14:08:06&#43;08:00'/><meta property='article:modified_time' content='2024-08-26T14:08:06&#43;08:00'/>
 <meta name="twitter:title" content="OpenWrt指南">
-<meta name="twitter:description" content="PVE环境下OpenWrt扩容 按照官方指南在 PVE 下安装 OpenWrt，磁盘容量为镜像的容量，也就 100+M，实际可用几十 M，为了安装更多软件，需要对此进行扩容\n安装 OpenWrt 步骤参考：略\n">
+<meta name="twitter:description" content="PVE 环境下 OpenWrt 扩容 按照官方指南在 PVE 下安装 OpenWrt，磁盘容量为镜像的容量，也就 100+M，实际可用几十 M，为了安装更多软件，需要对此进行扩容\n安装 OpenWrt 步骤参考：略\n">
     </head>
     <body class="
     article-page
@@ -255,9 +255,13 @@
             <nav class="toc-nav" id="TableOfContents">
                 
   <ol>
-    <li><a href="#pve环境下openwrt扩容">PVE环境下OpenWrt扩容</a></li>
+    <li><a href="#pve-环境下-openwrt-扩容">PVE 环境下 OpenWrt 扩容</a></li>
     <li><a href="#配置-ip-和-dns">配置 IP 和 DNS</a></li>
-    <li><a href="#安装软件">安装软件</a></li>
+    <li><a href="#安装软件">安装软件</a>
+      <ol>
+        <li><a href="#openclash">openclash</a></li>
+      </ol>
+    </li>
     <li><a href="#关闭防火墙">关闭防火墙</a></li>
     <li><a href="#openwrt-定时任务失效">openwrt 定时任务失效</a></li>
     <li><a href="#问题合集">问题合集</a>
@@ -350,9 +354,13 @@
             <nav class="toc-nav">
                 
   <ol>
-    <li><a href="#pve环境下openwrt扩容">PVE环境下OpenWrt扩容</a></li>
+    <li><a href="#pve-环境下-openwrt-扩容">PVE 环境下 OpenWrt 扩容</a></li>
     <li><a href="#配置-ip-和-dns">配置 IP 和 DNS</a></li>
-    <li><a href="#安装软件">安装软件</a></li>
+    <li><a href="#安装软件">安装软件</a>
+      <ol>
+        <li><a href="#openclash">openclash</a></li>
+      </ol>
+    </li>
     <li><a href="#关闭防火墙">关闭防火墙</a></li>
     <li><a href="#openwrt-定时任务失效">openwrt 定时任务失效</a></li>
     <li><a href="#问题合集">问题合集</a>
@@ -370,7 +378,7 @@
     <section class="article-content">
     
     
-    <h2 id="pve环境下openwrt扩容">PVE环境下OpenWrt扩容
+    <h2 id="pve-环境下-openwrt-扩容">PVE 环境下 OpenWrt 扩容
 </h2><p>按照官方指南在 PVE 下安装 OpenWrt，磁盘容量为镜像的容量，也就 100+M，实际可用几十 M，为了安装更多软件，需要对此进行扩容</p>
 <p>安装 OpenWrt 步骤参考：略</p>
 <p>具体方法：</p>
@@ -465,6 +473,45 @@
 <td class="lntd">
 <pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl">opkg update
 </span></span><span class="line"><span class="cl">opkg install 软件包名字
+</span></span></code></pre></td></tr></table>
+</div>
+</div><h3 id="openclash">openclash
+</h3><p>下载地址：<a class="link" href="https://github.com/vernesong/OpenClash/releases"  target="_blank" rel="noopener"
+    >https://github.com/vernesong/OpenClash/releases</a></p>
+<div class="highlight"><div class="chroma">
+<table class="lntable"><tr><td class="lntd">
+<pre tabindex="0" class="chroma"><code><span class="lnt">1
+</span><span class="lnt">2
+</span><span class="lnt">3
+</span><span class="lnt">4
+</span><span class="lnt">5
+</span><span class="lnt">6
+</span></code></pre></td>
+<td class="lntd">
+<pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl"><span class="c1"># [iptables for ipk]</span>
+</span></span><span class="line"><span class="cl">opkg update
+</span></span><span class="line"><span class="cl">opkg install bash iptables dnsmasq-full curl ca-bundle ipset ip-full iptables-mod-tproxy iptables-mod-extra ruby ruby-yaml kmod-tun kmod-inet-diag unzip luci-compat luci luci-base
+</span></span><span class="line"><span class="cl">curl -L --retry <span class="m">2</span> https://api.github.com/repos/vernesong/OpenClash/releases/latest -o /tmp/openclash_version
+</span></span><span class="line"><span class="cl"><span class="o">[</span> -f <span class="s2">&#34;/tmp/openclash_version&#34;</span> <span class="o">]</span> <span class="o">&amp;&amp;</span> <span class="nv">download_url</span><span class="o">=</span><span class="k">$(</span>cat /tmp/openclash_version <span class="p">|</span> jsonfilter -e <span class="s1">&#39;@.assets[*].browser_download_url&#39;</span> <span class="p">|</span> grep <span class="s1">&#39;\.ipk$&#39;</span><span class="k">)</span> <span class="o">&amp;&amp;</span> curl -L --retry <span class="m">2</span> <span class="s2">&#34;</span><span class="nv">$download_url</span><span class="s2">&#34;</span> -o /tmp/openclash.ipk <span class="o">||</span> <span class="nb">echo</span> <span class="s2">&#34;OpenClash last version get failed&#34;</span>
+</span></span><span class="line"><span class="cl"><span class="o">[</span> -f <span class="s2">&#34;/tmp/openclash.ipk&#34;</span> <span class="o">]</span> <span class="o">&amp;&amp;</span> opkg install /tmp/openclash.ipk <span class="o">||</span> <span class="nb">echo</span> <span class="s2">&#34;OpenClash download failed&#34;</span>
+</span></span></code></pre></td></tr></table>
+</div>
+</div><div class="highlight"><div class="chroma">
+<table class="lntable"><tr><td class="lntd">
+<pre tabindex="0" class="chroma"><code><span class="lnt">1
+</span><span class="lnt">2
+</span><span class="lnt">3
+</span><span class="lnt">4
+</span><span class="lnt">5
+</span><span class="lnt">6
+</span></code></pre></td>
+<td class="lntd">
+<pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl"><span class="c1"># [nftables for ipk]</span>
+</span></span><span class="line"><span class="cl">opkg update
+</span></span><span class="line"><span class="cl">opkg install bash dnsmasq-full curl ca-bundle ip-full ruby ruby-yaml kmod-tun kmod-inet-diag unzip kmod-nft-tproxy luci-compat luci luci-base
+</span></span><span class="line"><span class="cl">curl -L --retry <span class="m">2</span> https://api.github.com/repos/vernesong/OpenClash/releases/latest -o /tmp/openclash_version
+</span></span><span class="line"><span class="cl"><span class="o">[</span> -f <span class="s2">&#34;/tmp/openclash_version&#34;</span> <span class="o">]</span> <span class="o">&amp;&amp;</span> <span class="nv">download_url</span><span class="o">=</span><span class="k">$(</span>cat /tmp/openclash_version <span class="p">|</span> jsonfilter -e <span class="s1">&#39;@.assets[*].browser_download_url&#39;</span> <span class="p">|</span> grep <span class="s1">&#39;\.ipk$&#39;</span><span class="k">)</span> <span class="o">&amp;&amp;</span> curl -L --retry <span class="m">2</span> <span class="s2">&#34;</span><span class="nv">$download_url</span><span class="s2">&#34;</span> -o /tmp/openclash.ipk <span class="o">||</span> <span class="nb">echo</span> <span class="s2">&#34;OpenClash last version get failed&#34;</span>
+</span></span><span class="line"><span class="cl"><span class="o">[</span> -f <span class="s2">&#34;/tmp/openclash.ipk&#34;</span> <span class="o">]</span> <span class="o">&amp;&amp;</span> opkg install /tmp/openclash.ipk <span class="o">||</span> <span class="nb">echo</span> <span class="s2">&#34;OpenClash download failed&#34;</span>
 </span></span></code></pre></td></tr></table>
 </div>
 </div><h2 id="关闭防火墙">关闭防火墙
@@ -650,6 +697,39 @@
             
                 
 <article class="">
+    <a href="/p/261002224328/">
+        
+
+        <div class="article-details">
+            <h2 class="article-title">PVE安装alpine-linux，alpine-linux常用配置</h2>
+        </div>
+    </a>
+</article>
+            
+                
+<article class="">
+    <a href="/p/260522092650/">
+        
+
+        <div class="article-details">
+            <h2 class="article-title">夜族崛起服务器端搭建</h2>
+        </div>
+    </a>
+</article>
+            
+                
+<article class="">
+    <a href="/p/260520083217/">
+        
+
+        <div class="article-details">
+            <h2 class="article-title">桌面便签：记录备忘录，随时提醒</h2>
+        </div>
+    </a>
+</article>
+            
+                
+<article class="">
     <a href="/p/260412103609/">
         
 
@@ -666,39 +746,6 @@
 
         <div class="article-details">
             <h2 class="article-title">PVE环境安装immortalwrt</h2>
-        </div>
-    </a>
-</article>
-            
-                
-<article class="">
-    <a href="/p/260408204829/">
-        
-
-        <div class="article-details">
-            <h2 class="article-title">交换机配置DHCP</h2>
-        </div>
-    </a>
-</article>
-            
-                
-<article class="">
-    <a href="/p/260405100522/">
-        
-
-        <div class="article-details">
-            <h2 class="article-title">eve-ng-ce使用手册</h2>
-        </div>
-    </a>
-</article>
-            
-                
-<article class="">
-    <a href="/p/260403180703/">
-        
-
-        <div class="article-details">
-            <h2 class="article-title">eve-ng设备使用</h2>
         </div>
     </a>
 </article>

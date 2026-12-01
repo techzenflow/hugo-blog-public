@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
     <channel>
-        <title>Locales on 寻道之旅博客</title>
+        <title>Locales on 栈迹</title>
         <link>https://blog.seektao.cc/tags/locales/</link>
-        <description>Recent content in Locales on 寻道之旅博客</description>
+        <description>Recent content in Locales on 栈迹</description>
         <generator>Hugo -- gohugo.io</generator>
         <language>zh-ch</language>
-        <copyright>寻道之旅博客</copyright>
+        <copyright>栈迹</copyright>
         <lastBuildDate>Wed, 01 Nov 2023 14:07:10 +0800</lastBuildDate><atom:link href="https://blog.seektao.cc/tags/locales/index.xml" rel="self" type="application/rss+xml" /><item>
             <title>Debian11配置Locales</title>
             <link>https://blog.seektao.cc/p/2311001/</link>

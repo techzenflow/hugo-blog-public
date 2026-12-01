@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
     <channel>
-        <title>Outline on 寻道之旅博客</title>
+        <title>Outline on 栈迹</title>
         <link>https://blog.seektao.cc/tags/outline/</link>
-        <description>Recent content in Outline on 寻道之旅博客</description>
+        <description>Recent content in Outline on 栈迹</description>
         <generator>Hugo -- gohugo.io</generator>
         <language>zh-ch</language>
-        <copyright>寻道之旅博客</copyright>
+        <copyright>栈迹</copyright>
         <lastBuildDate>Wed, 04 Sep 2024 15:09:28 +0800</lastBuildDate><atom:link href="https://blog.seektao.cc/tags/outline/index.xml" rel="self" type="application/rss+xml" /><item>
             <title>outline，一款开源的文档知识库</title>
             <link>https://blog.seektao.cc/p/240904150928/</link>

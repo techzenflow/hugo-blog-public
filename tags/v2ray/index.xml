@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
     <channel>
-        <title>V2ray on 寻道之旅博客</title>
+        <title>V2ray on 栈迹</title>
         <link>https://blog.seektao.cc/tags/v2ray/</link>
-        <description>Recent content in V2ray on 寻道之旅博客</description>
+        <description>Recent content in V2ray on 栈迹</description>
         <generator>Hugo -- gohugo.io</generator>
         <language>zh-ch</language>
-        <copyright>寻道之旅博客</copyright>
+        <copyright>栈迹</copyright>
         <lastBuildDate>Sun, 02 Mar 2025 22:12:49 +0800</lastBuildDate><atom:link href="https://blog.seektao.cc/tags/v2ray/index.xml" rel="self" type="application/rss+xml" /><item>
             <title>v2rayA高级应用：指定 Docker 容器代理</title>
             <link>https://blog.seektao.cc/p/240909024137/</link>

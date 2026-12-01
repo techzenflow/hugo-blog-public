@@ -15,7 +15,7 @@
 <link rel="stylesheet" href="/scss/style.min.389e156f5e9bb13df5a924cfa99dfb9c39f3e01e68d9e146cd65bdae963be145.css"><meta property='og:title' content="Go切片在指定索引插入数组的的固定写法">
 <meta property='og:description' content="Go原生没有提供切片在指定索引添加元素或切片的方法，只有一个内置函数 apped()\n所以采用 apped() 实现 在指定索引插入元素\n以下为代码及分析\n1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 // append() 从中间下标i插入元素 aslice = []int{1, 2, 3, 4, 5} i := 3 // 下标 i newElement := 10 // 新的元素 /* 拆解步骤： 1. appen(a, b)：追加b元素到一个a切片 2. 为了实现从中间添加，把原来的分为两部分： 第一部分是 下标 i 前面的 记为 a 第二部分是 下标 i 后面的 3. 第二部分 再使用 appen() 和 下标 i 的元素 组成 一个新的切片 记为 b 4. 将 第一部分 a 和 新的切片 b 组成 数组 c */ a := aslice[:i] // 第一部分 a b := append([]int{newElement}, aslice[i:]...) c := append(a, b...) fmt.Println(&#34;原来的切片：&#34;, aslice) // 原来的数组： [1 2 3 4 5] fmt.Println(&#34;新的切片&#34;, c) // 新的数组 [1 2 3 10 4 5] // 简写为一个 newSlice := append(aslice[:i], append([]int{newElement}, aslice[i:]...)...) fmt.Println(&#34;简写：&#34;, newSlice) // 简写： [1 2 3 10 4 5] fmt.Println(&#34;固定格式为：append(切片[:下标], append(新的元素, 切片[下标:]...)...)&#34;) // 案例： 在切片aa []int{24,21,325,208,2370,32,65,321} 索引 index 为 5 处 新增一个切片bb []int{1,2,3} aa := []int{24, 21, 325, 208, 2370, 32, 65, 321} index := 5 bb := []int{1, 2, 3} aa = append(aa[:index], append(bb, aa[index:]...)...) fmt.Println(aa) // [24 21 325 208 2370 1 2 3 32 65 321] 封装为函数\n">
 <meta property='og:url' content='https://blog.seektao.cc/p/241007105758/'>
-<meta property='og:site_name' content='寻道之旅博客'>
+<meta property='og:site_name' content='栈迹'>
 <meta property='og:type' content='article'><meta property='article:section' content='Post' /><meta property='article:tag' content='go' /><meta property='article:tag' content='slice' /><meta property='article:published_time' content='2024-10-07T10:57:58&#43;08:00'/><meta property='article:modified_time' content='2024-10-07T10:58:55&#43;08:00'/>
 <meta name="twitter:title" content="Go切片在指定索引插入数组的的固定写法">
 <meta name="twitter:description" content="Go原生没有提供切片在指定索引添加元素或切片的方法，只有一个内置函数 apped()\n所以采用 apped() 实现 在指定索引插入元素\n以下为代码及分析\n1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 // append() 从中间下标i插入元素 aslice = []int{1, 2, 3, 4, 5} i := 3 // 下标 i newElement := 10 // 新的元素 /* 拆解步骤： 1. appen(a, b)：追加b元素到一个a切片 2. 为了实现从中间添加，把原来的分为两部分： 第一部分是 下标 i 前面的 记为 a 第二部分是 下标 i 后面的 3. 第二部分 再使用 appen() 和 下标 i 的元素 组成 一个新的切片 记为 b 4. 将 第一部分 a 和 新的切片 b 组成 数组 c */ a := aslice[:i] // 第一部分 a b := append([]int{newElement}, aslice[i:]...) c := append(a, b...) fmt.Println(&#34;原来的切片：&#34;, aslice) // 原来的数组： [1 2 3 4 5] fmt.Println(&#34;新的切片&#34;, c) // 新的数组 [1 2 3 10 4 5] // 简写为一个 newSlice := append(aslice[:i], append([]int{newElement}, aslice[i:]...)...) fmt.Println(&#34;简写：&#34;, newSlice) // 简写： [1 2 3 10 4 5] fmt.Println(&#34;固定格式为：append(切片[:下标], append(新的元素, 切片[下标:]...)...)&#34;) // 案例： 在切片aa []int{24,21,325,208,2370,32,65,321} 索引 index 为 5 处 新增一个切片bb []int{1,2,3} aa := []int{24, 21, 325, 208, 2370, 32, 65, 321} index := 5 bb := []int{1, 2, 3} aa = append(aa[:index], append(bb, aa[index:]...)...) fmt.Println(aa) // [24 21 325 208 2370 1 2 3 32 65 321] 封装为函数\n">
@@ -67,8 +67,8 @@
         
         
         <div class="site-meta">
-            <h1 class="site-name"><a href="/">寻道之旅博客</a></h1>
-            <h2 class="site-description">皈依佛法僧，回头观自性。仁者，欢迎你！</h2>
+            <h1 class="site-name"><a href="/">栈迹</a></h1>
+            <h2 class="site-description">折腾系统、搭建服务、写代码和踩坑排错的过程</h2>
         </div>
     </header><ol class="menu-social">
             
@@ -587,7 +587,7 @@
         
             2023 - 
         
-        2026 寻道之旅博客
+        2026 栈迹
     </section>
     
     <section class="powerby">

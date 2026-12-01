@@ -15,7 +15,7 @@
 <link rel="stylesheet" href="/scss/style.min.389e156f5e9bb13df5a924cfa99dfb9c39f3e01e68d9e146cd65bdae963be145.css"><meta property='og:title' content="nixos命令行安装（待续）">
 <meta property='og:description' content="简介 本文将以图文的方式，展示如何在虚拟机上安装 NixOS。\n大致步骤\n下载镜像 选择地区，世间 格式化磁盘 挂在磁盘 可供参考的文档\nNixOS 中文 准备 点击下载镜像：latest-nixos-minimal-x86_64-linux.iso\n进入安装界面\n">
 <meta property='og:url' content='https://blog.seektao.cc/p/250326202040/'>
-<meta property='og:site_name' content='寻道之旅博客'>
+<meta property='og:site_name' content='栈迹'>
 <meta property='og:type' content='article'><meta property='article:section' content='Post' /><meta property='article:tag' content='nixos' /><meta property='article:published_time' content='2025-03-26T20:20:40&#43;08:00'/><meta property='article:modified_time' content='2025-03-26T20:20:40&#43;08:00'/>
 <meta name="twitter:title" content="nixos命令行安装（待续）">
 <meta name="twitter:description" content="简介 本文将以图文的方式，展示如何在虚拟机上安装 NixOS。\n大致步骤\n下载镜像 选择地区，世间 格式化磁盘 挂在磁盘 可供参考的文档\nNixOS 中文 准备 点击下载镜像：latest-nixos-minimal-x86_64-linux.iso\n进入安装界面\n">
@@ -67,8 +67,8 @@
         
         
         <div class="site-meta">
-            <h1 class="site-name"><a href="/">寻道之旅博客</a></h1>
-            <h2 class="site-description">皈依佛法僧，回头观自性。仁者，欢迎你！</h2>
+            <h1 class="site-name"><a href="/">栈迹</a></h1>
+            <h2 class="site-description">折腾系统、搭建服务、写代码和踩坑排错的过程</h2>
         </div>
     </header><ol class="menu-social">
             
@@ -374,9 +374,9 @@
 </h2><p>点击下载镜像：<a class="link" href="https://channels.nixos.org/nixos-24.11/latest-nixos-minimal-x86_64-linux.iso"  target="_blank" rel="noopener"
     >latest-nixos-minimal-x86_64-linux.iso</a></p>
 <p>进入安装界面</p>
-<p><img alt="图片.png" class="gallery-image" data-flex-basis="320px" data-flex-grow="133" height="1050" loading="lazy" sizes="(max-width: 767px) calc(100vw - 30px), (max-width: 1023px) 700px, (max-width: 1279px) 950px, 1232px" src="https://s2.loli.net/2025/03/26/NoT9qpyr4xV3jXv.png" srcset="/NoT9qpyr4xV3jXv_4739890861255351929_hu_167888af57cec8fe.png 800w, https://s2.loli.net/2025/03/26/NoT9qpyr4xV3jXv.png 1400w" width="1400"></p>
+<p><img alt="图片.png" class="gallery-image" data-flex-basis="320px" data-flex-grow="133" height="1050" loading="lazy" sizes="(max-width: 767px) calc(100vw - 30px), (max-width: 1023px) 700px, (max-width: 1279px) 950px, 1232px" src="https://s2.loli.net/2025/03/26/NoT9qpyr4xV3jXv.png" srcset="/NoT9qpyr4xV3jXv_4739890861255351929_hu_b53b75a5760ca372.png 800w, https://s2.loli.net/2025/03/26/NoT9qpyr4xV3jXv.png 1400w" width="1400"></p>
 <p>选择第一个，进入命令行</p>
-<p><img alt="图片.png" class="gallery-image" data-flex-basis="432px" data-flex-grow="180" height="700" loading="lazy" sizes="(max-width: 767px) calc(100vw - 30px), (max-width: 1023px) 700px, (max-width: 1279px) 950px, 1232px" src="https://s2.loli.net/2025/03/26/GVnxQNw6qHjmPRk.png" srcset="/GVnxQNw6qHjmPRk_17509572304287428501_hu_e0a5412d2aff481e.png 800w, https://s2.loli.net/2025/03/26/GVnxQNw6qHjmPRk.png 1260w" width="1260"></p>
+<p><img alt="图片.png" class="gallery-image" data-flex-basis="432px" data-flex-grow="180" height="700" loading="lazy" sizes="(max-width: 767px) calc(100vw - 30px), (max-width: 1023px) 700px, (max-width: 1279px) 950px, 1232px" src="https://s2.loli.net/2025/03/26/GVnxQNw6qHjmPRk.png" srcset="/GVnxQNw6qHjmPRk_17509572304287428501_hu_8f4c982db76f7ab1.png 800w, https://s2.loli.net/2025/03/26/GVnxQNw6qHjmPRk.png 1260w" width="1260"></p>
 <h2 id="连接网络">连接网络
 </h2><p>如果你是实体机，可以插上网络直连网络，或者通过WiFi连接</p>
 <p>WiFi连接跟着以下步骤</p>
@@ -396,7 +396,7 @@
 </span></span><span class="line"><span class="cl">systemctl start wpa_supplicant
 </span></span></code></pre></td></tr></table>
 </div>
-</div><p><img alt="图片.png" class="gallery-image" data-flex-basis="432px" data-flex-grow="180" height="700" loading="lazy" sizes="(max-width: 767px) calc(100vw - 30px), (max-width: 1023px) 700px, (max-width: 1279px) 950px, 1232px" src="https://s2.loli.net/2025/03/26/ENpHaQUvV5PjLXs.png" srcset="/ENpHaQUvV5PjLXs_12373283360618069397_hu_a0ecbdb34b7bcc83.png 800w, https://s2.loli.net/2025/03/26/ENpHaQUvV5PjLXs.png 1260w" width="1260"></p>
+</div><p><img alt="图片.png" class="gallery-image" data-flex-basis="432px" data-flex-grow="180" height="700" loading="lazy" sizes="(max-width: 767px) calc(100vw - 30px), (max-width: 1023px) 700px, (max-width: 1279px) 950px, 1232px" src="https://s2.loli.net/2025/03/26/ENpHaQUvV5PjLXs.png" srcset="/ENpHaQUvV5PjLXs_12373283360618069397_hu_244c09d0ee4e8476.png 800w, https://s2.loli.net/2025/03/26/ENpHaQUvV5PjLXs.png 1260w" width="1260"></p>
 <p>使用 <code>wpa_cli</code>配置网络</p>
 <p>。。。</p>
 
@@ -499,7 +499,7 @@
         
             2023 - 
         
-        2026 寻道之旅博客
+        2026 栈迹
     </section>
     
     <section class="powerby">

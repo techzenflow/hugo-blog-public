@@ -1,0 +1,634 @@
+<!DOCTYPE html>
+<html lang="zh-ch" dir="ltr">
+    <head><meta charset='utf-8'>
+<meta name='viewport' content='width=device-width, initial-scale=1'><meta name='description' content="问题 1： 错误代码：0x800704f8 你不能访问此共享文件夹，因为你组织的安全策略阻止未经身份验证的来宾访问。这些策略可帮助保护你的电脑免受网络上不安全设备或恶意设备的威胁。\n">
+<title>Windows11无法连接Windows 10共享出来的打印机</title>
+
+
+<link rel="canonical" href="https://blog.seektao.cc/p/261023192757/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&display=swap">
+
+
+<link rel="stylesheet" href="/scss/style.min.389e156f5e9bb13df5a924cfa99dfb9c39f3e01e68d9e146cd65bdae963be145.css"><meta property='og:title' content="Windows11无法连接Windows 10共享出来的打印机">
+<meta property='og:description' content="问题 1： 错误代码：0x800704f8 你不能访问此共享文件夹，因为你组织的安全策略阻止未经身份验证的来宾访问。这些策略可帮助保护你的电脑免受网络上不安全设备或恶意设备的威胁。\n">
+<meta property='og:url' content='https://blog.seektao.cc/p/261023192757/'>
+<meta property='og:site_name' content='栈迹'>
+<meta property='og:type' content='article'><meta property='article:section' content='Post' /><meta property='article:published_time' content='2026-10-23T19:27:57&#43;08:00'/><meta property='article:modified_time' content='2026-10-23T19:27:57&#43;08:00'/>
+<meta name="twitter:title" content="Windows11无法连接Windows 10共享出来的打印机">
+<meta name="twitter:description" content="问题 1： 错误代码：0x800704f8 你不能访问此共享文件夹，因为你组织的安全策略阻止未经身份验证的来宾访问。这些策略可帮助保护你的电脑免受网络上不安全设备或恶意设备的威胁。\n">
+    </head>
+    <body class="
+    article-page
+    ">
+    <script>
+        (function() {
+            const colorSchemeKey = 'StackColorScheme';
+            if(!localStorage.getItem(colorSchemeKey)){
+                localStorage.setItem(colorSchemeKey, "auto");
+            }
+        })();
+    </script><script>
+    (function() {
+        const colorSchemeKey = 'StackColorScheme';
+        const colorSchemeItem = localStorage.getItem(colorSchemeKey);
+        const supportDarkMode = window.matchMedia('(prefers-color-scheme: dark)').matches === true;
+
+        if (colorSchemeItem == 'dark' || colorSchemeItem === 'auto' && supportDarkMode) {
+            
+
+            document.documentElement.dataset.scheme = 'dark';
+        } else {
+            document.documentElement.dataset.scheme = 'light';
+        }
+    })();
+</script>
+<div class="container main-container flex on-phone--column extended"><aside class="sidebar left-sidebar sticky ">
+    <button class="hamburger hamburger--spin" type="button" id="toggle-menu" aria-label="">
+        <span class="hamburger-box">
+            <span class="hamburger-inner"></span>
+        </span>
+    </button>
+
+    <header>
+        <figure class="site-avatar">
+                <a href="/">
+                    <img src="" 
+                        width=""
+                        height=""
+                        class="site-logo"
+                        loading="lazy"
+                        alt="Avatar">
+                </a>
+                
+            </figure>
+        
+        
+        <div class="site-meta">
+            <h1 class="site-name"><a href="/">栈迹</a></h1>
+            <h2 class="site-description">折腾系统、搭建服务、写代码和踩坑排错的过程</h2>
+        </div>
+    </header><ol class="menu-social">
+            
+                <li>
+                    <a 
+                        href='https://space.bilibili.com/481543302'
+                        
+                        title="Bilibili"
+                        rel="me"
+                    >
+                        
+                        
+                            <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-brand-bilibili" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path stroke="none" d="M0 0h24v24H0z" fill="none"></path>
+    <path d="M3 10a4 4 0 0 1 4 -4h10a4 4 0 0 1 4 4v6a4 4 0 0 1 -4 4h-10a4 4 0 0 1 -4 -4v-6z"></path>
+    <path d="M8 3l2 3"></path>
+    <path d="M16 3l-2 3"></path>
+    <path d="M9 13v-2"></path>
+    <path d="M15 11v2"></path>
+  </svg>
+                        
+                    </a>
+                </li>
+            
+                <li>
+                    <a 
+                        href='https://github.com/techzenflow'
+                        
+                        title="GitHub"
+                        rel="me"
+                    >
+                        
+                        
+                            <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-brand-github" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M9 19c-4.3 1.4 -4.3 -2.5 -6 -3m12 5v-3.5c0 -1 .1 -1.4 -.5 -2c2.8 -.3 5.5 -1.4 5.5 -6a4.6 4.6 0 0 0 -1.3 -3.2a4.2 4.2 0 0 0 -.1 -3.2s-1.1 -.3 -3.5 1.3a12.3 12.3 0 0 0 -6.2 0c-2.4 -1.6 -3.5 -1.3 -3.5 -1.3a4.2 4.2 0 0 0 -.1 3.2a4.6 4.6 0 0 0 -1.3 3.2c0 4.6 2.7 5.7 5.5 6c-.6 .6 -.6 1.2 -.5 2v3.5" />
+</svg>
+
+
+
+                        
+                    </a>
+                </li>
+            
+        </ol><ol class="menu" id="main-menu">
+        
+        
+        
+        <li >
+            <a href='/' >
+                
+                    <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-home" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path stroke="none" d="M0 0h24v24H0z"/>
+  <polyline points="5 12 3 12 12 3 21 12 19 12" />
+  <path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2 -2v-7" />
+  <path d="M9 21v-6a2 2 0 0 1 2 -2h2a2 2 0 0 1 2 2v6" />
+</svg>
+
+
+
+                
+                <span>主页</span>
+            </a>
+        </li>
+        
+        
+        <li >
+            <a href='/search/' >
+                
+                    <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-search" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path stroke="none" d="M0 0h24v24H0z"/>
+  <circle cx="10" cy="10" r="7" />
+  <line x1="21" y1="21" x2="15" y2="15" />
+</svg>
+
+
+
+                
+                <span>搜索</span>
+            </a>
+        </li>
+        
+        
+        <li >
+            <a href='/archives/' >
+                
+                    <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-archive" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path stroke="none" d="M0 0h24v24H0z"/>
+  <rect x="3" y="4" width="18" height="4" rx="2" />
+  <path d="M5 8v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2 -2v-10" />
+  <line x1="10" y1="12" x2="14" y2="12" />
+</svg>
+
+
+
+                
+                <span>归档</span>
+            </a>
+        </li>
+        
+        
+        <li >
+            <a href='/about/' >
+                
+                    <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-user" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path stroke="none" d="M0 0h24v24H0z"/>
+  <circle cx="12" cy="7" r="4" />
+  <path d="M6 21v-2a4 4 0 0 1 4 -4h4a4 4 0 0 1 4 4v2" />
+</svg>
+
+
+
+                
+                <span>关于</span>
+            </a>
+        </li>
+        
+        
+        <li >
+            <a href='/links/' >
+                
+                    <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-link" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path stroke="none" d="M0 0h24v24H0z"/>
+  <path d="M10 14a3.5 3.5 0 0 0 5 0l4 -4a3.5 3.5 0 0 0 -5 -5l-.5 .5" />
+  <path d="M14 10a3.5 3.5 0 0 0 -5 0l-4 4a3.5 3.5 0 0 0 5 5l.5 -.5" />
+</svg>
+
+
+
+                
+                <span>链接</span>
+            </a>
+        </li>
+        
+        <li class="menu-bottom-section">
+            <ol class="menu">
+
+                
+                    <li id="dark-mode-toggle">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-toggle-left" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path stroke="none" d="M0 0h24v24H0z"/>
+  <circle cx="8" cy="12" r="2" />
+  <rect x="2" y="6" width="20" height="12" rx="6" />
+</svg>
+
+
+
+                        <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-toggle-right" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path stroke="none" d="M0 0h24v24H0z"/>
+  <circle cx="16" cy="12" r="2" />
+  <rect x="2" y="6" width="20" height="12" rx="6" />
+</svg>
+
+
+
+                        <span></span>
+                    </li>
+                
+            </ol>
+        </li>
+    </ol>
+</aside>
+
+    <aside class="sidebar right-sidebar sticky">
+        
+            
+                
+    <section class="widget archives">
+        <div class="widget-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-hash" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path stroke="none" d="M0 0h24v24H0z"/>
+  <line x1="5" y1="9" x2="19" y2="9" />
+  <line x1="5" y1="15" x2="19" y2="15" />
+  <line x1="11" y1="4" x2="7" y2="20" />
+  <line x1="17" y1="4" x2="13" y2="20" />
+</svg>
+
+
+
+        </div>
+        <h2 class="widget-title section-title"></h2>
+        
+        <div class="widget--toc">
+            <nav class="toc-nav" id="TableOfContents">
+                
+  <ol>
+    <li><a href="#问题-1">问题 1：</a>
+      <ol>
+        <li><a href="#-方案一修改组策略适用于-windows-专业版企业版">🛠️ 方案一：修改组策略（适用于 Windows 专业版/企业版）</a></li>
+        <li><a href="#-方案二修改注册表适用于-windows-家庭版等无组策略版本">🛠️ 方案二：修改注册表（适用于 Windows 家庭版等无组策略版本）</a></li>
+      </ol>
+    </li>
+    <li><a href="#问题-2">问题 2</a>
+      <ol>
+        <li><a href="#-方法一禁用-smb-签名最可能的原因">🛠️ 方法一：禁用 SMB 签名（最可能的原因）</a></li>
+      </ol>
+    </li>
+    <li><a href="#问题-3">问题 3</a>
+      <ol>
+        <li><a href="#方法一修改注册表针对-rpc-连接限制">方法一：修改注册表（针对 RPC 连接限制）</a></li>
+      </ol>
+    </li>
+    <li><a href="#问题-4">问题 4</a>
+      <ol>
+        <li><a href="#-优先尝试修改组策略最直接">🛠️ 优先尝试：修改组策略（最直接）</a></li>
+      </ol>
+    </li>
+    <li><a href="#部分操作卡住查看这个">部分操作卡住，查看这个</a></li>
+  </ol>
+
+            </nav>
+        </div>
+    </section>
+
+            
+        
+    </aside>
+
+
+            <main class="main full-width">
+    <article class="main-article">
+    <header class="article-header">
+
+    <div class="article-details">
+    
+    <header class="article-category">
+        
+            
+            
+            
+            <a href="/categories/windows/" style="background-color: hsl(330, 60%, 84%); color: hsl(330, 60%, 15%);">
+                Windows
+            </a>
+        
+    </header>
+    
+
+    <div class="article-title-wrapper">
+        <h2 class="article-title">
+            <a href="/p/261023192757/">Windows11无法连接Windows 10共享出来的打印机</a>
+        </h2>
+    
+        
+    </div>
+
+    
+    
+    
+    
+    
+    
+    
+    <footer class="article-meta">
+        
+            <div class="inline-meta">
+                
+                    <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-calendar-time" width="56" height="56" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path stroke="none" d="M0 0h24v24H0z"/>
+  <path d="M11.795 21h-6.795a2 2 0 0 1 -2 -2v-12a2 2 0 0 1 2 -2h12a2 2 0 0 1 2 2v4" />
+  <circle cx="18" cy="18" r="4" />
+  <path d="M15 3v4" />
+  <path d="M7 3v4" />
+  <path d="M3 11h16" />
+  <path d="M18 16.496v1.504l1 1" />
+</svg>
+                    <time class="article-time--published" datetime='2026-10-23T19:27:57&#43;08:00'>Oct 23, 2026</time>
+                
+
+                
+            </div>
+        
+
+        
+
+        
+    </footer>
+    
+</div>
+
+</header>
+
+    
+    <aside class="article-toc">
+        <details>
+            <summary>
+                <div class="article-toc-title">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-chevron-right"><path stroke="none" d="M0 0h24v24H0z" fill="none"/><path d="M9 6l6 6l-6 6" /></svg>
+                    <span></span>
+                </div>
+            </summary>
+            <nav class="toc-nav">
+                
+  <ol>
+    <li><a href="#问题-1">问题 1：</a>
+      <ol>
+        <li><a href="#-方案一修改组策略适用于-windows-专业版企业版">🛠️ 方案一：修改组策略（适用于 Windows 专业版/企业版）</a></li>
+        <li><a href="#-方案二修改注册表适用于-windows-家庭版等无组策略版本">🛠️ 方案二：修改注册表（适用于 Windows 家庭版等无组策略版本）</a></li>
+      </ol>
+    </li>
+    <li><a href="#问题-2">问题 2</a>
+      <ol>
+        <li><a href="#-方法一禁用-smb-签名最可能的原因">🛠️ 方法一：禁用 SMB 签名（最可能的原因）</a></li>
+      </ol>
+    </li>
+    <li><a href="#问题-3">问题 3</a>
+      <ol>
+        <li><a href="#方法一修改注册表针对-rpc-连接限制">方法一：修改注册表（针对 RPC 连接限制）</a></li>
+      </ol>
+    </li>
+    <li><a href="#问题-4">问题 4</a>
+      <ol>
+        <li><a href="#-优先尝试修改组策略最直接">🛠️ 优先尝试：修改组策略（最直接）</a></li>
+      </ol>
+    </li>
+    <li><a href="#部分操作卡住查看这个">部分操作卡住，查看这个</a></li>
+  </ol>
+
+            </nav>
+        </details>
+    </aside>
+    
+
+    <section class="article-content">
+    
+    
+    <h2 id="问题-1">问题 1：
+</h2><p>错误代码：0x800704f8
+你不能访问此共享文件夹，因为你组织的安全策略阻止未经身份验证的来宾访问。这些策略可帮助保护你的电脑免受网络上不安全设备或恶意设备的威胁。</p>
+<p><img alt="图片.png" class="gallery-image" data-flex-basis="382px" data-flex-grow="159" height="387" loading="lazy" sizes="(max-width: 767px) calc(100vw - 30px), (max-width: 1023px) 700px, (max-width: 1279px) 950px, 1232px" src="https://img.muzhe.eu.org/2026/10/fc95a5948f312656f81d93ac5c7542ba.webp" width="616"></p>
+<h3 id="-方案一修改组策略适用于-windows-专业版企业版">🛠️ 方案一：修改组策略（适用于 Windows 专业版/企业版）
+</h3><ol>
+<li>按下键盘上的 <code>Win + R</code> 组合键，输入 <code>gpedit.msc</code> 并按回车，打开“本地组策略编辑器”。</li>
+<li>在左侧导航栏依次展开：<strong>计算机配置</strong> → <strong>管理模板</strong> → <strong>网络</strong> → <strong>Lanman 工作站</strong>。</li>
+<li>在右侧窗口双击 <strong>“启用不安全的来宾登录”</strong> 策略。</li>
+<li>选择 <strong>“已启用”</strong>，然后点击“确定”保存。</li>
+<li>重启电脑后尝试重新访问共享文件夹。</li>
+</ol>
+<h3 id="-方案二修改注册表适用于-windows-家庭版等无组策略版本">🛠️ 方案二：修改注册表（适用于 Windows 家庭版等无组策略版本）
+</h3><ol>
+<li>按下 <code>Win + R</code> 组合键，输入 <code>regedit</code> 并按回车，打开“注册表编辑器”。</li>
+<li>定位到以下路径：
+<code>HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Services\LanmanWorkstation\Parameters</code></li>
+<li>在右侧空白处右键点击，选择 <strong>“新建”</strong> → <strong>“DWORD (32 位) 值”</strong>，将其命名为 <strong><code>AllowInsecureGuestAuth</code></strong>。</li>
+<li>双击新建的值，将“数值数据”修改为 <strong><code>1</code></strong>，点击“确定”。</li>
+<li>关闭注册表并重启电脑即可。</li>
+</ol>
+<h2 id="问题-2">问题 2
+</h2><p>第一步完成之后出现了：出现了扩展错误。</p>
+<p><img alt="图片.png" class="gallery-image" data-flex-basis="505px" data-flex-grow="210" height="249" loading="lazy" sizes="(max-width: 767px) calc(100vw - 30px), (max-width: 1023px) 700px, (max-width: 1279px) 950px, 1232px" src="https://img.muzhe.eu.org/2026/10/cbcbc4081d1e2e981af0db39c7398e67.webp" width="524"></p>
+<p>从 <code>0x800704f8</code> 到“出现了扩展错误”，这说明系统的安全策略在拦截来宾登录（错误代码 0x800704f8）之后，又在协议协商阶段（扩展错误）遇到了阻碍。问题很可能出在<strong>Windows 11（尤其是 24H2 版本）默认强制启用了 SMB 签名</strong>，而目标设备（如旧版 NAS 或 Windows 7）可能不支持。</p>
+<p>你可以按照以下顺序排查，通常第一步就能解决问题：</p>
+<h3 id="-方法一禁用-smb-签名最可能的原因">🛠️ 方法一：禁用 SMB 签名（最可能的原因）
+</h3><ol>
+<li>在任务栏搜索框输入 <code>PowerShell</code>，右键点击“Windows PowerShell”，选择 <strong>“以管理员身份运行”</strong>。</li>
+<li>在弹出的窗口中，依次输入并执行以下两条命令（每输入一条按一次回车）：
+<ul>
+<li><code>Set-SmbClientConfiguration -RequireSecuritySignature $false</code></li>
+<li><code>Set-SmbServerConfiguration -RequireSecuritySignature $false</code></li>
+</ul>
+</li>
+<li>如果系统询问是否确认，输入 <code>Y</code> 并回车。</li>
+<li><strong>重启电脑</strong>，然后再次尝试访问 <code>\\192.168.50.101</code>。</li>
+</ol>
+<h2 id="问题-3">问题 3
+</h2><p>Windows 无法连接到打印机。请检查打印机名并重试。如果这是网络打印机，请确保打印机已打开，并且打印机地址正确。</p>
+<p><img alt="img" class="gallery-image" data-flex-basis="571px" data-flex-grow="237" height="704" loading="lazy" sizes="(max-width: 767px) calc(100vw - 30px), (max-width: 1023px) 700px, (max-width: 1279px) 950px, 1232px" src="https://img.muzhe.eu.org/2026/10/4e902d70157d3897068f6e5c45ced139.webp" srcset="/4e902d70157d3897068f6e5c45ced139_8722742272765202525_hu_1ce8747232d718a.webp 800w, /4e902d70157d3897068f6e5c45ced139_8722742272765202525_hu_78f6c147c141efc2.webp 1600w, https://img.muzhe.eu.org/2026/10/4e902d70157d3897068f6e5c45ced139.webp 1675w" width="1675"></p>
+<h3 id="方法一修改注册表针对-rpc-连接限制">方法一：修改注册表（针对 RPC 连接限制）
+</h3><p>这是微软官方针对网络打印机连接问题推荐的修复方案，旨在解决因系统安全更新导致的 RPC 身份验证失败。</p>
+<ol>
+<li>
+<p>在<strong>连接打印机的那台电脑（主机）</strong> 上，按下 <code>Win + R</code>，输入 <code>regedit</code> 并回车。</p>
+</li>
+<li>
+<p>导航至路径：<code>HKEY_LOCAL_MACHINE\SOFTWARE\Policies\Microsoft\Windows NT\Printers\RPC</code>。</p>
+
+    <blockquote>
+        <p>如果<code>Printers</code>文件夹下没有<code>RPC</code>文件夹，请右键点击<code>Printers</code> -&gt; 新建 -&gt; 项，命名为<code>RPC</code>。</p>
+
+    </blockquote>
+</li>
+<li>
+<p>在<code>RPC</code>文件夹的右侧空白处，右键点击 -&gt; 新建 -&gt; <strong>DWORD (32 位) 值</strong>，命名为 <code>RpcUseNamedPipeProtocol</code>。</p>
+</li>
+<li>
+<p>双击 <code>RpcUseNamedPipeProtocol</code>，将数值数据修改为 <code>1</code>，点击确定。</p>
+</li>
+<li>
+<p><strong>关键步骤</strong>：按下 <code>Win + R</code>，输入 <code>services.msc</code> 并回车，在服务列表中找到 <strong>Print Spooler</strong>，右键点击并选择 <strong>“重新启动”</strong>（如果未运行则选择“启动”）。</p>
+</li>
+</ol>
+<p><img alt="image-20261023213139126" class="gallery-image" data-flex-basis="259px" data-flex-grow="108" height="887" loading="lazy" sizes="(max-width: 767px) calc(100vw - 30px), (max-width: 1023px) 700px, (max-width: 1279px) 950px, 1232px" src="https://img.muzhe.eu.org/2026/10/c770399ea4e4aff1fb1648c8640152bd.png" srcset="/c770399ea4e4aff1fb1648c8640152bd_1930657822000438281_hu_58bfc3892223aec3.png 800w, https://img.muzhe.eu.org/2026/10/c770399ea4e4aff1fb1648c8640152bd.png 960w" width="960"></p>
+<p>提到的 <code>Printers</code> 项和 <code>RPC</code> 项在默认系统里确实可能不存在，需要手动建出来。</p>
+<p>可以按下面的步骤往下操作：</p>
+<ol>
+<li><strong>新建 Printers 项</strong>：在左侧选中 <code>Windows NT</code> 文件夹，在它上面<strong>右键</strong> -&gt; 点击 <strong>“新建”</strong> -&gt; 选择 <strong>“项”</strong>，命名为 <code>Printers</code>。</li>
+<li><strong>新建 RPC 项</strong>：在刚刚建好的 <code>Printers</code> 上<strong>右键</strong> -&gt; <strong>“新建”</strong> -&gt; <strong>“项”</strong>，命名为 <code>RPC</code>。</li>
+<li><strong>创建数值</strong>：选中 <code>RPC</code> 项，在右侧空白处<strong>右键</strong> -&gt; <strong>“新建”</strong> -&gt; 选择 <strong>“DWORD (32 位) 值”</strong>，命名为 <code>RpcUseNamedPipeProtocol</code>，双击把数值数据改为 <code>1</code> 后点击确定。</li>
+<li><strong>补充另一组策略</strong>：顺便在 <code>Printers</code> 项上<strong>右键</strong> -&gt; <strong>“新建”</strong> -&gt; <strong>“项”</strong>，命名为 <code>RPC</code>（如果同一层级下已有 RPC 则直接选中）。然后在右侧空白处<strong>右键</strong> -&gt; <strong>“新建”</strong> -&gt; <strong>“DWORD (32 位) 值”</strong>，命名为 <code>RpcAuthnLevelPrivacyEnabled</code>，双击将数值数据设为 <code>0</code>。</li>
+</ol>
+<p>完成以上注册表修改后，按下 <code>Win + R</code> 输入 <code>services.msc</code> 打开服务窗口，找到并右键重启 <strong>Print Spooler</strong> 服务，然后再尝试连接打印机就行。</p>
+<h2 id="问题-4">问题 4
+</h2><p>操作无法完成（错误 0x00000709）。
+再次检查打印机名称，并确保打印机已连接到网络。</p>
+<p><img alt="图片.png" class="gallery-image" data-flex-basis="435px" data-flex-grow="181" height="287" loading="lazy" sizes="(max-width: 767px) calc(100vw - 30px), (max-width: 1023px) 700px, (max-width: 1279px) 950px, 1232px" src="https://img.muzhe.eu.org/2026/10/91bc44693c4834c33a25ff9d17f3b98e.webp" width="521"></p>
+<p>错误代码 <code>0x00000709</code> 通常意味着系统在解析打印机的网络地址或识别默认打印机名称时出现了偏差，与网络连通性关系不大。</p>
+<p>针对你正在连接的 <strong>HP LaserJet Pro MFP M125-M126</strong>，可以按以下步骤排查：</p>
+<h3 id="-优先尝试修改组策略最直接">🛠️ 优先尝试：修改组策略（最直接）
+</h3><ol>
+<li>按 <code>Win + R</code> 输入 <code>gpedit.msc</code> 打开“本地组策略编辑器”。</li>
+<li>依次展开：<strong>计算机配置</strong> → <strong>管理模板</strong> → <strong>打印机</strong>。</li>
+<li>双击 <strong>“配置 RPC 连接设置”</strong>，选择 <strong>“已启用”</strong>。</li>
+<li>在下方选项的下拉菜单中，将协议改为 <strong>“RPC over Named Pipes”</strong>（或“命名管道”），点击确定。</li>
+<li>重启电脑后再试。</li>
+</ol>
+<h2 id="部分操作卡住查看这个">部分操作卡住，查看这个
+</h2><p>如果部分操作卡住，关于更多详情，可以查看：<a class="link" href="https://chat.deepseek.com/share/c416vrjdbazsz8yzrq"  target="_blank" rel="noopener"
+    >Windows 共享访问错误解决</a></p>
+
+</section>
+
+
+    <footer class="article-footer">
+    
+
+    <section>
+        页面浏览量<span id="vercount_value_page_pv">Loading</span>
+    </section>
+</footer>
+
+    
+</article>
+
+    
+
+    
+
+<aside>
+    <h2 class="section-title"></h2>
+    <div class="subsection-list">
+        <div class="article-list--tile">
+            
+                
+<article class="">
+    <a href="/p/260422235623/">
+        
+
+        <div class="article-details">
+            <h2 class="article-title">Windows实用鲜为人知的技巧：win&#43;r快速启动程序与命令、cmd命令提示符、环境变量与脚本变量管理、批处理脚本开发</h2>
+        </div>
+    </a>
+</article>
+            
+                
+<article class="">
+    <a href="/p/260419223415/">
+        
+
+        <div class="article-details">
+            <h2 class="article-title">Windows备份，恢复驱动</h2>
+        </div>
+    </a>
+</article>
+            
+                
+<article class="">
+    <a href="/p/260408093623/">
+        
+
+        <div class="article-details">
+            <h2 class="article-title">Windows远程桌面修改端口</h2>
+        </div>
+    </a>
+</article>
+            
+                
+<article class="">
+    <a href="/p/251211085423/">
+        
+
+        <div class="article-details">
+            <h2 class="article-title">rsync，windows环境下使用</h2>
+        </div>
+    </a>
+</article>
+            
+                
+<article class="">
+    <a href="/p/251121190709/">
+        
+
+        <div class="article-details">
+            <h2 class="article-title">windows系统封装</h2>
+        </div>
+    </a>
+</article>
+            
+        </div>
+    </div>
+</aside>
+
+     
+    
+        
+    
+
+    <footer class="site-footer">
+    <section class="copyright">
+        &copy; 
+        
+            2023 - 
+        
+        2026 栈迹
+    </section>
+    
+    <section class="powerby">
+        
+            网站总访客数：<span id='vercount_value_site_uv'>Loading</span><br/>网站总访问量：<span id='vercount_value_site_pv'>Loading</span> <br/>
+         <br />
+        
+    </section>
+</footer>
+
+
+    
+
+
+
+<script type="module">
+    import gallery from '\/ts\/gallery.js';
+
+    const articleContent = document.querySelector('.article-content');
+    const shouldLoad = articleContent && (articleContent.querySelectorAll('figure').length > 0 || articleContent.querySelectorAll('img.gallery-image').length > 0);
+    
+    if (shouldLoad) {
+        gallery(articleContent);
+
+        const PhotoSwipeLightbox = (await import("https:\/\/cdn.jsdelivr.net\/npm\/photoswipe@5.4.4\/dist\/photoswipe-lightbox.esm.min.js")).default;
+        const styleHref = "https:\/\/cdn.jsdelivr.net\/npm\/photoswipe@5.4.4\/dist\/photoswipe.css";
+
+        const styleTag = document.createElement('link');
+        styleTag.rel = 'stylesheet';
+        styleTag.href = styleHref;
+        document.head.appendChild(styleTag);
+
+        const lightbox = new PhotoSwipeLightbox({
+            gallerySelector: '.article-content',
+            childSelector: 'figure a.image-link',
+            pswpModule: () => import("https:\/\/cdn.jsdelivr.net\/npm\/photoswipe@5.4.4\/dist\/photoswipe.esm.min.js")
+        });
+        lightbox.init();
+    }
+</script>
+
+            </main>
+        </div>
+        
+<script type="text/javascript" src="/ts/main.acaf849f2b273f6a8368a58b001f336738d0c948d92e79b116467d0c7515f932.js" defer></script>
+<script defer src="https://cn.vercount.one/js"></script> -->
+<script charset="UTF-8" id="LA_COLLECT" src="//sdk.51.la/js-sdk-pro.min.js"></script>
+<script>LA.init({id:"3LPlvzNZdFeUNaJ3",ck:"3LPlvzNZdFeUNaJ3",autoTrack:true,hashMode:true,screenRecord:true})</script>
+
+    </body>
+</html>

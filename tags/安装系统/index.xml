@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
     <channel>
-        <title>安装系统 on 寻道之旅博客</title>
+        <title>安装系统 on 栈迹</title>
         <link>https://blog.seektao.cc/tags/%E5%AE%89%E8%A3%85%E7%B3%BB%E7%BB%9F/</link>
-        <description>Recent content in 安装系统 on 寻道之旅博客</description>
+        <description>Recent content in 安装系统 on 栈迹</description>
         <generator>Hugo -- gohugo.io</generator>
         <language>zh-ch</language>
-        <copyright>寻道之旅博客</copyright>
+        <copyright>栈迹</copyright>
         <lastBuildDate>Sun, 03 Sep 2023 14:12:15 +0800</lastBuildDate><atom:link href="https://blog.seektao.cc/tags/%E5%AE%89%E8%A3%85%E7%B3%BB%E7%BB%9F/index.xml" rel="self" type="application/rss+xml" /><item>
             <title>Debian物理机安装提示缺少网卡固件解决办法</title>
             <link>https://blog.seektao.cc/p/2309001/</link>

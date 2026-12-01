@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
     <channel>
-        <title>Github on 寻道之旅博客</title>
+        <title>Github on 栈迹</title>
         <link>https://blog.seektao.cc/tags/github/</link>
-        <description>Recent content in Github on 寻道之旅博客</description>
+        <description>Recent content in Github on 栈迹</description>
         <generator>Hugo -- gohugo.io</generator>
         <language>zh-ch</language>
-        <copyright>寻道之旅博客</copyright>
+        <copyright>栈迹</copyright>
         <lastBuildDate>Sun, 04 May 2025 09:31:08 +0800</lastBuildDate><atom:link href="https://blog.seektao.cc/tags/github/index.xml" rel="self" type="application/rss+xml" /><item>
             <title>Github链接指南，Github代理</title>
             <link>https://blog.seektao.cc/p/250504093108/</link>

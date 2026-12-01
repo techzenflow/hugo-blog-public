@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
     <channel>
-        <title>Tags on 寻道之旅博客</title>
+        <title>Tags on 栈迹</title>
         <link>https://blog.seektao.cc/tags/</link>
-        <description>Recent content in Tags on 寻道之旅博客</description>
+        <description>Recent content in Tags on 栈迹</description>
         <generator>Hugo -- gohugo.io</generator>
         <language>zh-ch</language>
-        <copyright>寻道之旅博客</copyright>
+        <copyright>栈迹</copyright>
         <lastBuildDate>Sun, 20 Sep 2026 20:10:12 +0800</lastBuildDate><atom:link href="https://blog.seektao.cc/tags/index.xml" rel="self" type="application/rss+xml" /><item>
             <title>Comfyui</title>
             <link>https://blog.seektao.cc/tags/comfyui/</link>
@@ -217,12 +217,6 @@
             <guid>https://blog.seektao.cc/tags/virtual/</guid>
             <description></description>
         </item><item>
-            <title>Youtube</title>
-            <link>https://blog.seektao.cc/tags/youtube/</link>
-            <pubDate>Wed, 28 May 2025 15:08:17 +0800</pubDate>
-            <guid>https://blog.seektao.cc/tags/youtube/</guid>
-            <description></description>
-        </item><item>
             <title>2fa</title>
             <link>https://blog.seektao.cc/tags/2fa/</link>
             <pubDate>Sun, 25 May 2025 11:03:52 +0800</pubDate>
@@ -301,12 +295,6 @@
             <guid>https://blog.seektao.cc/tags/sub-store/</guid>
             <description></description>
         </item><item>
-            <title>Node</title>
-            <link>https://blog.seektao.cc/tags/node/</link>
-            <pubDate>Mon, 21 Apr 2025 18:48:16 +0800</pubDate>
-            <guid>https://blog.seektao.cc/tags/node/</guid>
-            <description></description>
-        </item><item>
             <title>Rime</title>
             <link>https://blog.seektao.cc/tags/rime/</link>
             <pubDate>Fri, 18 Apr 2025 11:04:44 +0800</pubDate>
@@ -381,7 +369,7 @@
         </item><item>
             <title>Nezha</title>
             <link>https://blog.seektao.cc/tags/nezha/</link>
-            <pubDate>Thu, 20 Mar 2025 16:12:05 +0800</pubDate>
+            <pubDate>Thu, 20 Mar 2025 12:35:13 +0800</pubDate>
             <guid>https://blog.seektao.cc/tags/nezha/</guid>
             <description></description>
         </item><item>
@@ -491,6 +479,12 @@
             <link>https://blog.seektao.cc/tags/llm/</link>
             <pubDate>Sun, 16 Feb 2025 16:25:55 +0800</pubDate>
             <guid>https://blog.seektao.cc/tags/llm/</guid>
+            <description></description>
+        </item><item>
+            <title>Node</title>
+            <link>https://blog.seektao.cc/tags/node/</link>
+            <pubDate>Sat, 15 Feb 2025 17:51:05 +0800</pubDate>
+            <guid>https://blog.seektao.cc/tags/node/</guid>
             <description></description>
         </item><item>
             <title>Nvm</title>
@@ -955,12 +949,6 @@
             <guid>https://blog.seektao.cc/tags/gpt/</guid>
             <description></description>
         </item><item>
-            <title>Memos</title>
-            <link>https://blog.seektao.cc/tags/memos/</link>
-            <pubDate>Tue, 07 May 2024 16:05:43 +0800</pubDate>
-            <guid>https://blog.seektao.cc/tags/memos/</guid>
-            <description></description>
-        </item><item>
             <title>Jupyter</title>
             <link>https://blog.seektao.cc/tags/jupyter/</link>
             <pubDate>Mon, 06 May 2024 16:05:43 +0800</pubDate>
@@ -1177,18 +1165,6 @@
             <guid>https://blog.seektao.cc/tags/jav-bus/</guid>
             <description></description>
         </item><item>
-            <title>Kms</title>
-            <link>https://blog.seektao.cc/tags/kms/</link>
-            <pubDate>Wed, 25 Oct 2023 14:07:10 +0800</pubDate>
-            <guid>https://blog.seektao.cc/tags/kms/</guid>
-            <description></description>
-        </item><item>
-            <title>激活</title>
-            <link>https://blog.seektao.cc/tags/%E6%BF%80%E6%B4%BB/</link>
-            <pubDate>Wed, 25 Oct 2023 14:07:10 +0800</pubDate>
-            <guid>https://blog.seektao.cc/tags/%E6%BF%80%E6%B4%BB/</guid>
-            <description></description>
-        </item><item>
             <title>Tab</title>
             <link>https://blog.seektao.cc/tags/tab/</link>
             <pubDate>Sun, 22 Oct 2023 14:07:10 +0800</pubDate>
@@ -1243,18 +1219,6 @@
             <guid>https://blog.seektao.cc/tags/%E5%85%AC%E7%BD%91ip/</guid>
             <description></description>
         </item><item>
-            <title>服务器</title>
-            <link>https://blog.seektao.cc/tags/%E6%9C%8D%E5%8A%A1%E5%99%A8/</link>
-            <pubDate>Sat, 16 Sep 2023 14:07:10 +0800</pubDate>
-            <guid>https://blog.seektao.cc/tags/%E6%9C%8D%E5%8A%A1%E5%99%A8/</guid>
-            <description></description>
-        </item><item>
-            <title>应用</title>
-            <link>https://blog.seektao.cc/tags/%E5%BA%94%E7%94%A8/</link>
-            <pubDate>Sat, 16 Sep 2023 14:07:10 +0800</pubDate>
-            <guid>https://blog.seektao.cc/tags/%E5%BA%94%E7%94%A8/</guid>
-            <description></description>
-        </item><item>
             <title>Web</title>
             <link>https://blog.seektao.cc/tags/web/</link>
             <pubDate>Fri, 15 Sep 2023 14:07:10 +0800</pubDate>
@@ -1283,6 +1247,12 @@
             <link>https://blog.seektao.cc/tags/office/</link>
             <pubDate>Wed, 13 Sep 2023 14:07:10 +0800</pubDate>
             <guid>https://blog.seektao.cc/tags/office/</guid>
+            <description></description>
+        </item><item>
+            <title>激活</title>
+            <link>https://blog.seektao.cc/tags/%E6%BF%80%E6%B4%BB/</link>
+            <pubDate>Wed, 13 Sep 2023 14:07:10 +0800</pubDate>
+            <guid>https://blog.seektao.cc/tags/%E6%BF%80%E6%B4%BB/</guid>
             <description></description>
         </item><item>
             <title>Md5</title>

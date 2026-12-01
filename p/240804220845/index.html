@@ -15,7 +15,7 @@
 <link rel="stylesheet" href="/scss/style.min.389e156f5e9bb13df5a924cfa99dfb9c39f3e01e68d9e146cd65bdae963be145.css"><meta property='og:title' content="视频编码格式选择和常见后缀，音频编码格式及后缀">
 <meta property='og:description' content="视频编码格式兼容性、播放支持及文件后缀 视频编码格式决定了视频数据如何被压缩和解压缩，进而影响文件大小、画质以及播放设备的兼容性。\n关键兼容性总结：\n最常用且兼容性最好的： H.264 (AVC) 新一代高效编码： H.265 (HEVC), AV1 (逐渐普及，硬件支持是关键) 开源免版税： VP9, AV1 旧设备可能需要转码的： AV1, VP9, H.265 (HEVC) 以及一些较旧或不常见的格式。 1. H.264 (AVC) 全称： H.264 (MPEG-4 Part 10 AVC - Advanced Video Coding) 标识： avc1 (FourCC code) 兼容性与支持： 兼容性非常好，几乎所有的设备和播放器都支持，是目前视频流媒体和本地播放最广泛使用的标准。 通常不需要转码。 典型应用： 网络流媒体（YouTube、Netflix 等）、蓝光光盘、数字电视广播、多数视频文件。 常见文件后缀： .mp4, .mkv, .mov, .avi, .ts 2. H.265 (HEVC) 全称： H.265 (High Efficiency Video Coding) 标识： hev1 或 hvc1 (FourCC code) 兼容性与支持： H.264 的继任者，提供更高的压缩效率（在相同画质下文件更小，或在相同文件大小下画质更好），尤其适合 4K 及以上分辨率视频。 支持度逐渐普及，但不如 H.264 广泛。较新的设备和软件通常支持，但老旧设备可能需要硬件解码器支持或额外的软件解码包。 可能需要转码，特别是对于老旧设备或不带 HEVC 解码器的播放器。 典型应用： 4K/UHD 视频流媒体、UHD 蓝光光盘、部分高清电视广播、新一代移动设备视频录制。 常见文件后缀： .mp4, .mkv, .mov 3. VP9 全称： VP9 标识： vp09 (FourCC code) 兼容性与支持： 由 Google 开发的免版税视频编码格式。 在许多现代浏览器（如 Chrome、Firefox、Edge）和设备上得到良好支持，尤其是在流媒体平台（如 YouTube）上被广泛使用。 但某些旧设备可能不支持，可能需要转码。 典型应用： YouTube 等平台的流媒体视频，HTML5 视频。 常见文件后缀： .webm, .mkv 4. AV1 全称： AV1 (AOMedia Video 1) 标识： av01 (FourCC code) 兼容性与支持： 由 Alliance for Open Media (AOMedia) 开发的免版税、高效率的视频编码格式，旨在提供比 H.265 和 VP9 更好的压缩性能。 逐渐获得支持，但仍然不如 H.264 广泛。主要在较新的设备、浏览器（如 Chrome、Firefox、Edge、Safari）和操作系统中得到原生支持。硬件解码器的普及率正在提高。 老旧设备或缺乏硬件支持的设备可能无法流畅播放，可能需要转码。 典型应用： 未来的高效率网络流媒体、高质量视频分发。 常见文件后缀： .mp4, .mkv（有时可能会使用 .av1，但不太常见） 5. MPEG-2 全称： MPEG-2 (MPEG-2 Video) 描述： 曾经最主流的视频编码格式之一，在 DVD 时代占据主导地位。压缩效率低于 H.264，但兼容性依然广泛。 兼容性与支持： 绝大多数播放器和设备都支持，是 DVD 播放器和数字电视广播（如 DVB, ATSC）的标准。 典型应用： DVD 视频、数字电视广播。 常见文件后缀： .mpg, .mpeg, .vob (DVD 视频对象文件), .ts (传输流), .mkv 6. MPEG-4 Part 2 (DivX / XviD) 全称： MPEG-4 Part 2 (也常被称为 DivX 或 XviD，它们是该标准的主要实现) 描述： 在 H.264 普及之前，MPEG-4 Part 2 编码器（如 DivX 和 XviD）曾是网络视频共享和下载的主流格式，能在较低比特率下提供相对不错的画质。 兼容性与支持： 许多较老的独立 DVD 播放器和电脑播放器都支持。现代播放器通常也兼容，但不如 H.264 常见。 典型应用： 早期网络视频下载和文件共享。 常见文件后缀： .avi, .mp4, .ogm, .mkv 7. WMV (Windows Media Video) 全称： WMV (Windows Media Video) 描述： 微软开发的一系列视频编码格式。早期在 Windows 生态系统中非常流行。 兼容性与支持： 在 Windows 操作系统和相关应用程序中支持良好。在非 Windows 平台上可能需要额外的解码器或播放器。 典型应用： 微软平台上的流媒体和本地视频播放。 常见文件后缀： .wmv, .asf 8. 专业级/高画质视频编码 (ProRes, DNxHD/HR) 全称： Apple ProRes, Avid DNxHD/HR (Digital Nonlinear Extensible High Definition/Resolution) 描述： 这些是主要用于专业视频编辑和后期制作的编码格式。它们通常是帧内编码（不依赖前后帧），提供视觉上无损的画质，便于快速编辑，但文件尺寸远大于消费级编码格式（如 H.264/H.265）。 兼容性与支持： 主要由专业视频编辑软件（如 Final Cut Pro, Adobe Premiere Pro, Avid Media Composer）支持。普通播放器可能需要特定的插件。 典型应用： 电影、电视节目制作、广播、高质量素材存档。 常见文件后缀： .mov (通常为 ProRes), .mxf (通常为 DNxHD/HR) 音频编码格式及其常见文件后缀 音频编码格式决定了音频数据如何被压缩和存储。\n">
 <meta property='og:url' content='https://blog.seektao.cc/p/240804220845/'>
-<meta property='og:site_name' content='寻道之旅博客'>
+<meta property='og:site_name' content='栈迹'>
 <meta property='og:type' content='article'><meta property='article:section' content='Post' /><meta property='article:published_time' content='2024-08-04T22:08:45&#43;08:00'/><meta property='article:modified_time' content='2024-08-04T22:08:45&#43;08:00'/><meta property='og:image' content='https://blog.seektao.cc/' />
 <meta name="twitter:title" content="视频编码格式选择和常见后缀，音频编码格式及后缀">
 <meta name="twitter:description" content="视频编码格式兼容性、播放支持及文件后缀 视频编码格式决定了视频数据如何被压缩和解压缩，进而影响文件大小、画质以及播放设备的兼容性。\n关键兼容性总结：\n最常用且兼容性最好的： H.264 (AVC) 新一代高效编码： H.265 (HEVC), AV1 (逐渐普及，硬件支持是关键) 开源免版税： VP9, AV1 旧设备可能需要转码的： AV1, VP9, H.265 (HEVC) 以及一些较旧或不常见的格式。 1. H.264 (AVC) 全称： H.264 (MPEG-4 Part 10 AVC - Advanced Video Coding) 标识： avc1 (FourCC code) 兼容性与支持： 兼容性非常好，几乎所有的设备和播放器都支持，是目前视频流媒体和本地播放最广泛使用的标准。 通常不需要转码。 典型应用： 网络流媒体（YouTube、Netflix 等）、蓝光光盘、数字电视广播、多数视频文件。 常见文件后缀： .mp4, .mkv, .mov, .avi, .ts 2. H.265 (HEVC) 全称： H.265 (High Efficiency Video Coding) 标识： hev1 或 hvc1 (FourCC code) 兼容性与支持： H.264 的继任者，提供更高的压缩效率（在相同画质下文件更小，或在相同文件大小下画质更好），尤其适合 4K 及以上分辨率视频。 支持度逐渐普及，但不如 H.264 广泛。较新的设备和软件通常支持，但老旧设备可能需要硬件解码器支持或额外的软件解码包。 可能需要转码，特别是对于老旧设备或不带 HEVC 解码器的播放器。 典型应用： 4K/UHD 视频流媒体、UHD 蓝光光盘、部分高清电视广播、新一代移动设备视频录制。 常见文件后缀： .mp4, .mkv, .mov 3. VP9 全称： VP9 标识： vp09 (FourCC code) 兼容性与支持： 由 Google 开发的免版税视频编码格式。 在许多现代浏览器（如 Chrome、Firefox、Edge）和设备上得到良好支持，尤其是在流媒体平台（如 YouTube）上被广泛使用。 但某些旧设备可能不支持，可能需要转码。 典型应用： YouTube 等平台的流媒体视频，HTML5 视频。 常见文件后缀： .webm, .mkv 4. AV1 全称： AV1 (AOMedia Video 1) 标识： av01 (FourCC code) 兼容性与支持： 由 Alliance for Open Media (AOMedia) 开发的免版税、高效率的视频编码格式，旨在提供比 H.265 和 VP9 更好的压缩性能。 逐渐获得支持，但仍然不如 H.264 广泛。主要在较新的设备、浏览器（如 Chrome、Firefox、Edge、Safari）和操作系统中得到原生支持。硬件解码器的普及率正在提高。 老旧设备或缺乏硬件支持的设备可能无法流畅播放，可能需要转码。 典型应用： 未来的高效率网络流媒体、高质量视频分发。 常见文件后缀： .mp4, .mkv（有时可能会使用 .av1，但不太常见） 5. MPEG-2 全称： MPEG-2 (MPEG-2 Video) 描述： 曾经最主流的视频编码格式之一，在 DVD 时代占据主导地位。压缩效率低于 H.264，但兼容性依然广泛。 兼容性与支持： 绝大多数播放器和设备都支持，是 DVD 播放器和数字电视广播（如 DVB, ATSC）的标准。 典型应用： DVD 视频、数字电视广播。 常见文件后缀： .mpg, .mpeg, .vob (DVD 视频对象文件), .ts (传输流), .mkv 6. MPEG-4 Part 2 (DivX / XviD) 全称： MPEG-4 Part 2 (也常被称为 DivX 或 XviD，它们是该标准的主要实现) 描述： 在 H.264 普及之前，MPEG-4 Part 2 编码器（如 DivX 和 XviD）曾是网络视频共享和下载的主流格式，能在较低比特率下提供相对不错的画质。 兼容性与支持： 许多较老的独立 DVD 播放器和电脑播放器都支持。现代播放器通常也兼容，但不如 H.264 常见。 典型应用： 早期网络视频下载和文件共享。 常见文件后缀： .avi, .mp4, .ogm, .mkv 7. WMV (Windows Media Video) 全称： WMV (Windows Media Video) 描述： 微软开发的一系列视频编码格式。早期在 Windows 生态系统中非常流行。 兼容性与支持： 在 Windows 操作系统和相关应用程序中支持良好。在非 Windows 平台上可能需要额外的解码器或播放器。 典型应用： 微软平台上的流媒体和本地视频播放。 常见文件后缀： .wmv, .asf 8. 专业级/高画质视频编码 (ProRes, DNxHD/HR) 全称： Apple ProRes, Avid DNxHD/HR (Digital Nonlinear Extensible High Definition/Resolution) 描述： 这些是主要用于专业视频编辑和后期制作的编码格式。它们通常是帧内编码（不依赖前后帧），提供视觉上无损的画质，便于快速编辑，但文件尺寸远大于消费级编码格式（如 H.264/H.265）。 兼容性与支持： 主要由专业视频编辑软件（如 Final Cut Pro, Adobe Premiere Pro, Avid Media Composer）支持。普通播放器可能需要特定的插件。 典型应用： 电影、电视节目制作、广播、高质量素材存档。 常见文件后缀： .mov (通常为 ProRes), .mxf (通常为 DNxHD/HR) 音频编码格式及其常见文件后缀 音频编码格式决定了音频数据如何被压缩和存储。\n"><meta name="twitter:card" content="summary_large_image">
@@ -68,8 +68,8 @@
         
         
         <div class="site-meta">
-            <h1 class="site-name"><a href="/">寻道之旅博客</a></h1>
-            <h2 class="site-description">皈依佛法僧，回头观自性。仁者，欢迎你！</h2>
+            <h1 class="site-name"><a href="/">栈迹</a></h1>
+            <h2 class="site-description">折腾系统、搭建服务、写代码和踩坑排错的过程</h2>
         </div>
     </header><ol class="menu-social">
             
@@ -655,7 +655,7 @@
         
 
         <div class="article-details">
-            <h2 class="article-title">夜族崛起服务器端搭建</h2>
+            <h2 class="article-title">夜族崛起服务器端搭建（待完成）</h2>
         </div>
     </a>
 </article>
@@ -666,7 +666,7 @@
         
 
         <div class="article-details">
-            <h2 class="article-title">桌面便签：记录备忘录，随时提醒</h2>
+            <h2 class="article-title">LiteNote，一款开源的桌面便签，支持提醒，同步。</h2>
         </div>
     </a>
 </article>
@@ -708,7 +708,7 @@
         
             2023 - 
         
-        2026 寻道之旅博客
+        2026 栈迹
     </section>
     
     <section class="powerby">

@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
     <channel>
-        <title>Openlist on 寻道之旅博客</title>
+        <title>Openlist on 栈迹</title>
         <link>https://blog.seektao.cc/tags/openlist/</link>
-        <description>Recent content in Openlist on 寻道之旅博客</description>
+        <description>Recent content in Openlist on 栈迹</description>
         <generator>Hugo -- gohugo.io</generator>
         <language>zh-ch</language>
-        <copyright>寻道之旅博客</copyright>
+        <copyright>栈迹</copyright>
         <lastBuildDate>Sat, 21 Jun 2025 21:45:34 +0800</lastBuildDate><atom:link href="https://blog.seektao.cc/tags/openlist/index.xml" rel="self" type="application/rss+xml" /><item>
             <title>openlist，alist的fork版，安装，配置，迁移</title>
             <link>https://blog.seektao.cc/p/250621214534/</link>

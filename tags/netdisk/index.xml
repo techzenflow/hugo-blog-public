@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
     <channel>
-        <title>Netdisk on 寻道之旅博客</title>
+        <title>Netdisk on 栈迹</title>
         <link>https://blog.seektao.cc/tags/netdisk/</link>
-        <description>Recent content in Netdisk on 寻道之旅博客</description>
+        <description>Recent content in Netdisk on 栈迹</description>
         <generator>Hugo -- gohugo.io</generator>
         <language>zh-ch</language>
-        <copyright>寻道之旅博客</copyright>
+        <copyright>栈迹</copyright>
         <lastBuildDate>Wed, 29 Oct 2025 09:11:17 +0800</lastBuildDate><atom:link href="https://blog.seektao.cc/tags/netdisk/index.xml" rel="self" type="application/rss+xml" /><item>
             <title>cloudreve，开源的自建云盘项目，可使用mircosoft e5</title>
             <link>https://blog.seektao.cc/p/251029091117/</link>

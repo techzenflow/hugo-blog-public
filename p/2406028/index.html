@@ -15,7 +15,7 @@
 <link rel="stylesheet" href="/scss/style.min.389e156f5e9bb13df5a924cfa99dfb9c39f3e01e68d9e146cd65bdae963be145.css"><meta property='og:title' content="蓝牙设备连接双（多）系统（windows和archlinux）">
 <meta property='og:description' content=" 20240614更新，\n本教程同样适用于同一台蓝牙设备，同一个主机上的多系统蓝牙连接。\n本身具有多蓝牙设备切换功能的键盘（如本教程使用的K380），连接不同设备可以生效，比如我可以同时连接 Windows10，手机。但是现在电脑上装了Windows10，Debian12两个系统，使用K380键盘不同模式蓝牙连接后会导致前一个失效（就是蓝牙1连接Windows10，蓝牙2连接Debian12，后连接的那个会导致第一个失效），我猜测可能是一台机器上的蓝牙有唯一标识，所以键盘就算有多蓝牙支持，连接一个系统后，再切换系统、切换键盘蓝牙模式，也会导致前一个蓝牙失效，这也是写本教程的主要原因。\n">
 <meta property='og:url' content='https://blog.seektao.cc/p/2406028/'>
-<meta property='og:site_name' content='寻道之旅博客'>
+<meta property='og:site_name' content='栈迹'>
 <meta property='og:type' content='article'><meta property='article:section' content='Post' /><meta property='article:published_time' content='2024-06-28T16:06:01&#43;08:00'/><meta property='article:modified_time' content='2024-06-28T16:06:01&#43;08:00'/>
 <meta name="twitter:title" content="蓝牙设备连接双（多）系统（windows和archlinux）">
 <meta name="twitter:description" content=" 20240614更新，\n本教程同样适用于同一台蓝牙设备，同一个主机上的多系统蓝牙连接。\n本身具有多蓝牙设备切换功能的键盘（如本教程使用的K380），连接不同设备可以生效，比如我可以同时连接 Windows10，手机。但是现在电脑上装了Windows10，Debian12两个系统，使用K380键盘不同模式蓝牙连接后会导致前一个失效（就是蓝牙1连接Windows10，蓝牙2连接Debian12，后连接的那个会导致第一个失效），我猜测可能是一台机器上的蓝牙有唯一标识，所以键盘就算有多蓝牙支持，连接一个系统后，再切换系统、切换键盘蓝牙模式，也会导致前一个蓝牙失效，这也是写本教程的主要原因。\n">
@@ -67,8 +67,8 @@
         
         
         <div class="site-meta">
-            <h1 class="site-name"><a href="/">寻道之旅博客</a></h1>
-            <h2 class="site-description">皈依佛法僧，回头观自性。仁者，欢迎你！</h2>
+            <h1 class="site-name"><a href="/">栈迹</a></h1>
+            <h2 class="site-description">折腾系统、搭建服务、写代码和踩坑排错的过程</h2>
         </div>
     </header><ol class="menu-social">
             
@@ -497,7 +497,7 @@
 </div><ol start="5">
 <li>在keys下面有子项，子项的名称和数据对应的是键盘的mac地址和linkkey</li>
 </ol>
-<p><img alt="image-20240614194455161" class="gallery-image" data-flex-basis="557px" data-flex-grow="232" height="658" loading="lazy" sizes="(max-width: 767px) calc(100vw - 30px), (max-width: 1023px) 700px, (max-width: 1279px) 950px, 1232px" src="https://s2.loli.net/2024/06/14/6C8V5PrTAOjdn7p.png" srcset="/6C8V5PrTAOjdn7p_15876544471233754737_hu_2e0cc54201708750.png 800w, https://s2.loli.net/2024/06/14/6C8V5PrTAOjdn7p.png 1529w" width="1529"></p>
+<p><img alt="image-20240614194455161" class="gallery-image" data-flex-basis="557px" data-flex-grow="232" height="658" loading="lazy" sizes="(max-width: 767px) calc(100vw - 30px), (max-width: 1023px) 700px, (max-width: 1279px) 950px, 1232px" src="https://s2.loli.net/2024/06/14/6C8V5PrTAOjdn7p.png" srcset="/6C8V5PrTAOjdn7p_15876544471233754737_hu_5ea87b7c1d42fb20.png 800w, https://s2.loli.net/2024/06/14/6C8V5PrTAOjdn7p.png 1529w" width="1529"></p>
 <p>这是蓝牙2.4G，把mac地址对应的值记录下来，替换archlinux键盘的linkkey的key，只需要重启蓝牙，这样就实现了键盘在双系统的无缝切换。重启蓝牙的命令为 ：</p>
 <div class="highlight"><div class="chroma">
 <table class="lntable"><tr><td class="lntd">
@@ -607,7 +607,7 @@
         
 
         <div class="article-details">
-            <h2 class="article-title">夜族崛起服务器端搭建</h2>
+            <h2 class="article-title">夜族崛起服务器端搭建（待完成）</h2>
         </div>
     </a>
 </article>
@@ -618,7 +618,7 @@
         
 
         <div class="article-details">
-            <h2 class="article-title">桌面便签：记录备忘录，随时提醒</h2>
+            <h2 class="article-title">LiteNote，一款开源的桌面便签，支持提醒，同步。</h2>
         </div>
     </a>
 </article>
@@ -660,7 +660,7 @@
         
             2023 - 
         
-        2026 寻道之旅博客
+        2026 栈迹
     </section>
     
     <section class="powerby">

@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
     <channel>
-        <title>Lab on 寻道之旅博客</title>
+        <title>Lab on 栈迹</title>
         <link>https://blog.seektao.cc/tags/lab/</link>
-        <description>Recent content in Lab on 寻道之旅博客</description>
+        <description>Recent content in Lab on 栈迹</description>
         <generator>Hugo -- gohugo.io</generator>
         <language>zh-ch</language>
-        <copyright>寻道之旅博客</copyright>
+        <copyright>栈迹</copyright>
         <lastBuildDate>Mon, 06 May 2024 16:05:43 +0800</lastBuildDate><atom:link href="https://blog.seektao.cc/tags/lab/index.xml" rel="self" type="application/rss+xml" /><item>
             <title>Linux（Debian）安装jupyter lab，实现远程登录访问</title>
             <link>https://blog.seektao.cc/p/2405006/</link>

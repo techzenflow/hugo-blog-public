@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
     <channel>
-        <title>Rclone on 寻道之旅博客</title>
+        <title>Rclone on 栈迹</title>
         <link>https://blog.seektao.cc/tags/rclone/</link>
-        <description>Recent content in Rclone on 寻道之旅博客</description>
+        <description>Recent content in Rclone on 栈迹</description>
         <generator>Hugo -- gohugo.io</generator>
         <language>zh-ch</language>
-        <copyright>寻道之旅博客</copyright>
+        <copyright>栈迹</copyright>
         <lastBuildDate>Mon, 23 Jun 2025 18:17:15 +0800</lastBuildDate><atom:link href="https://blog.seektao.cc/tags/rclone/index.xml" rel="self" type="application/rss+xml" /><item>
             <title>服务器自动化打包应用程序，备份到远程存储</title>
             <link>https://blog.seektao.cc/p/250405194220/</link>

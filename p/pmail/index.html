@@ -15,7 +15,7 @@
 <link rel="stylesheet" href="/scss/style.min.389e156f5e9bb13df5a924cfa99dfb9c39f3e01e68d9e146cd65bdae963be145.css"><meta property='og:title' content="强烈推荐，一个内存占用极低的自建域名邮箱Pmail">
 <meta property='og:description' content=" 由于 PMail 后续更新，本文也将修改，适应最新版本\n前言 最近想自建一个域名邮箱，开源的邮箱服务内存占用太高，对于个人使用不太友好，接着找到一个由 Golang 编写的域名邮箱 Pmail。\n">
 <meta property='og:url' content='https://blog.seektao.cc/p/pmail/'>
-<meta property='og:site_name' content='寻道之旅博客'>
+<meta property='og:site_name' content='栈迹'>
 <meta property='og:type' content='article'><meta property='article:section' content='Post' /><meta property='article:tag' content='mail' /><meta property='article:tag' content='pmail' /><meta property='article:published_time' content='2023-10-23T14:07:10&#43;08:00'/><meta property='article:modified_time' content='2023-10-23T14:07:10&#43;08:00'/>
 <meta name="twitter:title" content="强烈推荐，一个内存占用极低的自建域名邮箱Pmail">
 <meta name="twitter:description" content=" 由于 PMail 后续更新，本文也将修改，适应最新版本\n前言 最近想自建一个域名邮箱，开源的邮箱服务内存占用太高，对于个人使用不太友好，接着找到一个由 Golang 编写的域名邮箱 Pmail。\n">
@@ -67,8 +67,8 @@
         
         
         <div class="site-meta">
-            <h1 class="site-name"><a href="/">寻道之旅博客</a></h1>
-            <h2 class="site-description">皈依佛法僧，回头观自性。仁者，欢迎你！</h2>
+            <h1 class="site-name"><a href="/">栈迹</a></h1>
+            <h2 class="site-description">折腾系统、搭建服务、写代码和踩坑排错的过程</h2>
         </div>
     </header><ol class="menu-social">
             
@@ -370,7 +370,7 @@
 <p>官方介绍：PMail 是一个追求极简部署流程、极致资源占用的个人域名邮箱服务器。单文件运行，包含完整的收发邮件服务和 Web 端邮件管理功能。只需一台服务器、一个域名、一行代码、一分钟部署时间，你就能够搭建出一个自己的域名邮箱。</p>
 <p>GitHub 地址：https://github.com/Jinnrry/PMail/</p>
 <p>以下为界面截图：</p>
-<p><img alt="20231028T200750_75320" class="gallery-image" data-flex-basis="806px" data-flex-grow="335" height="762" loading="lazy" sizes="(max-width: 767px) calc(100vw - 30px), (max-width: 1023px) 700px, (max-width: 1279px) 950px, 1232px" src="https://s2.loli.net/2024/07/27/xAFLG3DrST2VBJw.png" srcset="/xAFLG3DrST2VBJw_18163812893561070920_hu_740b54c6535a461f.png 800w, /xAFLG3DrST2VBJw_18163812893561070920_hu_b107a8d15e646d80.png 1600w, /xAFLG3DrST2VBJw_18163812893561070920_hu_d71201f2688e380c.png 2400w, https://s2.loli.net/2024/07/27/xAFLG3DrST2VBJw.png 2560w" width="2560"></p>
+<p><img alt="20231028T200750_75320" class="gallery-image" data-flex-basis="806px" data-flex-grow="335" height="762" loading="lazy" sizes="(max-width: 767px) calc(100vw - 30px), (max-width: 1023px) 700px, (max-width: 1279px) 950px, 1232px" src="https://s2.loli.net/2024/07/27/xAFLG3DrST2VBJw.png" srcset="/xAFLG3DrST2VBJw_18163812893561070920_hu_babad78c377076e.png 800w, /xAFLG3DrST2VBJw_18163812893561070920_hu_fbdad254df894ab5.png 1600w, /xAFLG3DrST2VBJw_18163812893561070920_hu_4b708f488f0fee4f.png 2400w, https://s2.loli.net/2024/07/27/xAFLG3DrST2VBJw.png 2560w" width="2560"></p>
 <h2 id="准备工作">准备工作
 </h2><ul>
 <li>服务器，开放了 25 号端口的服务器，没有开放则无法发信。</li>
@@ -471,9 +471,9 @@
 <p>开放端口，因为使用的云服务器，所以需要在云服务器管理面板，开放安全组，也就是端口，笔者使用的阿里云。</p>
 <p>进入 <a class="link" href="https://ecs.console.aliyun.com/home"  target="_blank" rel="noopener"
     >ecs 管理面板</a>，在左侧选择 【安全组】，选择服务器对应的安全组。</p>
-<p><img alt="20231028T200750_57219" class="gallery-image" data-flex-basis="460px" data-flex-grow="191" height="1334" loading="lazy" sizes="(max-width: 767px) calc(100vw - 30px), (max-width: 1023px) 700px, (max-width: 1279px) 950px, 1232px" src="https://s2.loli.net/2024/07/27/btJ2XBz3OCE9PSr.png" srcset="/btJ2XBz3OCE9PSr_7160943385064797018_hu_e6580e1f7c289572.png 800w, /btJ2XBz3OCE9PSr_7160943385064797018_hu_b61de4ef4faf7217.png 1600w, /btJ2XBz3OCE9PSr_7160943385064797018_hu_621ca5f82e9c2d80.png 2400w, https://s2.loli.net/2024/07/27/btJ2XBz3OCE9PSr.png 2560w" width="2560"></p>
+<p><img alt="20231028T200750_57219" class="gallery-image" data-flex-basis="460px" data-flex-grow="191" height="1334" loading="lazy" sizes="(max-width: 767px) calc(100vw - 30px), (max-width: 1023px) 700px, (max-width: 1279px) 950px, 1232px" src="https://s2.loli.net/2024/07/27/btJ2XBz3OCE9PSr.png" srcset="/btJ2XBz3OCE9PSr_7160943385064797018_hu_8b908d4707a9e20a.png 800w, /btJ2XBz3OCE9PSr_7160943385064797018_hu_f862aad7cad26d50.png 1600w, /btJ2XBz3OCE9PSr_7160943385064797018_hu_5011cf1f678096a8.png 2400w, https://s2.loli.net/2024/07/27/btJ2XBz3OCE9PSr.png 2560w" width="2560"></p>
 <p>接着【手动添加】</p>
-<p><img alt="20231028T200750_42854" class="gallery-image" data-flex-basis="587px" data-flex-grow="244" height="1046" loading="lazy" sizes="(max-width: 767px) calc(100vw - 30px), (max-width: 1023px) 700px, (max-width: 1279px) 950px, 1232px" src="https://s2.loli.net/2024/07/27/DYu5jB1ShzZ3iPo.png" srcset="/DYu5jB1ShzZ3iPo_11948237807803818120_hu_8ee4b93a615ff049.png 800w, /DYu5jB1ShzZ3iPo_11948237807803818120_hu_be6d3e585d61bb39.png 1600w, /DYu5jB1ShzZ3iPo_11948237807803818120_hu_691cc2426e3fab00.png 2400w, https://s2.loli.net/2024/07/27/DYu5jB1ShzZ3iPo.png 2560w" width="2560"></p>
+<p><img alt="20231028T200750_42854" class="gallery-image" data-flex-basis="587px" data-flex-grow="244" height="1046" loading="lazy" sizes="(max-width: 767px) calc(100vw - 30px), (max-width: 1023px) 700px, (max-width: 1279px) 950px, 1232px" src="https://s2.loli.net/2024/07/27/DYu5jB1ShzZ3iPo.png" srcset="/DYu5jB1ShzZ3iPo_11948237807803818120_hu_51a7ad6aca39a6f9.png 800w, /DYu5jB1ShzZ3iPo_11948237807803818120_hu_64866d8fdd21189b.png 1600w, /DYu5jB1ShzZ3iPo_11948237807803818120_hu_2ce4ad735d2b5339.png 2400w, https://s2.loli.net/2024/07/27/DYu5jB1ShzZ3iPo.png 2560w" width="2560"></p>
 <p>填写端口范围和授权对象，端口即为配置文件开放的端口，授权对象为 0.0.0.0，表示所有 ip 都可访问，描述为备注信息。</p>
 <p>保存后，安全组配置完成。</p>
 <p>配置 pmail</p>
@@ -498,20 +498,20 @@
 </div><p>网页访问服务器的公网 ip+端口，如本次教程为 http://ip:8780，ip 为服务器的公网 ip，在<a class="link" href="https://ecs.console.aliyun.com/home"  target="_blank" rel="noopener"
     >ecs 管理面板</a> 可以看到。</p>
 <p>欢迎界面，初次进入的页面如下：</p>
-<p><img alt="20231028T200750_34250" class="gallery-image" data-flex-basis="442px" data-flex-grow="184" height="1388" loading="lazy" sizes="(max-width: 767px) calc(100vw - 30px), (max-width: 1023px) 700px, (max-width: 1279px) 950px, 1232px" src="https://s2.loli.net/2024/07/27/OdVwphuEvUKJ6r4.png" srcset="/OdVwphuEvUKJ6r4_16662263112850062448_hu_9af378c64049d04.png 800w, /OdVwphuEvUKJ6r4_16662263112850062448_hu_17d2e2bf931b0bf6.png 1600w, /OdVwphuEvUKJ6r4_16662263112850062448_hu_10a0c3e083131cf5.png 2400w, https://s2.loli.net/2024/07/27/OdVwphuEvUKJ6r4.png 2559w" width="2559"></p>
+<p><img alt="20231028T200750_34250" class="gallery-image" data-flex-basis="442px" data-flex-grow="184" height="1388" loading="lazy" sizes="(max-width: 767px) calc(100vw - 30px), (max-width: 1023px) 700px, (max-width: 1279px) 950px, 1232px" src="https://s2.loli.net/2024/07/27/OdVwphuEvUKJ6r4.png" srcset="/OdVwphuEvUKJ6r4_16662263112850062448_hu_7f5f307a288710ed.png 800w, /OdVwphuEvUKJ6r4_16662263112850062448_hu_a63d6cb78ffa9c66.png 1600w, /OdVwphuEvUKJ6r4_16662263112850062448_hu_46bd15c7f0af6a5d.png 2400w, https://s2.loli.net/2024/07/27/OdVwphuEvUKJ6r4.png 2559w" width="2559"></p>
 <p>下一步，选择数据库，<del>建议默认即可</del>，根据自己使用的数据库安装</p>
-<p><img alt="image-20240727201528025" class="gallery-image" data-flex-basis="439px" data-flex-grow="183" height="1396" loading="lazy" sizes="(max-width: 767px) calc(100vw - 30px), (max-width: 1023px) 700px, (max-width: 1279px) 950px, 1232px" src="https://s2.loli.net/2024/07/27/DBtYn4dUjpuiEzf.png" srcset="/DBtYn4dUjpuiEzf_13160155330634174861_hu_69d5393b79dc53aa.png 800w, /DBtYn4dUjpuiEzf_13160155330634174861_hu_e3bd02c062418b7c.png 1600w, /DBtYn4dUjpuiEzf_13160155330634174861_hu_f463a59cfe2862e8.png 2400w, https://s2.loli.net/2024/07/27/DBtYn4dUjpuiEzf.png 2559w" width="2559"></p>
+<p><img alt="image-20240727201528025" class="gallery-image" data-flex-basis="439px" data-flex-grow="183" height="1396" loading="lazy" sizes="(max-width: 767px) calc(100vw - 30px), (max-width: 1023px) 700px, (max-width: 1279px) 950px, 1232px" src="https://s2.loli.net/2024/07/27/DBtYn4dUjpuiEzf.png" srcset="/DBtYn4dUjpuiEzf_13160155330634174861_hu_5a47f380dccdf94b.png 800w, /DBtYn4dUjpuiEzf_13160155330634174861_hu_1b09126a8c1452c7.png 1600w, /DBtYn4dUjpuiEzf_13160155330634174861_hu_2cedde505a3bebfe.png 2400w, https://s2.loli.net/2024/07/27/DBtYn4dUjpuiEzf.png 2559w" width="2559"></p>
 <p>继续下一步，设置 pmail 管理员密码</p>
 <p><img alt="image-20240727201551748" class="gallery-image" data-flex-basis="439px" data-flex-grow="183" height="1396" loading="lazy" sizes="(max-width: 767px) calc(100vw - 30px), (max-width: 1023px) 700px, (max-width: 1279px) 950px, 1232px" src="https://s2.loli.net/2024/07/27/IoaL9Ne4vr7Ucsw.png" srcset="/IoaL9Ne4vr7Ucsw_2180053256730458654_hu_1b22a6841a80897d.png 800w, /IoaL9Ne4vr7Ucsw_2180053256730458654_hu_1955372a70f5547f.png 1600w, /IoaL9Ne4vr7Ucsw_2180053256730458654_hu_8c11f77aa8c4cd4e.png 2400w, https://s2.loli.net/2024/07/27/IoaL9Ne4vr7Ucsw.png 2559w" width="2559"></p>
 <p>下一步，设置域名</p>
-<p><img alt="image-20240727201611717" class="gallery-image" data-flex-basis="441px" data-flex-grow="183" height="1392" loading="lazy" sizes="(max-width: 767px) calc(100vw - 30px), (max-width: 1023px) 700px, (max-width: 1279px) 950px, 1232px" src="https://s2.loli.net/2024/07/27/aECeTyJm7tnrsWg.png" srcset="/aECeTyJm7tnrsWg_862543279278897656_hu_b532630d1d4e3840.png 800w, /aECeTyJm7tnrsWg_862543279278897656_hu_bba897fb7f82aa63.png 1600w, /aECeTyJm7tnrsWg_862543279278897656_hu_ba6a6b24b7f39776.png 2400w, https://s2.loli.net/2024/07/27/aECeTyJm7tnrsWg.png 2559w" width="2559"></p>
+<p><img alt="image-20240727201611717" class="gallery-image" data-flex-basis="441px" data-flex-grow="183" height="1392" loading="lazy" sizes="(max-width: 767px) calc(100vw - 30px), (max-width: 1023px) 700px, (max-width: 1279px) 950px, 1232px" src="https://s2.loli.net/2024/07/27/aECeTyJm7tnrsWg.png" srcset="/aECeTyJm7tnrsWg_862543279278897656_hu_2a7e2c427e8d9e26.png 800w, /aECeTyJm7tnrsWg_862543279278897656_hu_e497c9fb906135ba.png 1600w, /aECeTyJm7tnrsWg_862543279278897656_hu_2543b1ea8abab7d9.png 2400w, https://s2.loli.net/2024/07/27/aECeTyJm7tnrsWg.png 2559w" width="2559"></p>
 <p>下一步，设置 DNS，将以下信息添加到 dns 解析处，</p>
-<p><img alt="image-20240727201646797" class="gallery-image" data-flex-basis="443px" data-flex-grow="184" height="1385" loading="lazy" sizes="(max-width: 767px) calc(100vw - 30px), (max-width: 1023px) 700px, (max-width: 1279px) 950px, 1232px" src="https://s2.loli.net/2024/07/27/BFtdPhRxICbM263.png" srcset="/BFtdPhRxICbM263_9925857758521927404_hu_8df56fd432634f4e.png 800w, /BFtdPhRxICbM263_9925857758521927404_hu_f1143f19b1c82d53.png 1600w, /BFtdPhRxICbM263_9925857758521927404_hu_9ffe7d56242ba2d6.png 2400w, https://s2.loli.net/2024/07/27/BFtdPhRxICbM263.png 2559w" width="2559"></p>
+<p><img alt="image-20240727201646797" class="gallery-image" data-flex-basis="443px" data-flex-grow="184" height="1385" loading="lazy" sizes="(max-width: 767px) calc(100vw - 30px), (max-width: 1023px) 700px, (max-width: 1279px) 950px, 1232px" src="https://s2.loli.net/2024/07/27/BFtdPhRxICbM263.png" srcset="/BFtdPhRxICbM263_9925857758521927404_hu_366c488891d3d97a.png 800w, /BFtdPhRxICbM263_9925857758521927404_hu_8e57b83c6a379acd.png 1600w, /BFtdPhRxICbM263_9925857758521927404_hu_e9e5a75240d5395e.png 2400w, https://s2.loli.net/2024/07/27/BFtdPhRxICbM263.png 2559w" width="2559"></p>
 <p>DNS 记录配置，在上一步，需要将 DNS 记录添加到对应的域名，我使用的 DNSPOD，<a class="link" href="https://console.dnspod.cn/dns/"  target="_blank" rel="noopener"
     >点此跳转 DNSPOD</a> ，进入之后，按照提示添加记录即可</p>
-<p><img alt="20231028T200750_47044" class="gallery-image" data-flex-basis="538px" data-flex-grow="224" height="1141" loading="lazy" sizes="(max-width: 767px) calc(100vw - 30px), (max-width: 1023px) 700px, (max-width: 1279px) 950px, 1232px" src="https://s2.loli.net/2024/07/27/LB35m6HGQaPiZlh.png" srcset="/LB35m6HGQaPiZlh_12982912677017801504_hu_1c4e52f4e9d4a127.png 800w, /LB35m6HGQaPiZlh_12982912677017801504_hu_91fe905331bb768a.png 1600w, /LB35m6HGQaPiZlh_12982912677017801504_hu_d5dd997b70b6b29b.png 2400w, https://s2.loli.net/2024/07/27/LB35m6HGQaPiZlh.png 2560w" width="2560"></p>
+<p><img alt="20231028T200750_47044" class="gallery-image" data-flex-basis="538px" data-flex-grow="224" height="1141" loading="lazy" sizes="(max-width: 767px) calc(100vw - 30px), (max-width: 1023px) 700px, (max-width: 1279px) 950px, 1232px" src="https://s2.loli.net/2024/07/27/LB35m6HGQaPiZlh.png" srcset="/LB35m6HGQaPiZlh_12982912677017801504_hu_76cc9efa93c00a50.png 800w, /LB35m6HGQaPiZlh_12982912677017801504_hu_7898af432584b6f0.png 1600w, /LB35m6HGQaPiZlh_12982912677017801504_hu_d42f329228c4c3ff.png 2400w, https://s2.loli.net/2024/07/27/LB35m6HGQaPiZlh.png 2560w" width="2560"></p>
 <p>配置 ssl，dns 记录添加完成之后，回到 pmail 配置页面，继续配置证书。</p>
-<p><img alt="image-20240727201730157" class="gallery-image" data-flex-basis="439px" data-flex-grow="183" height="1396" loading="lazy" sizes="(max-width: 767px) calc(100vw - 30px), (max-width: 1023px) 700px, (max-width: 1279px) 950px, 1232px" src="https://s2.loli.net/2024/07/27/jKQFyxDga9X86N4.png" srcset="/jKQFyxDga9X86N4_11424045608418242483_hu_b4355ad19035cff8.png 800w, /jKQFyxDga9X86N4_11424045608418242483_hu_46b4af939eaeb5fd.png 1600w, /jKQFyxDga9X86N4_11424045608418242483_hu_600c9d9277da08af.png 2400w, https://s2.loli.net/2024/07/27/jKQFyxDga9X86N4.png 2559w" width="2559"></p>
+<p><img alt="image-20240727201730157" class="gallery-image" data-flex-basis="439px" data-flex-grow="183" height="1396" loading="lazy" sizes="(max-width: 767px) calc(100vw - 30px), (max-width: 1023px) 700px, (max-width: 1279px) 950px, 1232px" src="https://s2.loli.net/2024/07/27/jKQFyxDga9X86N4.png" srcset="/jKQFyxDga9X86N4_11424045608418242483_hu_ea671fff4e2cff2.png 800w, /jKQFyxDga9X86N4_11424045608418242483_hu_aeabe5db0ea91de5.png 1600w, /jKQFyxDga9X86N4_11424045608418242483_hu_bfe28d0371e64868.png 2400w, https://s2.loli.net/2024/07/27/jKQFyxDga9X86N4.png 2559w" width="2559"></p>
 <p>这里选择手动配置 ssl 证书，如果服务器的 80 端口没有被占用，可以选择自动配置，当然，前面的 docker-compose.yml 端口信息也需要改成 80，443。</p>
 
     <blockquote>
@@ -528,20 +528,20 @@
 </h2><p>dns 记录</p>
 <p><a class="link" href="https://console.dnspod.cn/dns"  target="_blank" rel="noopener"
     >进入 dnspod 管理页面</a>，新增 dns 记录，如下</p>
-<p><img alt="20231028T200750_68154" class="gallery-image" data-flex-basis="3989px" data-flex-grow="1662" height="154" loading="lazy" sizes="(max-width: 767px) calc(100vw - 30px), (max-width: 1023px) 700px, (max-width: 1279px) 950px, 1232px" src="https://s2.loli.net/2024/07/27/g7G4RQXpA56UbO3.png" srcset="/g7G4RQXpA56UbO3_10388602864635745069_hu_ad59b48137697206.png 800w, /g7G4RQXpA56UbO3_10388602864635745069_hu_841bc4ad5c89cfaf.png 1600w, /g7G4RQXpA56UbO3_10388602864635745069_hu_90385eebc8824cd6.png 2400w, https://s2.loli.net/2024/07/27/g7G4RQXpA56UbO3.png 2560w" width="2560"></p>
+<p><img alt="20231028T200750_68154" class="gallery-image" data-flex-basis="3989px" data-flex-grow="1662" height="154" loading="lazy" sizes="(max-width: 767px) calc(100vw - 30px), (max-width: 1023px) 700px, (max-width: 1279px) 950px, 1232px" src="https://s2.loli.net/2024/07/27/g7G4RQXpA56UbO3.png" srcset="/g7G4RQXpA56UbO3_10388602864635745069_hu_10a15d2ff6a38e01.png 800w, /g7G4RQXpA56UbO3_10388602864635745069_hu_55ec3878c7246fe2.png 1600w, /g7G4RQXpA56UbO3_10388602864635745069_hu_14931b3138b8e0cf.png 2400w, https://s2.loli.net/2024/07/27/g7G4RQXpA56UbO3.png 2560w" width="2560"></p>
 <p>新增代理</p>
 <p>进入 npm 管理页面，新增代理</p>
-<p><img alt="20231028T200750_36487" class="gallery-image" data-flex-basis="526px" data-flex-grow="219" height="1167" loading="lazy" sizes="(max-width: 767px) calc(100vw - 30px), (max-width: 1023px) 700px, (max-width: 1279px) 950px, 1232px" src="https://s2.loli.net/2024/07/27/XSkRx6IndV5Ms24.png" srcset="/XSkRx6IndV5Ms24_9018586798584316180_hu_32d17de8be99a85d.png 800w, /XSkRx6IndV5Ms24_9018586798584316180_hu_5f5f6af75b3ef009.png 1600w, /XSkRx6IndV5Ms24_9018586798584316180_hu_311c244f4a40a0c9.png 2400w, https://s2.loli.net/2024/07/27/XSkRx6IndV5Ms24.png 2560w" width="2560"></p>
+<p><img alt="20231028T200750_36487" class="gallery-image" data-flex-basis="526px" data-flex-grow="219" height="1167" loading="lazy" sizes="(max-width: 767px) calc(100vw - 30px), (max-width: 1023px) 700px, (max-width: 1279px) 950px, 1232px" src="https://s2.loli.net/2024/07/27/XSkRx6IndV5Ms24.png" srcset="/XSkRx6IndV5Ms24_9018586798584316180_hu_c9a8dbcc240e9320.png 800w, /XSkRx6IndV5Ms24_9018586798584316180_hu_1bdf620d01f592f7.png 1600w, /XSkRx6IndV5Ms24_9018586798584316180_hu_b4541fd8eb142a85.png 2400w, https://s2.loli.net/2024/07/27/XSkRx6IndV5Ms24.png 2560w" width="2560"></p>
 <p>点击 <code>Add Proxy Host</code></p>
-<p><img alt="20231028T200750_11375" class="gallery-image" data-flex-basis="621px" data-flex-grow="258" height="989" loading="lazy" sizes="(max-width: 767px) calc(100vw - 30px), (max-width: 1023px) 700px, (max-width: 1279px) 950px, 1232px" src="https://s2.loli.net/2024/07/27/BNXiqlmM5zxFSQK.png" srcset="/BNXiqlmM5zxFSQK_9012506429347216184_hu_5a31a2bd930df92b.png 800w, /BNXiqlmM5zxFSQK_9012506429347216184_hu_8f81c8f547383263.png 1600w, /BNXiqlmM5zxFSQK_9012506429347216184_hu_56f91ec2974fed6f.png 2400w, https://s2.loli.net/2024/07/27/BNXiqlmM5zxFSQK.png 2560w" width="2560"></p>
+<p><img alt="20231028T200750_11375" class="gallery-image" data-flex-basis="621px" data-flex-grow="258" height="989" loading="lazy" sizes="(max-width: 767px) calc(100vw - 30px), (max-width: 1023px) 700px, (max-width: 1279px) 950px, 1232px" src="https://s2.loli.net/2024/07/27/BNXiqlmM5zxFSQK.png" srcset="/BNXiqlmM5zxFSQK_9012506429347216184_hu_794d80442b33916.png 800w, /BNXiqlmM5zxFSQK_9012506429347216184_hu_4af152b0b905cf3c.png 1600w, /BNXiqlmM5zxFSQK_9012506429347216184_hu_db88bb1ba31a5eac.png 2400w, https://s2.loli.net/2024/07/27/BNXiqlmM5zxFSQK.png 2560w" width="2560"></p>
 <p>编辑新增内容，按照如图所示编辑，打码的部分为服务的 ip 或者域名。</p>
-<p><img alt="20231028T200750_57573" class="gallery-image" data-flex-basis="459px" data-flex-grow="191" height="1337" loading="lazy" sizes="(max-width: 767px) calc(100vw - 30px), (max-width: 1023px) 700px, (max-width: 1279px) 950px, 1232px" src="https://s2.loli.net/2024/07/27/qoPrGLyxH7JTjB8.png" srcset="/qoPrGLyxH7JTjB8_9561843052871472157_hu_d706dcb189b8475d.png 800w, /qoPrGLyxH7JTjB8_9561843052871472157_hu_5b2e48994cbbefcf.png 1600w, /qoPrGLyxH7JTjB8_9561843052871472157_hu_2f6f2754ad267386.png 2400w, https://s2.loli.net/2024/07/27/qoPrGLyxH7JTjB8.png 2560w" width="2560"></p>
+<p><img alt="20231028T200750_57573" class="gallery-image" data-flex-basis="459px" data-flex-grow="191" height="1337" loading="lazy" sizes="(max-width: 767px) calc(100vw - 30px), (max-width: 1023px) 700px, (max-width: 1279px) 950px, 1232px" src="https://s2.loli.net/2024/07/27/qoPrGLyxH7JTjB8.png" srcset="/qoPrGLyxH7JTjB8_9561843052871472157_hu_762ff400afde88d8.png 800w, /qoPrGLyxH7JTjB8_9561843052871472157_hu_be1fdc842d4a1d8b.png 1600w, /qoPrGLyxH7JTjB8_9561843052871472157_hu_9ac082c103ef086c.png 2400w, https://s2.loli.net/2024/07/27/qoPrGLyxH7JTjB8.png 2560w" width="2560"></p>
 <p>开启 ssl，点击 ssl，ssl 证书选择已经申请的，如果没有，这里不做介绍。</p>
 <p>强制 ssl 开启，http2 开启，如图：</p>
-<p><img alt="20231028T200750_18886" class="gallery-image" data-flex-basis="538px" data-flex-grow="224" height="1141" loading="lazy" sizes="(max-width: 767px) calc(100vw - 30px), (max-width: 1023px) 700px, (max-width: 1279px) 950px, 1232px" src="https://s2.loli.net/2024/07/27/ePgLFRu2xK13OET.png" srcset="/ePgLFRu2xK13OET_1370130565447583001_hu_52446125adf05ee2.png 800w, /ePgLFRu2xK13OET_1370130565447583001_hu_2a22f865cf28e742.png 1600w, /ePgLFRu2xK13OET_1370130565447583001_hu_16e633566754b643.png 2400w, https://s2.loli.net/2024/07/27/ePgLFRu2xK13OET.png 2560w" width="2560"></p>
+<p><img alt="20231028T200750_18886" class="gallery-image" data-flex-basis="538px" data-flex-grow="224" height="1141" loading="lazy" sizes="(max-width: 767px) calc(100vw - 30px), (max-width: 1023px) 700px, (max-width: 1279px) 950px, 1232px" src="https://s2.loli.net/2024/07/27/ePgLFRu2xK13OET.png" srcset="/ePgLFRu2xK13OET_1370130565447583001_hu_24615e671c77adb4.png 800w, /ePgLFRu2xK13OET_1370130565447583001_hu_1f3a5d1e93e61909.png 1600w, /ePgLFRu2xK13OET_1370130565447583001_hu_8daaff6a8b561d72.png 2400w, https://s2.loli.net/2024/07/27/ePgLFRu2xK13OET.png 2560w" width="2560"></p>
 <p>最后点击 save 保存。到这反向代理也配置完成。</p>
 <p>但是访问会出现</p>
-<p><img alt="20231028T200750_75626" class="gallery-image" data-flex-basis="524px" data-flex-grow="218" height="1171" loading="lazy" sizes="(max-width: 767px) calc(100vw - 30px), (max-width: 1023px) 700px, (max-width: 1279px) 950px, 1232px" src="https://s2.loli.net/2024/07/27/aXC3oudfiBrUKp7.png" srcset="/aXC3oudfiBrUKp7_16148227064821886496_hu_f039db91de934670.png 800w, /aXC3oudfiBrUKp7_16148227064821886496_hu_3d7d06a5778781fd.png 1600w, /aXC3oudfiBrUKp7_16148227064821886496_hu_c51a29c579f3c1ad.png 2400w, https://s2.loli.net/2024/07/27/aXC3oudfiBrUKp7.png 2560w" width="2560"></p>
+<p><img alt="20231028T200750_75626" class="gallery-image" data-flex-basis="524px" data-flex-grow="218" height="1171" loading="lazy" sizes="(max-width: 767px) calc(100vw - 30px), (max-width: 1023px) 700px, (max-width: 1279px) 950px, 1232px" src="https://s2.loli.net/2024/07/27/aXC3oudfiBrUKp7.png" srcset="/aXC3oudfiBrUKp7_16148227064821886496_hu_2b679efb1e35db55.png 800w, /aXC3oudfiBrUKp7_16148227064821886496_hu_9511cafa5c0547be.png 1600w, /aXC3oudfiBrUKp7_16148227064821886496_hu_3575ed605259e534.png 2400w, https://s2.loli.net/2024/07/27/aXC3oudfiBrUKp7.png 2560w" width="2560"></p>
 <p>修改 pmail 配置文件，关闭前台进程，ctrl+c，关闭。</p>
 <p>pmail 的配置文件已经挂载到本地了，在 <code>config/config.json</code>下，</p>
 <p>进入 pmail 文件夹，编辑 <code>config.json</code></p>
@@ -578,11 +578,11 @@
 </div>
 </div><p>浏览器通过域名访问或者 ip+端口访问即可</p>
 <p>最终效果如下，</p>
-<p><img alt="20231028T200750_25419" class="gallery-image" data-flex-basis="481px" data-flex-grow="200" height="1277" loading="lazy" sizes="(max-width: 767px) calc(100vw - 30px), (max-width: 1023px) 700px, (max-width: 1279px) 950px, 1232px" src="https://s2.loli.net/2024/07/28/cxjysFS8BVGMCH2.png" srcset="/cxjysFS8BVGMCH2_3953908386526374020_hu_bb27497d3491e4b5.png 800w, /cxjysFS8BVGMCH2_3953908386526374020_hu_9b3a65e29fdbd38.png 1600w, /cxjysFS8BVGMCH2_3953908386526374020_hu_5b648a91bc4aa997.png 2400w, https://s2.loli.net/2024/07/28/cxjysFS8BVGMCH2.png 2560w" width="2560"></p>
+<p><img alt="20231028T200750_25419" class="gallery-image" data-flex-basis="481px" data-flex-grow="200" height="1277" loading="lazy" sizes="(max-width: 767px) calc(100vw - 30px), (max-width: 1023px) 700px, (max-width: 1279px) 950px, 1232px" src="https://s2.loli.net/2024/07/28/cxjysFS8BVGMCH2.png" srcset="/cxjysFS8BVGMCH2_3953908386526374020_hu_6d233172978e446d.png 800w, /cxjysFS8BVGMCH2_3953908386526374020_hu_c23d499d73cc0315.png 1600w, /cxjysFS8BVGMCH2_3953908386526374020_hu_62038a443200d5f5.png 2400w, https://s2.loli.net/2024/07/28/cxjysFS8BVGMCH2.png 2560w" width="2560"></p>
 <p>测试，发送测试邮件给 163 邮箱</p>
-<p><img alt="20231028T200750_40126" class="gallery-image" data-flex-basis="1039px" data-flex-grow="433" height="591" loading="lazy" sizes="(max-width: 767px) calc(100vw - 30px), (max-width: 1023px) 700px, (max-width: 1279px) 950px, 1232px" src="https://s2.loli.net/2024/07/28/wLYUkH9QZXWhI8B.png" srcset="/wLYUkH9QZXWhI8B_9652151369957768704_hu_60e68f7dffdf5797.png 800w, /wLYUkH9QZXWhI8B_9652151369957768704_hu_5249db54b871691.png 1600w, /wLYUkH9QZXWhI8B_9652151369957768704_hu_e624d88598552fc3.png 2400w, https://s2.loli.net/2024/07/28/wLYUkH9QZXWhI8B.png 2560w" width="2560"></p>
+<p><img alt="20231028T200750_40126" class="gallery-image" data-flex-basis="1039px" data-flex-grow="433" height="591" loading="lazy" sizes="(max-width: 767px) calc(100vw - 30px), (max-width: 1023px) 700px, (max-width: 1279px) 950px, 1232px" src="https://s2.loli.net/2024/07/28/wLYUkH9QZXWhI8B.png" srcset="/wLYUkH9QZXWhI8B_9652151369957768704_hu_5d65e8d7c86467b7.png 800w, /wLYUkH9QZXWhI8B_9652151369957768704_hu_75c5671e2b436722.png 1600w, /wLYUkH9QZXWhI8B_9652151369957768704_hu_87ec07d63ed15c3d.png 2400w, https://s2.loli.net/2024/07/28/wLYUkH9QZXWhI8B.png 2560w" width="2560"></p>
 <p>163 邮箱 接收</p>
-<p><img alt="20231028T200750_15126" class="gallery-image" data-flex-basis="653px" data-flex-grow="272" height="940" loading="lazy" sizes="(max-width: 767px) calc(100vw - 30px), (max-width: 1023px) 700px, (max-width: 1279px) 950px, 1232px" src="https://s2.loli.net/2024/07/28/F2a3MLlGDnZKV9B.png" srcset="/F2a3MLlGDnZKV9B_14320867190638107568_hu_9aa1a8323b9ff76e.png 800w, /F2a3MLlGDnZKV9B_14320867190638107568_hu_17335c2e69acc76a.png 1600w, /F2a3MLlGDnZKV9B_14320867190638107568_hu_995098da63b737c7.png 2400w, https://s2.loli.net/2024/07/28/F2a3MLlGDnZKV9B.png 2560w" width="2560"></p>
+<p><img alt="20231028T200750_15126" class="gallery-image" data-flex-basis="653px" data-flex-grow="272" height="940" loading="lazy" sizes="(max-width: 767px) calc(100vw - 30px), (max-width: 1023px) 700px, (max-width: 1279px) 950px, 1232px" src="https://s2.loli.net/2024/07/28/F2a3MLlGDnZKV9B.png" srcset="/F2a3MLlGDnZKV9B_14320867190638107568_hu_69a0c2283a1de1c1.png 800w, /F2a3MLlGDnZKV9B_14320867190638107568_hu_f87387cb85b5cc0a.png 1600w, /F2a3MLlGDnZKV9B_14320867190638107568_hu_b103ec77fb5e0a02.png 2400w, https://s2.loli.net/2024/07/28/F2a3MLlGDnZKV9B.png 2560w" width="2560"></p>
 <p><strong>总结：</strong></p>
 <p>搭建过程较为繁琐，需要的前置条件较多.</p>
 <p>pmail 界面相较于其他邮箱要差一些，<del>没有多用户功能</del>，最新版已增加，实现了基本的收发功能。基本满足个人使用。</p>
@@ -743,7 +743,7 @@
         
 
         <div class="article-details">
-            <h2 class="article-title">夜族崛起服务器端搭建</h2>
+            <h2 class="article-title">夜族崛起服务器端搭建（待完成）</h2>
         </div>
     </a>
 </article>
@@ -754,7 +754,7 @@
         
 
         <div class="article-details">
-            <h2 class="article-title">桌面便签：记录备忘录，随时提醒</h2>
+            <h2 class="article-title">LiteNote，一款开源的桌面便签，支持提醒，同步。</h2>
         </div>
     </a>
 </article>
@@ -774,7 +774,7 @@
         
             2023 - 
         
-        2026 寻道之旅博客
+        2026 栈迹
     </section>
     
     <section class="powerby">

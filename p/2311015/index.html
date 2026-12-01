@@ -15,7 +15,7 @@
 <link rel="stylesheet" href="/scss/style.min.389e156f5e9bb13df5a924cfa99dfb9c39f3e01e68d9e146cd65bdae963be145.css"><meta property='og:title' content="修复Windows的Defender脱机版扫描点击无反应">
 <meta property='og:description' content="win+s 搜索cmd，使用管理员打开，依此执行以下的命令\n1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 这一步耐心等待 for %i in (%windir%\\system32\\*.dll) do regsvr32.exe /s %i for %i in (%windir%\\system32\\*.ocx) do regsvr32.exe /s %i 执行完毕后重启设备，继续执行下方命令： Dism /Online /Cleanup-Image /ScanHealth Dism /Online /Cleanup-Image /CheckHealth 这一步可能会卡住62.3%，等待太久就关掉它，重新执行，直到成功 DISM /Online /Cleanup-image /RestoreHealth 前面没有问题，到这一步结束后会显示修复成功的信息，执行完重启 sfc /SCANNOW ">
 <meta property='og:url' content='https://blog.seektao.cc/p/2311015/'>
-<meta property='og:site_name' content='寻道之旅博客'>
+<meta property='og:site_name' content='栈迹'>
 <meta property='og:type' content='article'><meta property='article:section' content='Post' /><meta property='article:tag' content='defender' /><meta property='article:published_time' content='2023-11-15T14:07:10&#43;08:00'/><meta property='article:modified_time' content='2023-11-15T14:07:10&#43;08:00'/>
 <meta name="twitter:title" content="修复Windows的Defender脱机版扫描点击无反应">
 <meta name="twitter:description" content="win+s 搜索cmd，使用管理员打开，依此执行以下的命令\n1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 这一步耐心等待 for %i in (%windir%\\system32\\*.dll) do regsvr32.exe /s %i for %i in (%windir%\\system32\\*.ocx) do regsvr32.exe /s %i 执行完毕后重启设备，继续执行下方命令： Dism /Online /Cleanup-Image /ScanHealth Dism /Online /Cleanup-Image /CheckHealth 这一步可能会卡住62.3%，等待太久就关掉它，重新执行，直到成功 DISM /Online /Cleanup-image /RestoreHealth 前面没有问题，到这一步结束后会显示修复成功的信息，执行完重启 sfc /SCANNOW ">
@@ -67,8 +67,8 @@
         
         
         <div class="site-meta">
-            <h1 class="site-name"><a href="/">寻道之旅博客</a></h1>
-            <h2 class="site-description">皈依佛法僧，回头观自性。仁者，欢迎你！</h2>
+            <h1 class="site-name"><a href="/">栈迹</a></h1>
+            <h2 class="site-description">折腾系统、搭建服务、写代码和踩坑排错的过程</h2>
         </div>
     </header><ol class="menu-social">
             
@@ -404,6 +404,17 @@
             
                 
 <article class="">
+    <a href="/p/261023192757/">
+        
+
+        <div class="article-details">
+            <h2 class="article-title">Windows11无法连接Windows 10共享出来的打印机</h2>
+        </div>
+    </a>
+</article>
+            
+                
+<article class="">
     <a href="/p/260422235623/">
         
 
@@ -446,17 +457,6 @@
     </a>
 </article>
             
-                
-<article class="">
-    <a href="/p/251121190709/">
-        
-
-        <div class="article-details">
-            <h2 class="article-title">windows系统封装</h2>
-        </div>
-    </a>
-</article>
-            
         </div>
     </div>
 </aside>
@@ -472,7 +472,7 @@
         
             2023 - 
         
-        2026 寻道之旅博客
+        2026 栈迹
     </section>
     
     <section class="powerby">

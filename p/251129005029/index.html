@@ -15,7 +15,7 @@
 <link rel="stylesheet" href="/scss/style.min.389e156f5e9bb13df5a924cfa99dfb9c39f3e01e68d9e146cd65bdae963be145.css"><meta property='og:title' content="ComfyUI生成图片">
 <meta property='og:description' content="配置z-image-turbo工作流，本地生成图片，8G显存可用，从零开始">
 <meta property='og:url' content='https://blog.seektao.cc/p/251129005029/'>
-<meta property='og:site_name' content='寻道之旅博客'>
+<meta property='og:site_name' content='栈迹'>
 <meta property='og:type' content='article'><meta property='article:section' content='Post' /><meta property='article:tag' content='comfyui' /><meta property='article:tag' content='text-to-image' /><meta property='article:published_time' content='2025-11-29T00:50:29&#43;08:00'/><meta property='article:modified_time' content='2025-11-29T00:50:29&#43;08:00'/>
 <meta name="twitter:title" content="ComfyUI生成图片">
 <meta name="twitter:description" content="配置z-image-turbo工作流，本地生成图片，8G显存可用，从零开始">
@@ -67,8 +67,8 @@
         
         
         <div class="site-meta">
-            <h1 class="site-name"><a href="/">寻道之旅博客</a></h1>
-            <h2 class="site-description">皈依佛法僧，回头观自性。仁者，欢迎你！</h2>
+            <h1 class="site-name"><a href="/">栈迹</a></h1>
+            <h2 class="site-description">折腾系统、搭建服务、写代码和踩坑排错的过程</h2>
         </div>
     </header><ol class="menu-social">
             
@@ -629,7 +629,33 @@
 <p>另外一个工作流：<a class="link" href="https://lzygood.lanzoum.com/inUQa3cjetqj"  target="_blank" rel="noopener"
     >https://lzygood.lanzoum.com/inUQa3cjetqj</a>，我自己平时使用，官方提供显示有点问题，使用的是 fp8 的版本，需要放在 <code>ComfyUI_windows_portable\ComfyUI\models\diffusion_models\checkpoints</code>目录下</p>
 <h2 id="提示词">提示词
-</h2><p>以下为 5060 8G， z-image-turbo-fp8 1024*1024</p>
+</h2><p>写实摄影人像类的通用负面提示词</p>
+<div class="highlight"><div class="chroma">
+<table class="lntable"><tr><td class="lntd">
+<pre tabindex="0" class="chroma"><code><span class="lnt">1
+</span></code></pre></td>
+<td class="lntd">
+<pre tabindex="0" class="chroma"><code class="language-fallback" data-lang="fallback"><span class="line"><span class="cl">写实过度，丑陋五官，畸形，多余手指，模糊五官，粗糙皮肤，浓妆艳抹，强光刺眼，清晰背景，僵硬姿势，严肃表情，水印，文字，logo，低分辨率，崩坏脸型
+</span></span></code></pre></td></tr></table>
+</div>
+</div><p>超级赛亚人悟空</p>
+<div class="highlight"><div class="chroma">
+<table class="lntable"><tr><td class="lntd">
+<pre tabindex="0" class="chroma"><code><span class="lnt">1
+</span></code></pre></td>
+<td class="lntd">
+<pre tabindex="0" class="chroma"><code class="language-fallback" data-lang="fallback"><span class="line"><span class="cl">Q版赛亚人悟空，仰望天空，简笔画，手绘，纸质背景，治愈系插画，富有童趣，笔触简单，有线条感，新海诚
+</span></span></code></pre></td></tr></table>
+</div>
+</div><div class="highlight"><div class="chroma">
+<table class="lntable"><tr><td class="lntd">
+<pre tabindex="0" class="chroma"><code><span class="lnt">1
+</span></code></pre></td>
+<td class="lntd">
+<pre tabindex="0" class="chroma"><code class="language-fallback" data-lang="fallback"><span class="line"><span class="cl">blurry ugly bad
+</span></span></code></pre></td></tr></table>
+</div>
+</div><p>以下为 5060 8G， z-image-turbo-fp8 1024*1024</p>
 <div class="highlight"><div class="chroma">
 <table class="lntable"><tr><td class="lntd">
 <pre tabindex="0" class="chroma"><code><span class="lnt">1
@@ -647,7 +673,7 @@
 <pre tabindex="0" class="chroma"><code class="language-text" data-lang="text"><span class="line"><span class="cl">一条通往神秘发光森林的小径，巨大的萤火虫在夜空中飞舞，空灵的光斑，童话书插画风格，柔和色彩，梦幻氛围，广角镜头。
 </span></span></code></pre></td></tr></table>
 </div>
-</div><p><img alt="z-image-fp8_00002_" class="gallery-image" data-flex-basis="240px" data-flex-grow="100" height="1024" loading="lazy" sizes="(max-width: 767px) calc(100vw - 30px), (max-width: 1023px) 700px, (max-width: 1279px) 950px, 1232px" src="https://s2.loli.net/2025/11/30/KxczT9JdFMNtZG8.png" srcset="/KxczT9JdFMNtZG8_15078733828627952712_hu_b2f5aa330b3d10b5.png 800w, https://s2.loli.net/2025/11/30/KxczT9JdFMNtZG8.png 1024w" width="1024"></p>
+</div><p><img alt="z-image-fp8_00002_" loading="lazy" sizes="(max-width: 767px) calc(100vw - 30px), (max-width: 1023px) 700px, (max-width: 1279px) 950px, 1232px"></p>
 <div class="highlight"><div class="chroma">
 <table class="lntable"><tr><td class="lntd">
 <pre tabindex="0" class="chroma"><code><span class="lnt">1
@@ -804,6 +830,28 @@
             
                 
 <article class="">
+    <a href="/p/261126002351/">
+        
+
+        <div class="article-details">
+            <h2 class="article-title">大模型agent对话过长解决办法</h2>
+        </div>
+    </a>
+</article>
+            
+                
+<article class="">
+    <a href="/p/261113183452/">
+        
+
+        <div class="article-details">
+            <h2 class="article-title">ComfyUI之lora专题</h2>
+        </div>
+    </a>
+</article>
+            
+                
+<article class="">
     <a href="/p/260922194958/">
         
 
@@ -824,28 +872,6 @@
     </a>
 </article>
             
-                
-<article class="">
-    <a href="/p/251208213734/">
-        
-
-        <div class="article-details">
-            <h2 class="article-title">n8n，工作流搭建</h2>
-        </div>
-    </a>
-</article>
-            
-                
-<article class="">
-    <a href="/p/251207162625/">
-        
-
-        <div class="article-details">
-            <h2 class="article-title">大模型回答质量实际体验总结</h2>
-        </div>
-    </a>
-</article>
-            
         </div>
     </div>
 </aside>
@@ -861,7 +887,7 @@
         
             2023 - 
         
-        2026 寻道之旅博客
+        2026 栈迹
     </section>
     
     <section class="powerby">

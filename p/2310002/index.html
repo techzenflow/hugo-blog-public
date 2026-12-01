@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="zh-ch" dir="ltr">
     <head><meta charset='utf-8'>
-<meta name='viewport' content='width=device-width, initial-scale=1'><meta name='description' content="Shell 概述 bash vs zsh\nbash:\nbash 作为众多 linux 发行版的默认shell，和它打交道的实在太频繁了。但是它有些不足的地方：\n别名很多需要自己定制（ Debian12 就连ll都没有） 默认样式太简陋，所以我曾经一度换到 zsh zsh： zsh 很强大！拥有超多的插件，增强的命令补全，界面美化等等优点。\n">
+<meta name='viewport' content='width=device-width, initial-scale=1'><meta name='description' content="简介 Bash-it 是一个为 Bash 3.2+ 版本提供的社区命令和脚本集合。（这也是对 oh-my-zsh 的无耻模仿 😃）\n它包括自动补全、主题、别名、自定义函数，以及一些来自 Steve Losh 的代码片段，等等。\n">
 <title>增强的bash命令行工具：bash-it</title>
 
 
@@ -13,12 +13,12 @@
 
 
 <link rel="stylesheet" href="/scss/style.min.389e156f5e9bb13df5a924cfa99dfb9c39f3e01e68d9e146cd65bdae963be145.css"><meta property='og:title' content="增强的bash命令行工具：bash-it">
-<meta property='og:description' content="Shell 概述 bash vs zsh\nbash:\nbash 作为众多 linux 发行版的默认shell，和它打交道的实在太频繁了。但是它有些不足的地方：\n别名很多需要自己定制（ Debian12 就连ll都没有） 默认样式太简陋，所以我曾经一度换到 zsh zsh： zsh 很强大！拥有超多的插件，增强的命令补全，界面美化等等优点。\n">
+<meta property='og:description' content="简介 Bash-it 是一个为 Bash 3.2+ 版本提供的社区命令和脚本集合。（这也是对 oh-my-zsh 的无耻模仿 😃）\n它包括自动补全、主题、别名、自定义函数，以及一些来自 Steve Losh 的代码片段，等等。\n">
 <meta property='og:url' content='https://blog.seektao.cc/p/2310002/'>
-<meta property='og:site_name' content='寻道之旅博客'>
+<meta property='og:site_name' content='栈迹'>
 <meta property='og:type' content='article'><meta property='article:section' content='Post' /><meta property='article:tag' content='bash-it' /><meta property='article:tag' content='bash' /><meta property='article:published_time' content='2023-10-02T14:07:10&#43;08:00'/><meta property='article:modified_time' content='2023-10-02T14:07:10&#43;08:00'/>
 <meta name="twitter:title" content="增强的bash命令行工具：bash-it">
-<meta name="twitter:description" content="Shell 概述 bash vs zsh\nbash:\nbash 作为众多 linux 发行版的默认shell，和它打交道的实在太频繁了。但是它有些不足的地方：\n别名很多需要自己定制（ Debian12 就连ll都没有） 默认样式太简陋，所以我曾经一度换到 zsh zsh： zsh 很强大！拥有超多的插件，增强的命令补全，界面美化等等优点。\n">
+<meta name="twitter:description" content="简介 Bash-it 是一个为 Bash 3.2+ 版本提供的社区命令和脚本集合。（这也是对 oh-my-zsh 的无耻模仿 😃）\n它包括自动补全、主题、别名、自定义函数，以及一些来自 Steve Losh 的代码片段，等等。\n">
     </head>
     <body class="
     article-page
@@ -67,8 +67,8 @@
         
         
         <div class="site-meta">
-            <h1 class="site-name"><a href="/">寻道之旅博客</a></h1>
-            <h2 class="site-description">皈依佛法僧，回头观自性。仁者，欢迎你！</h2>
+            <h1 class="site-name"><a href="/">栈迹</a></h1>
+            <h2 class="site-description">折腾系统、搭建服务、写代码和踩坑排错的过程</h2>
         </div>
     </header><ol class="menu-social">
             
@@ -255,8 +255,8 @@
             <nav class="toc-nav" id="TableOfContents">
                 
   <ol>
-    <li><a href="#shell-概述">Shell 概述</a></li>
     <li><a href="#简介">简介</a></li>
+    <li><a href="#shell-概述">Shell 概述</a></li>
     <li><a href="#安装">安装</a></li>
     <li><a href="#卸载">卸载</a></li>
     <li><a href="#主题">主题</a></li>
@@ -347,8 +347,8 @@
             <nav class="toc-nav">
                 
   <ol>
-    <li><a href="#shell-概述">Shell 概述</a></li>
     <li><a href="#简介">简介</a></li>
+    <li><a href="#shell-概述">Shell 概述</a></li>
     <li><a href="#安装">安装</a></li>
     <li><a href="#卸载">卸载</a></li>
     <li><a href="#主题">主题</a></li>
@@ -364,7 +364,20 @@
     <section class="article-content">
     
     
-    <h2 id="shell-概述">Shell 概述
+    <h2 id="简介">简介
+</h2><p>Bash-it 是一个为 Bash 3.2+ 版本提供的社区命令和脚本集合。（这也是对 oh-my-zsh 的无耻模仿 😃）</p>
+<p>它包括自动补全、主题、别名、自定义函数，以及一些来自 Steve Losh 的代码片段，等等。</p>
+<p>Bash-it 为您日常工作中使用、开发和维护 shell 脚本和自定义命令提供了一个可靠的框架。如果您经常使用 Bourne Again Shell（Bash），并且一直在寻找一种简单的方法来管理这些小脚本和别名，那么 Bash-it 非常适合您！
+停止污染您的 ~/bin 目录和 .bashrc 文件，fork/clone Bash-it 并开始修改吧。</p>
+
+    <blockquote>
+        <p>源码：<a class="link" href="https://github.com/Bash-it/bash-it"  target="_blank" rel="noopener"
+    >https://github.com/Bash-it/bash-it</a>
+官网：<a class="link" href="https://bash-it.readthedocs.io/en/latest/"  target="_blank" rel="noopener"
+    >https://bash-it.readthedocs.io/en/latest/</a></p>
+
+    </blockquote>
+<h2 id="shell-概述">Shell 概述
 </h2><p><strong>bash vs zsh</strong></p>
 <p><code>bash</code>:</p>
 <p><code>bash</code> 作为众多 <code>linux</code> 发行版的默认<code>shell</code>，和它打交道的实在太频繁了。但是它有些不足的地方：</p>
@@ -381,19 +394,6 @@
 </ul>
 <p>这就违背了初心，所以，既然 <code>bash</code> 是 众多 <code>linux</code> 发行版的默认 <code>shell</code>，那么是否有 <code>bash</code> 的增强工具呢？</p>
 <p>今天的主角 <strong>bash-it</strong> 就是我们需要的东西！</p>
-<h2 id="简介">简介
-</h2><p>Bash-it 是一个为 Bash 3.2+ 版本提供的社区命令和脚本集合。（这也是对 oh-my-zsh 的无耻模仿 😃）</p>
-<p>它包括自动补全、主题、别名、自定义函数，以及一些来自 Steve Losh 的代码片段，等等。</p>
-<p>Bash-it 为您日常工作中使用、开发和维护 shell 脚本和自定义命令提供了一个可靠的框架。如果您经常使用 Bourne Again Shell（Bash），并且一直在寻找一种简单的方法来管理这些小脚本和别名，那么 Bash-it 非常适合您！
-停止污染您的 ~/bin 目录和 .bashrc 文件，fork/clone Bash-it 并开始修改吧。</p>
-
-    <blockquote>
-        <p>源码：<a class="link" href="https://github.com/Bash-it/bash-it"  target="_blank" rel="noopener"
-    >https://github.com/Bash-it/bash-it</a>
-官网：<a class="link" href="https://bash-it.readthedocs.io/en/latest/"  target="_blank" rel="noopener"
-    >https://bash-it.readthedocs.io/en/latest/</a></p>
-
-    </blockquote>
 <h2 id="安装">安装
 </h2><p>（1）克隆仓库</p>
 <p>官方版本</p>
@@ -694,7 +694,7 @@
         
             2023 - 
         
-        2026 寻道之旅博客
+        2026 栈迹
     </section>
     
     <section class="powerby">

@@ -15,7 +15,7 @@
 <link rel="stylesheet" href="/scss/style.min.389e156f5e9bb13df5a924cfa99dfb9c39f3e01e68d9e146cd65bdae963be145.css"><meta property='og:title' content="rsync，windows环境下使用">
 <meta property='og:description' content="简介 rsync 是一个在类 Unix 系统（如 Linux、macOS）中广泛使用的命令行工具，用于 同步文件和目录。它的核心功能是在本地或远程系统之间高效地复制、备份和同步数据。是一个快速 + 增量 + 安全 + 灵活的文件同步工具\n">
 <meta property='og:url' content='https://blog.seektao.cc/p/251211085423/'>
-<meta property='og:site_name' content='寻道之旅博客'>
+<meta property='og:site_name' content='栈迹'>
 <meta property='og:type' content='article'><meta property='article:section' content='Post' /><meta property='article:published_time' content='2025-12-11T08:54:23&#43;08:00'/><meta property='article:modified_time' content='2025-12-11T08:54:23&#43;08:00'/>
 <meta name="twitter:title" content="rsync，windows环境下使用">
 <meta name="twitter:description" content="简介 rsync 是一个在类 Unix 系统（如 Linux、macOS）中广泛使用的命令行工具，用于 同步文件和目录。它的核心功能是在本地或远程系统之间高效地复制、备份和同步数据。是一个快速 + 增量 + 安全 + 灵活的文件同步工具\n">
@@ -67,8 +67,8 @@
         
         
         <div class="site-meta">
-            <h1 class="site-name"><a href="/">寻道之旅博客</a></h1>
-            <h2 class="site-description">皈依佛法僧，回头观自性。仁者，欢迎你！</h2>
+            <h1 class="site-name"><a href="/">栈迹</a></h1>
+            <h2 class="site-description">折腾系统、搭建服务、写代码和踩坑排错的过程</h2>
         </div>
     </header><ol class="menu-social">
             
@@ -424,7 +424,99 @@
     >msys-xxhash-0</a>获取<code>msys-xxhash-0.dll</code>，移动到 <code>git</code> 下的<code>bin</code>目录</p>
 <p>下载 <a class="link" href="https://www.dllme.com/dll/files/msys-zstd-1"  target="_blank" rel="noopener"
     >msys-zstd-1</a>获取<code>msys-zstd-1.dll</code>，移动到 <code>git</code> 下的<code>bin</code>目录</p>
-
+<div class="highlight"><div class="chroma">
+<table class="lntable"><tr><td class="lntd">
+<pre tabindex="0" class="chroma"><code><span class="lnt"> 1
+</span><span class="lnt"> 2
+</span><span class="lnt"> 3
+</span><span class="lnt"> 4
+</span><span class="lnt"> 5
+</span><span class="lnt"> 6
+</span><span class="lnt"> 7
+</span><span class="lnt"> 8
+</span><span class="lnt"> 9
+</span><span class="lnt">10
+</span><span class="lnt">11
+</span><span class="lnt">12
+</span><span class="lnt">13
+</span><span class="lnt">14
+</span><span class="lnt">15
+</span><span class="lnt">16
+</span><span class="lnt">17
+</span><span class="lnt">18
+</span><span class="lnt">19
+</span><span class="lnt">20
+</span><span class="lnt">21
+</span><span class="lnt">22
+</span><span class="lnt">23
+</span><span class="lnt">24
+</span><span class="lnt">25
+</span><span class="lnt">26
+</span><span class="lnt">27
+</span><span class="lnt">28
+</span><span class="lnt">29
+</span><span class="lnt">30
+</span><span class="lnt">31
+</span><span class="lnt">32
+</span><span class="lnt">33
+</span><span class="lnt">34
+</span><span class="lnt">35
+</span><span class="lnt">36
+</span><span class="lnt">37
+</span><span class="lnt">38
+</span><span class="lnt">39
+</span><span class="lnt">40
+</span><span class="lnt">41
+</span><span class="lnt">42
+</span><span class="lnt">43
+</span></code></pre></td>
+<td class="lntd">
+<pre tabindex="0" class="chroma"><code class="language-powershell" data-lang="powershell"><span class="line"><span class="cl"><span class="n">Windows</span> <span class="n">PowerShell</span>
+</span></span><span class="line"><span class="cl"><span class="n">版权所有</span><span class="err">（</span><span class="n">C</span><span class="err">）</span> <span class="n">Microsoft</span> <span class="n">Corporation</span><span class="err">。</span><span class="n">保留所有权利</span><span class="err">。</span>
+</span></span><span class="line"><span class="cl">                                                                                                                        <span class="n">安装最新的</span> <span class="n">PowerShell</span><span class="err">，</span><span class="n">了解新功能和改进</span><span class="err">！</span><span class="n">https</span><span class="err">:</span><span class="p">//</span><span class="n">aka</span><span class="p">.</span><span class="n">ms</span><span class="p">/</span><span class="n">PSWindows</span>                                                                                                                                                                                                                                                                                                       <span class="p">==&gt;</span> <span class="n">OpenSSH</span> <span class="n">Client</span>                                                                                                          <span class="n">already</span> <span class="n">installed</span><span class="err">:</span> <span class="n">OpenSSH</span><span class="p">.</span><span class="n">Client</span><span class="p">~~~~</span><span class="mf">0.0</span><span class="p">.</span><span class="py">1</span><span class="p">.</span><span class="py">0</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl"><span class="p">==&gt;</span> <span class="nb">ssh-agent</span> <span class="n">service</span>
+</span></span><span class="line"><span class="cl">    <span class="nb">ssh-agent</span><span class="err">:</span> <span class="n">Automatic</span> <span class="p">+</span> <span class="n">running</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl"><span class="p">==&gt;</span> <span class="n">OpenSSH</span> <span class="n">Server</span> <span class="p">(</span><span class="n">sshd</span><span class="p">)</span>
+</span></span><span class="line"><span class="cl">    <span class="n">installing</span> <span class="n">OpenSSH</span><span class="p">.</span><span class="n">Server</span><span class="p">~~~~</span><span class="mf">0.0</span><span class="p">.</span><span class="py">1</span><span class="p">.</span><span class="py">0</span> <span class="p">...</span>
+</span></span><span class="line"><span class="cl">    <span class="n">installed</span><span class="err">:</span> <span class="n">OpenSSH</span><span class="p">.</span><span class="n">Server</span><span class="p">~~~~</span><span class="mf">0.0</span><span class="p">.</span><span class="py">1</span><span class="p">.</span><span class="py">0</span>
+</span></span><span class="line"><span class="cl">    <span class="n">sshd</span><span class="err">:</span> <span class="n">Automatic</span> <span class="p">+</span> <span class="n">running</span>
+</span></span><span class="line"><span class="cl">    <span class="n">firewall</span><span class="err">:</span> <span class="n">widened</span> <span class="nb">OpenSSH-Server</span><span class="n">-In-TCP</span> <span class="n">to</span> <span class="n">all</span> <span class="n">profiles</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl"><span class="p">==&gt;</span> <span class="n">rsync</span> <span class="k">for</span> <span class="n">Windows</span> <span class="p">(</span><span class="n">nuket</span><span class="p">/</span><span class="nb">rsync-windows</span><span class="p">)</span>
+</span></span><span class="line"><span class="cl">    <span class="n">source</span><span class="err">:</span> <span class="n">G:</span><span class="p">\</span><span class="n">software</span><span class="p">\</span><span class="n">windows</span><span class="p">\</span><span class="n">remote</span><span class="p">\</span><span class="nb">rsync-windows</span><span class="n">-x64</span> <span class="p">(</span><span class="n">v3</span><span class="p">.</span><span class="py">5</span><span class="p">.</span><span class="mf">0</span><span class="n">-gdeeda96f</span><span class="p">)</span>
+</span></span><span class="line"><span class="cl">    <span class="n">installed</span> <span class="n">C:</span><span class="p">\</span><span class="n">Tools</span><span class="p">\</span><span class="n">rsync</span><span class="p">\</span><span class="n">rsync</span><span class="p">.</span><span class="py">exe</span> <span class="n">and</span> <span class="n">ssh</span><span class="p">.</span><span class="py">exe</span> <span class="n">from</span> <span class="n">G:</span><span class="p">\</span><span class="n">software</span><span class="p">\</span><span class="n">windows</span><span class="p">\</span><span class="n">remote</span><span class="p">\</span><span class="nb">rsync-windows</span><span class="n">-x64</span>
+</span></span><span class="line"><span class="cl">    <span class="n">added</span> <span class="n">C:</span><span class="p">\</span><span class="n">Tools</span><span class="p">\</span><span class="n">rsync</span> <span class="n">to</span> <span class="n">the</span> <span class="n">machine</span> <span class="n">PATH</span>
+</span></span><span class="line"><span class="cl">    <span class="n">restarted</span> <span class="n">sshd</span> <span class="n">so</span> <span class="n">it</span> <span class="n">inherits</span> <span class="n">the</span> <span class="n">updated</span> <span class="n">machine</span> <span class="n">PATH</span>
+</span></span><span class="line"><span class="cl">    <span class="n">rsync</span>  <span class="n">version</span> <span class="mf">3.5</span><span class="p">.</span><span class="mf">0</span><span class="n">-gdeeda96f</span>  <span class="n">protocol</span> <span class="n">version</span> <span class="mf">32</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl"><span class="p">==&gt;</span> <span class="n">Done</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl">  <span class="n">host</span>   <span class="err">:</span> <span class="nb">DESKTOP-U5KK31N</span> <span class="p">(</span><span class="mf">192.168</span><span class="p">.</span><span class="py">1</span><span class="p">.</span><span class="mf">10</span><span class="p">)</span>
+</span></span><span class="line"><span class="cl">  <span class="n">user</span>   <span class="err">:</span> <span class="n">admin</span>
+</span></span><span class="line"><span class="cl">  <span class="n">rsync</span>  <span class="err">:</span> <span class="n">C:</span><span class="p">\</span><span class="n">Tools</span><span class="p">\</span><span class="n">rsync</span><span class="p">\</span><span class="n">rsync</span><span class="p">.</span><span class="py">exe</span>
+</span></span><span class="line"><span class="cl">  <span class="n">sshd</span>   <span class="err">:</span> <span class="n">Running</span> <span class="n">on</span> <span class="n">TCP</span> <span class="mf">22</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl">  <span class="n">Receive</span> <span class="p">-</span> <span class="n">run</span> <span class="n">this</span> <span class="n">on</span> <span class="n">the</span> <span class="n">sending</span> <span class="p">(</span><span class="n">Linux</span><span class="p">)</span> <span class="n">box</span><span class="err">:</span>
+</span></span><span class="line"><span class="cl">      <span class="n">rsync</span> <span class="n">-av</span> <span class="p">./</span><span class="n">data</span><span class="p">/</span> <span class="n">admin</span><span class="nv">@192</span><span class="p">.</span><span class="py">168</span><span class="p">.</span><span class="py">1</span><span class="p">.</span><span class="mf">10</span><span class="err">:</span><span class="n">data</span><span class="p">/</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl">  <span class="n">Send</span> <span class="p">-</span> <span class="n">run</span> <span class="n">this</span> <span class="n">here</span><span class="err">:</span>
+</span></span><span class="line"><span class="cl">      <span class="nb">ssh-add</span> <span class="nv">$HOME</span><span class="p">\.</span><span class="n">ssh</span><span class="p">\</span><span class="n">id_ed25519</span>      <span class="c"># once; ssh-agent keeps it across boots</span>
+</span></span><span class="line"><span class="cl">      <span class="n">rsync</span> <span class="n">-av</span> <span class="p">./</span><span class="n">data</span><span class="p">/</span> <span class="n">user</span><span class="nv">@linuxbox</span><span class="err">:</span><span class="p">/</span><span class="n">srv</span><span class="p">/</span><span class="n">data</span><span class="p">/</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl">  <span class="n">No</span> <span class="n">key</span> <span class="n">is</span> <span class="n">authorised</span> <span class="k">for</span> <span class="n">inbound</span> <span class="n">ssh</span> <span class="n">yet</span> <span class="p">-</span> <span class="n">password</span> <span class="n">auth</span> <span class="n">only</span><span class="p">.</span>
+</span></span><span class="line"><span class="cl">  <span class="nb">Re-run</span> <span class="n">with</span> <span class="n">the</span> <span class="n">public</span> <span class="n">key</span> <span class="n">to</span> <span class="n">fix</span> <span class="n">that</span><span class="err">:</span>
+</span></span><span class="line"><span class="cl">      <span class="p">.\</span><span class="nb">setup-windows</span><span class="n">-rsync</span><span class="p">.</span><span class="py">ps1</span> <span class="n">-AuthorizedKey</span> <span class="nv">$HOME</span><span class="p">\.</span><span class="n">ssh</span><span class="p">\</span><span class="n">id_ed25519</span><span class="p">.</span><span class="py">pub</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl">  <span class="n">Open</span> <span class="n">a</span> <span class="n">NEW</span> <span class="n">shell</span> <span class="n">before</span> <span class="n">using</span> <span class="n">rsync</span> <span class="n">elsewhere</span><span class="err">:</span> <span class="n">the</span> <span class="n">machine</span> <span class="n">PATH</span> <span class="n">change</span>
+</span></span><span class="line"><span class="cl">  <span class="n">does</span> <span class="n">not</span> <span class="n">reach</span> <span class="n">shells</span> <span class="n">that</span> <span class="n">were</span> <span class="n">already</span> <span class="n">running</span><span class="p">.</span>
+</span></span><span class="line"><span class="cl"><span class="nb">PS </span><span class="n">C:</span><span class="p">\</span><span class="n">Windows</span><span class="p">\</span><span class="n">system32</span><span class="p">&gt;</span>
+</span></span><span class="line"><span class="cl"><span class="nb">PS </span><span class="n">C:</span><span class="p">\</span><span class="n">Windows</span><span class="p">\</span><span class="n">system32</span><span class="p">&gt;</span>
+</span></span><span class="line"><span class="cl"><span class="nb">PS </span><span class="n">C:</span><span class="p">\</span><span class="n">Windows</span><span class="p">\</span><span class="n">system32</span><span class="p">&gt;</span>
+</span></span></code></pre></td></tr></table>
+</div>
+</div>
 </section>
 
 
@@ -447,6 +539,17 @@
     <h2 class="section-title"></h2>
     <div class="subsection-list">
         <div class="article-list--tile">
+            
+                
+<article class="">
+    <a href="/p/261023192757/">
+        
+
+        <div class="article-details">
+            <h2 class="article-title">Windows11无法连接Windows 10共享出来的打印机</h2>
+        </div>
+    </a>
+</article>
             
                 
 <article class="">
@@ -492,17 +595,6 @@
     </a>
 </article>
             
-                
-<article class="">
-    <a href="/p/251022132849/">
-        
-
-        <div class="article-details">
-            <h2 class="article-title">Windows10开启IE浏览器，禁止IE浏览器跳转到EDGE</h2>
-        </div>
-    </a>
-</article>
-            
         </div>
     </div>
 </aside>
@@ -518,7 +610,7 @@
         
             2023 - 
         
-        2026 寻道之旅博客
+        2026 栈迹
     </section>
     
     <section class="powerby">

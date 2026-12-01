@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
     <channel>
-        <title>桌面图标 on 寻道之旅博客</title>
+        <title>桌面图标 on 栈迹</title>
         <link>https://blog.seektao.cc/tags/%E6%A1%8C%E9%9D%A2%E5%9B%BE%E6%A0%87/</link>
-        <description>Recent content in 桌面图标 on 寻道之旅博客</description>
+        <description>Recent content in 桌面图标 on 栈迹</description>
         <generator>Hugo -- gohugo.io</generator>
         <language>zh-ch</language>
-        <copyright>寻道之旅博客</copyright>
+        <copyright>栈迹</copyright>
         <lastBuildDate>Sat, 13 Jul 2024 19:07:28 +0800</lastBuildDate><atom:link href="https://blog.seektao.cc/tags/%E6%A1%8C%E9%9D%A2%E5%9B%BE%E6%A0%87/index.xml" rel="self" type="application/rss+xml" /><item>
             <title>Linux配置开始菜单，全局搜索，桌面图标</title>
             <link>https://blog.seektao.cc/p/linux-start-menu/</link>

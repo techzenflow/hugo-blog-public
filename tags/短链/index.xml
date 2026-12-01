@@ -6,13 +6,7 @@
         <generator>Hugo -- gohugo.io</generator>
         <language>zh-ch</language>
         <copyright>栈迹</copyright>
-        <lastBuildDate>Tue, 23 Jul 2024 15:07:51 +0800</lastBuildDate><atom:link href="https://blog.seektao.cc/tags/%E7%9F%AD%E9%93%BE/index.xml" rel="self" type="application/rss+xml" /><item>
-            <title>可用的短链系统</title>
-            <link>https://blog.seektao.cc/p/2407023/</link>
-            <pubDate>Tue, 23 Jul 2024 15:07:51 +0800</pubDate>
-            <guid>https://blog.seektao.cc/p/2407023/</guid>
-            <description>&lt;p&gt;YOURLS WebExtension&lt;/p&gt;&#xA;&lt;div class=&#34;highlight&#34;&gt;&lt;div class=&#34;chroma&#34;&gt;&#xA;&lt;table class=&#34;lntable&#34;&gt;&lt;tr&gt;&lt;td class=&#34;lntd&#34;&gt;&#xA;&lt;pre tabindex=&#34;0&#34; class=&#34;chroma&#34;&gt;&lt;code&gt;&lt;span class=&#34;lnt&#34;&gt;1&#xA;&lt;/span&gt;&lt;span class=&#34;lnt&#34;&gt;2&#xA;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/td&gt;&#xA;&lt;td class=&#34;lntd&#34;&gt;&#xA;&lt;pre tabindex=&#34;0&#34; class=&#34;chroma&#34;&gt;&lt;code class=&#34;language-shell&#34; data-lang=&#34;shell&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;https://rurl.rr.nu/&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;4e5ab52a02&#xA;&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&#xA;&lt;/div&gt;&#xA;&lt;/div&gt;&lt;div class=&#34;highlight&#34;&gt;&lt;div class=&#34;chroma&#34;&gt;&#xA;&lt;table class=&#34;lntable&#34;&gt;&lt;tr&gt;&lt;td class=&#34;lntd&#34;&gt;&#xA;&lt;pre tabindex=&#34;0&#34; class=&#34;chroma&#34;&gt;&lt;code&gt;&lt;span class=&#34;lnt&#34;&gt;1&#xA;&lt;/span&gt;&lt;span class=&#34;lnt&#34;&gt;2&#xA;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/td&gt;&#xA;&lt;td class=&#34;lntd&#34;&gt;&#xA;&lt;pre tabindex=&#34;0&#34; class=&#34;chroma&#34;&gt;&lt;code class=&#34;language-shell&#34; data-lang=&#34;shell&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;https://surl.myfw.us&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;4e5ab52a02&#xA;&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&#xA;&lt;/div&gt;&#xA;&lt;/div&gt;</description>
-        </item><item>
+        <lastBuildDate>Sun, 07 Jul 2024 15:07:53 +0800</lastBuildDate><atom:link href="https://blog.seektao.cc/tags/%E7%9F%AD%E9%93%BE/index.xml" rel="self" type="application/rss+xml" /><item>
             <title>yourls，行业标准自托管的PHP网址缩短程序</title>
             <link>https://blog.seektao.cc/p/2407027/</link>
             <pubDate>Sun, 07 Jul 2024 15:07:53 +0800</pubDate>

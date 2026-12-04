@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="zh-ch" dir="ltr">
     <head><meta charset='utf-8'>
-<meta name='viewport' content='width=device-width, initial-scale=1'><meta name='description' content=" 本文编辑于 2023-09-15\n作者：muyiacc\nGithub: https://github.com/muyiacc\nCSDN: https://blog.csdn.net/muyiacc\nBlog: https://www.seektao.cc/\n使用环境：Debian11\n1. 前言 在此之前，笔者使用过 Java 编写的 halo博客，这个博客很热门，但是它内存占用很大，\n">
+<meta name='viewport' content='width=device-width, initial-scale=1'><meta name='description' content="1. 前言 在此之前，笔者使用过 Java 编写的 halo 博客，这个博客很热门，但是它内存占用很大，\n关于内存占用的情况：\n配合使用MySQL数据库占用大概 800M，一个 MySQL 服务内存将近 300M。可怕~~~~~~~~。\n">
 <title>基于Golang编写的开源博客系统sonic，内存占用极低！！替代halo</title>
 
 
@@ -13,12 +13,12 @@
 
 
 <link rel="stylesheet" href="/scss/style.min.389e156f5e9bb13df5a924cfa99dfb9c39f3e01e68d9e146cd65bdae963be145.css"><meta property='og:title' content="基于Golang编写的开源博客系统sonic，内存占用极低！！替代halo">
-<meta property='og:description' content=" 本文编辑于 2023-09-15\n作者：muyiacc\nGithub: https://github.com/muyiacc\nCSDN: https://blog.csdn.net/muyiacc\nBlog: https://www.seektao.cc/\n使用环境：Debian11\n1. 前言 在此之前，笔者使用过 Java 编写的 halo博客，这个博客很热门，但是它内存占用很大，\n">
+<meta property='og:description' content="1. 前言 在此之前，笔者使用过 Java 编写的 halo 博客，这个博客很热门，但是它内存占用很大，\n关于内存占用的情况：\n配合使用MySQL数据库占用大概 800M，一个 MySQL 服务内存将近 300M。可怕~~~~~~~~。\n">
 <meta property='og:url' content='https://blog.seektao.cc/p/2309013/'>
 <meta property='og:site_name' content='栈迹'>
 <meta property='og:type' content='article'><meta property='article:section' content='Post' /><meta property='article:tag' content='golang' /><meta property='article:tag' content='blog' /><meta property='article:tag' content='sonic' /><meta property='article:published_time' content='2023-09-14T14:07:10&#43;08:00'/><meta property='article:modified_time' content='2023-09-14T14:07:10&#43;08:00'/>
 <meta name="twitter:title" content="基于Golang编写的开源博客系统sonic，内存占用极低！！替代halo">
-<meta name="twitter:description" content=" 本文编辑于 2023-09-15\n作者：muyiacc\nGithub: https://github.com/muyiacc\nCSDN: https://blog.csdn.net/muyiacc\nBlog: https://www.seektao.cc/\n使用环境：Debian11\n1. 前言 在此之前，笔者使用过 Java 编写的 halo博客，这个博客很热门，但是它内存占用很大，\n">
+<meta name="twitter:description" content="1. 前言 在此之前，笔者使用过 Java 编写的 halo 博客，这个博客很热门，但是它内存占用很大，\n关于内存占用的情况：\n配合使用MySQL数据库占用大概 800M，一个 MySQL 服务内存将近 300M。可怕~~~~~~~~。\n">
     </head>
     <body class="
     article-page
@@ -74,41 +74,18 @@
             
                 <li>
                     <a 
-                        href='https://space.bilibili.com/481543302'
+                        href='seektao@126.com'
                         
-                        title="Bilibili"
+                        title="Email"
                         rel="me"
                     >
                         
                         
-                            <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-brand-bilibili" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-mail" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
     <path stroke="none" d="M0 0h24v24H0z" fill="none"></path>
-    <path d="M3 10a4 4 0 0 1 4 -4h10a4 4 0 0 1 4 4v6a4 4 0 0 1 -4 4h-10a4 4 0 0 1 -4 -4v-6z"></path>
-    <path d="M8 3l2 3"></path>
-    <path d="M16 3l-2 3"></path>
-    <path d="M9 13v-2"></path>
-    <path d="M15 11v2"></path>
+    <path d="M3 7a2 2 0 0 1 2 -2h14a2 2 0 0 1 2 2v10a2 2 0 0 1 -2 2h-14a2 2 0 0 1 -2 -2v-10z"></path>
+    <path d="M3 7l9 6l9 -6"></path>
   </svg>
-                        
-                    </a>
-                </li>
-            
-                <li>
-                    <a 
-                        href='https://github.com/techzenflow'
-                        
-                        title="GitHub"
-                        rel="me"
-                    >
-                        
-                        
-                            <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-brand-github" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
-  <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
-  <path d="M9 19c-4.3 1.4 -4.3 -2.5 -6 -3m12 5v-3.5c0 -1 .1 -1.4 -.5 -2c2.8 -.3 5.5 -1.4 5.5 -6a4.6 4.6 0 0 0 -1.3 -3.2a4.2 4.2 0 0 0 -.1 -3.2s-1.1 -.3 -3.5 1.3a12.3 12.3 0 0 0 -6.2 0c-2.4 -1.6 -3.5 -1.3 -3.5 -1.3a4.2 4.2 0 0 0 -.1 3.2a4.6 4.6 0 0 0 -1.3 3.2c0 4.6 2.7 5.7 5.5 6c-.6 .6 -.6 1.2 -.5 2v3.5" />
-</svg>
-
-
-
                         
                     </a>
                 </li>
@@ -380,49 +357,36 @@
     <section class="article-content">
     
     
-    
-    <blockquote>
-        <p>本文编辑于 2023-09-15</p>
-<p>作者：muyiacc</p>
-<p>Github: <a class="link" href="https://github.com/muyiacc"  target="_blank" rel="noopener"
-    >https://github.com/muyiacc</a></p>
-<p>CSDN: <a class="link" href="https://blog.csdn.net/muyiacc"  target="_blank" rel="noopener"
-    >https://blog.csdn.net/muyiacc</a></p>
-<p>Blog: <a class="link" href="https://www.seektao.cc/"  target="_blank" rel="noopener"
-    >https://www.seektao.cc/</a></p>
-<p>使用环境：Debian11</p>
-
-    </blockquote>
-<h1 id="1-前言">1. 前言
-</h1><p>在此之前，笔者使用过 Java 编写的 halo博客，这个博客很热门，但是它内存占用很大，</p>
+    <h1 id="1-前言">1. 前言
+</h1><p>在此之前，笔者使用过 Java 编写的 halo 博客，这个博客很热门，但是它内存占用很大，</p>
 <p>关于内存占用的情况：</p>
 <ul>
 <li>
-<p>配合使用<strong>MySQL</strong>数据库占用大概800M，一个MySQL 服务内存将近300M。可怕~~~~~~~~。</p>
+<p>配合使用<strong>MySQL</strong>数据库占用大概 800M，一个 MySQL 服务内存将近 300M。可怕~~~~~~~~。</p>
 </li>
 <li>
-<p>配合使用 <strong>Porstgresql</strong> 数据库占用550M内存左右，数据库占用内存大概有40M</p>
+<p>配合使用 <strong>Porstgresql</strong> 数据库占用 550M 内存左右，数据库占用内存大概有 40M</p>
 </li>
 </ul>
 
     <blockquote>
-        <p>这里插一句，Porstgresql最近也是如日中天的发展。强~</p>
+        <p>这里插一句，Porstgresql 最近也是如日中天的发展。强~</p>
 
     </blockquote>
-<p>尽管如此，这对个人使用来说是不友好的，个人服务器资源宝贵，占用太多就不好安装其他服务了，所以需要替换。关于halo占用内存截图如下：</p>
+<p>尽管如此，这对个人使用来说是不友好的，个人服务器资源宝贵，占用太多就不好安装其他服务了，所以需要替换。关于 halo 占用内存截图如下：</p>
 <p>![image-20230915082648713](<a class="link" href="https://gitee.com/muyiacc/typora-img/raw/master/2023/2023-09-15"  target="_blank" rel="noopener"
     >https://gitee.com/muyiacc/typora-img/raw/master/2023/2023-09-15</a> 08-27-06_image-20230915082648713.png)</p>
-<p>加上最近在学习Golang，这语言感觉确实强，占用内存极低，效率极高。</p>
-<p>所以在GitHub上找到了一个开源，由Golang编写的博客系统 <strong>sonic</strong>，<strong>安装启动后查看只有50M不到的内存占用</strong>，顺道学习 Golang。</p>
+<p>加上最近在学习 Golang，这语言感觉确实强，占用内存极低，效率极高。</p>
+<p>所以在 GitHub 上找到了一个开源，由 Golang 编写的博客系统 <strong>sonic</strong>，<strong>安装启动后查看只有 50M 不到的内存占用</strong>，顺道学习 Golang。</p>
 
     <blockquote>
         <p>地址 <a class="link" href="https://github.com/go-sonic/sonic"  target="_blank" rel="noopener"
     >https://github.com/go-sonic/sonic</a></p>
 
     </blockquote>
-<p>这个博客系统已经有 1.7K 的star了 ，应该还不错，今天拿来安装使用使用，接下来开始安装过程吧。</p>
-<h1 id="2-搭建sonic">2. 搭建sonic
-</h1><p>截止到笔者安装时期，最新版为1.1.1。</p>
+<p>这个博客系统已经有 1.7K 的 star 了 ，应该还不错，今天拿来安装使用使用，接下来开始安装过程吧。</p>
+<h1 id="2-搭建-sonic">2. 搭建 sonic
+</h1><p>截止到笔者安装时期，最新版为 1.1.1。</p>
 <h2 id="21-下载">2.1. 下载
 </h2><div class="highlight"><div class="chroma">
 <table class="lntable"><tr><td class="lntd">
@@ -434,8 +398,8 @@
 </div>
 </div><p>如果网络不通，请自寻解决办法~~</p>
 <h2 id="22-解压">2.2. 解压
-</h2><p>因为是zip格式，所以需要用 unzip解压，笔者一般接触的都是tar.gz格式，这里解压的时候有坑</p>
-<p>这个坑为：<strong>unzip解压缩时会将压缩包的文件列表直接输出，不会自动创建以压缩包为名字的目录</strong></p>
+</h2><p>因为是 zip 格式，所以需要用 unzip 解压，笔者一般接触的都是 tar.gz 格式，这里解压的时候有坑</p>
+<p>这个坑为：<strong>unzip 解压缩时会将压缩包的文件列表直接输出，不会自动创建以压缩包为名字的目录</strong></p>
 <div class="highlight"><div class="chroma">
 <table class="lntable"><tr><td class="lntd">
 <pre tabindex="0" class="chroma"><code><span class="lnt">1
@@ -448,10 +412,10 @@
 </div>
 </div>
     <blockquote>
-        <p>unzip语法格式:</p>
+        <p>unzip 语法格式:</p>
 <p>unzip [参数] 压缩包名</p>
 <p>参数：</p>
-<p>-d 路径 	将压缩包的所有文件列表解压缩到指定路径，<strong>不会自动创建以目录</strong></p>
+<p>-d 路径 将压缩包的所有文件列表解压缩到指定路径，<strong>不会自动创建以目录</strong></p>
 
     </blockquote>
 <p>上述的路径请根据你自己的情况修改。</p>
@@ -508,26 +472,26 @@
 <pre tabindex="0" class="chroma"><code class="language-shell" data-lang="shell"><span class="line"><span class="cl">nohup ./sonic -config conf/config.yaml <span class="p">&amp;</span>
 </span></span></code></pre></td></tr></table>
 </div>
-</div><p>到这一步默认就基本完成了。如果你想更加详细的了解sonic，请继续阅读</p>
-<h1 id="3-sonic的详细配置可选">3. sonic的详细配置（可选）
+</div><p>到这一步默认就基本完成了。如果你想更加详细的了解 sonic，请继续阅读</p>
+<h1 id="3-sonic-的详细配置可选">3. sonic 的详细配置（可选）
 </h1><h2 id="31-conf">3.1. conf
-</h2><p>conf文件夹是启动的配置文件</p>
-<p>内含两个yaml文件，一个是 config.dev.yaml  一个是 config.yaml</p>
-<p>我们修改 config.yaml  即可。</p>
+</h2><p>conf 文件夹是启动的配置文件</p>
+<p>内含两个 yaml 文件，一个是 config.dev.yaml 一个是 config.yaml</p>
+<p>我们修改 config.yaml 即可。</p>
 <p>查看内容，如图所示：</p>
 <p>![image-20230915105457674](<a class="link" href="https://gitee.com/muyiacc/typora-img/raw/master/2023/2023-09-15"  target="_blank" rel="noopener"
     >https://gitee.com/muyiacc/typora-img/raw/master/2023/2023-09-15</a> 10-54-59_image-20230915105457674.png)</p>
-<p>默认端口为8080，我已修改为8090，上述的配置都有中文说明，可根据情况进行修改。</p>
+<p>默认端口为 8080，我已修改为 8090，上述的配置都有中文说明，可根据情况进行修改。</p>
 <h2 id="32-resources">3.2. resources
-</h2><p>存放的前端ui相关的资源</p>
+</h2><p>存放的前端 ui 相关的资源</p>
 <p>如果你会前端，可自行编辑</p>
 <h2 id="33-sonicdb">3.3. sonic.db
 </h2><p>数据库文件，sqlite3</p>
 <h2 id="34-systemd">3.4. systemd
-</h2><p>systemd 服务脚本，可用于systemd 服务</p>
-<p><del>编写systemd 服务</del>，
+</h2><p>systemd 服务脚本，可用于 systemd 服务</p>
+<p><del>编写 systemd 服务</del>，
 目前有问题，建议使用后台启动，以下内容只做参考</p>
-<p>在 systemd 目录下，有提供的sonic.service文件，我们对它稍作修改，</p>
+<p>在 systemd 目录下，有提供的 sonic.service 文件，我们对它稍作修改，</p>
 <div class="highlight"><div class="chroma">
 <table class="lntable"><tr><td class="lntd">
 <pre tabindex="0" class="chroma"><code><span class="lnt"> 1
@@ -557,7 +521,7 @@
 </span></span><span class="line"><span class="cl"><span class="nv">RestartPreventExitStatus</span><span class="o">=</span><span class="m">23</span>
 </span></span><span class="line"><span class="cl">
 </span></span><span class="line"><span class="cl"><span class="o">[</span>Install<span class="o">]</span>
-</span></span><span class="line"><span class="cl"><span class="nv">WantedBy</span><span class="o">=</span>multi-user.target% 
+</span></span><span class="line"><span class="cl"><span class="nv">WantedBy</span><span class="o">=</span>multi-user.target%
 </span></span></code></pre></td></tr></table>
 </div>
 </div><p>笔者的配置</p>
@@ -593,7 +557,7 @@
 </span></span><span class="line"><span class="cl"><span class="nv">WantedBy</span><span class="o">=</span>multi-user.target
 </span></span></code></pre></td></tr></table>
 </div>
-</div><p>接着复制到  /usr/lib/systemd/system 路径下</p>
+</div><p>接着复制到 /usr/lib/systemd/system 路径下</p>
 <div class="highlight"><div class="chroma">
 <table class="lntable"><tr><td class="lntd">
 <pre tabindex="0" class="chroma"><code><span class="lnt">1
@@ -643,7 +607,7 @@
 <p>![image-20230915110402695](<a class="link" href="https://gitee.com/muyiacc/typora-img/raw/master/2023/2023-09-15"  target="_blank" rel="noopener"
     >https://gitee.com/muyiacc/typora-img/raw/master/2023/2023-09-15</a> 11-04-04_image-20230915110402695.png)</p>
 <h1 id="5-结语">5. 结语
-</h1><p>写到这里，才发现和 halo后台如此相似，去看官网的 issues ，应该是从halo后台移植的，但是占据了Golang的优势，占用内存和使用效率却大大提高了，不得不说，Golang，确实强~~</p>
+</h1><p>写到这里，才发现和 halo 后台如此相似，去看官网的 issues ，应该是从 halo 后台移植的，但是占据了 Golang 的优势，占用内存和使用效率却大大提高了，不得不说，Golang，确实强~~</p>
 <p>分享到此结束。</p>
 
 </section>
